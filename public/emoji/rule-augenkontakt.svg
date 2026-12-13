@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><g transform="translate(0 1.2)"><path data-z="0" fill="#8F7330" d="M2 32Q32-9 62 32Q32 73 2 32Z" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#8F7330" cx="32" cy="32" r="15.5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#8F7330" cx="32" cy="32" r="8.5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#8F7330" cx="36" cy="28" r="5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  </g><path data-z="0" fill="#C9A74A" d="M2 32Q32-9 62 32Q32 73 2 32Z" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#C9A74A" cx="32" cy="32" r="15.5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#C9A74A" cx="32" cy="32" r="8.5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#C9A74A" cx="36" cy="28" r="5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <path data-z="0" fill="#0A170A" d="M2 32Q32-9 62 32Q32 73 2 32Z" />
+  <circle data-z="0" fill="#0A170A" cx="32" cy="32" r="15.5" />
+  <circle data-z="0" fill="#0A170A" cx="32" cy="32" r="8.5" />
+  <circle data-z="0" fill="#0A170A" cx="36" cy="28" r="5" />
+  <path data-z="1" fill="#F5ECD6" d="M4 32Q32-4 60 32Q32 68 4 32Z" />
+  <circle data-z="2" fill="#81C581" cx="32" cy="32" r="13" />
+  <circle data-z="3" fill="#0A170A" cx="32" cy="32" r="6" />
+  <circle data-z="4" fill="#F5ECD6" cx="36" cy="28" r="2.5" />
+<defs><clipPath id="c"><path data-z="0" fill="#0A170A" d="M2 32Q32-9 62 32Q32 73 2 32Z" />
+  <circle data-z="0" fill="#0A170A" cx="32" cy="32" r="15.5" />
+  <circle data-z="0" fill="#0A170A" cx="32" cy="32" r="8.5" />
+  <circle data-z="0" fill="#0A170A" cx="36" cy="28" r="5" />
+  </clipPath></defs><g clip-path="url(#c)"><ellipse cx="20" cy="12" rx="24" ry="12" fill="#F5ECD6" opacity="0.18" transform="rotate(-30 20 12)" /></g></svg>

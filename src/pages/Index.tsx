@@ -6,19 +6,23 @@ import ModeSelect from '@/components/ModeSelect';
 import GameLayout from '@/components/GameLayout';
 import { CITIES } from '@/data/cities';
 import { Button } from '@/components/ui/button';
+import PinIcon from '@/components/PinIcon';
+import { useConfirmDiscard } from '@/hooks/use-confirm-discard';
 
 const Index = () => {
   const { screen, region, city, mode, pendingImport, clearPendingImport, setRegion, setCity, setMode, setCustomHoles } = useGame();
   const { t } = useLanguage();
+  const confirmDiscard = useConfirmDiscard();
 
   if (pendingImport) {
     const cityConfig = CITIES.find(c => c.id === pendingImport.city);
-    const cityName = cityConfig ? `${cityConfig.emoji} ${cityConfig.name}` : pendingImport.city;
+    const cityName = cityConfig?.name ?? pendingImport.city;
     const totalPar = pendingImport.holes.reduce((s, h) => s + h.par, 0);
     const previewBars = pendingImport.holes.slice(0, 5).map(h => h.name);
     const hasMore = pendingImport.holes.length > 5;
 
     const handleLoad = () => {
+      if (!confirmDiscard(pendingImport.city !== city)) return;
       if (cityConfig) setRegion(cityConfig.region);
       setCity(pendingImport.city);
       setMode(pendingImport.mode);
@@ -31,7 +35,7 @@ const Index = () => {
         <div className="bg-card border border-border rounded-xl p-6 max-w-sm w-full space-y-5 animate-fade-in">
           <h2 className="text-gold font-display text-xl font-bold text-center">{t('course.sharedCourse')}</h2>
           <div className="space-y-2 text-sm">
-            <p className="text-foreground"><span className="text-sand">{t('course.venue')}:</span> {cityName}</p>
+            <p className="text-foreground"><span className="text-sand">{t('course.venue')}:</span> {cityConfig && <PinIcon name={`city-${cityConfig.id}`} className="w-5 h-5 align-[-4px] mr-1" />}{cityName}</p>
             <p className="text-foreground"><span className="text-sand">Holes:</span> {pendingImport.holes.length}</p>
             <p className="text-foreground"><span className="text-sand">Par:</span> {totalPar}</p>
           </div>

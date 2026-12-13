@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><g transform="translate(0 1.2)"><circle data-z="0" fill="#8F7330" cx="14" cy="14" r="11.5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#8F7330" cx="50" cy="14" r="11.5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#8F7330" cx="32" cy="36" r="26.5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#8F7330" cx="14" cy="14" r="6.5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#8F7330" cx="50" cy="14" r="6.5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <ellipse data-z="0" fill="#8F7330" cx="32" cy="46" rx="14.5" ry="11.5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  </g><circle data-z="0" fill="#C9A74A" cx="14" cy="14" r="11.5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#C9A74A" cx="50" cy="14" r="11.5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#C9A74A" cx="32" cy="36" r="26.5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#C9A74A" cx="14" cy="14" r="6.5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#C9A74A" cx="50" cy="14" r="6.5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <ellipse data-z="0" fill="#C9A74A" cx="32" cy="46" rx="14.5" ry="11.5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#0A170A" cx="14" cy="14" r="11.5" />
+  <circle data-z="0" fill="#0A170A" cx="50" cy="14" r="11.5" />
+  <circle data-z="0" fill="#0A170A" cx="32" cy="36" r="26.5" />
+  <circle data-z="0" fill="#0A170A" cx="14" cy="14" r="6.5" />
+  <circle data-z="0" fill="#0A170A" cx="50" cy="14" r="6.5" />
+  <ellipse data-z="0" fill="#0A170A" cx="32" cy="46" rx="14.5" ry="11.5" />
+  <circle data-z="1" fill="#D9CBA8" cx="14" cy="14" r="9" />
+  <circle data-z="1" fill="#D9CBA8" cx="50" cy="14" r="9" />
+  <circle data-z="2" fill="#D9CBA8" cx="32" cy="36" r="24" />
+  <circle data-z="3" fill="#E0C46E" cx="14" cy="14" r="4" />
+  <circle data-z="3" fill="#E0C46E" cx="50" cy="14" r="4" />
+  <ellipse data-z="3" fill="#F5ECD6" cx="32" cy="46" rx="12" ry="9" />
+  <ellipse data-z="4" fill="#0A170A" cx="32" cy="42" rx="4" ry="3" />
+  <circle data-z="4" fill="#0A170A" cx="24" cy="32" r="3" />
+  <circle data-z="4" fill="#0A170A" cx="40" cy="32" r="3" />
+<defs><clipPath id="c"><circle data-z="0" fill="#0A170A" cx="14" cy="14" r="11.5" />
+  <circle data-z="0" fill="#0A170A" cx="50" cy="14" r="11.5" />
+  <circle data-z="0" fill="#0A170A" cx="32" cy="36" r="26.5" />
+  <circle data-z="0" fill="#0A170A" cx="14" cy="14" r="6.5" />
+  <circle data-z="0" fill="#0A170A" cx="50" cy="14" r="6.5" />
+  <ellipse data-z="0" fill="#0A170A" cx="32" cy="46" rx="14.5" ry="11.5" />
+  </clipPath></defs><g clip-path="url(#c)"><ellipse cx="20" cy="12" rx="24" ry="12" fill="#F5ECD6" opacity="0.18" transform="rotate(-30 20 12)" /></g></svg>

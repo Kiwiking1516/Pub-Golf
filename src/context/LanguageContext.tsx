@@ -1,5 +1,7 @@
 import React, { createContext, useContext, useState, useCallback } from 'react';
 import { translations } from '@/data/translations';
+import { toast } from 'sonner';
+import { save } from '@/utils/storage';
 
 export type Language = 'de' | 'en';
 
@@ -26,7 +28,7 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
 
   const setLang = useCallback((l: Language) => {
     setLangState(l);
-    localStorage.setItem(LANG_KEY, l);
+    if (!save(LANG_KEY, l)) toast.error(translations[l]['storage.failed'], { id: 'storage' });
   }, []);
 
   const t = useCallback((key: string): string => {

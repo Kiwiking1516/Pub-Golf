@@ -1,8 +1,7 @@
 import { useState } from 'react';
 import { useGame } from '@/context/GameContext';
 import { useLanguage } from '@/context/LanguageContext';
-import { getCityById, getCityAccentCSS, getSecondCourseInfo } from '@/data/cities';
-import { ChevronLeft, HelpCircle, Settings, Beer, CupSoda } from 'lucide-react';
+import { getCityById, getCityAccentCSS } from '@/data/cities';
 import PlayerTab from './PlayerTab';
 import CourseTab from './CourseTab';
 import GameTab from './GameTab';
@@ -13,6 +12,8 @@ import LanguageToggle from './LanguageToggle';
 import HowToSheet from './HowToSheet';
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from '@/components/ui/sheet';
 import { Switch } from '@/components/ui/switch';
+import PinIcon from '@/components/PinIcon';
+import Glyph from '@/components/Glyph';
 
 export default function GameLayout() {
   const { activeTab, clearMode, mode, isGreenMode, city, alcoholFreeMode, setAlcoholFreeMode } = useGame();
@@ -23,11 +24,9 @@ export default function GameLayout() {
   const accentCSS = cityConfig ? getCityAccentCSS(cityConfig) : '46 65% 52%';
   const accentStyle = isGreenMode ? {} : { color: `hsl(${accentCSS})` };
   const accentClass = isGreenMode ? 'text-secondary' : '';
-
-  const secondCourseRaw = city ? getSecondCourseInfo(city) : null;
   const courseName = isGreenMode && city
-    ? `${secondCourseRaw?.emoji || ''} ${t(`course2.${city}.name`)}`
-    : <span className="inline-flex items-center gap-1 justify-center"><Beer className="w-4 h-4" aria-hidden="true" />Pub Golf</span>;
+    ? t(`course2.${city}.name`)
+    : <span className="inline-flex items-center gap-1 justify-center"><PinIcon name="tab-game" className="w-5 h-5" />Pub Golf</span>;
 
   const tabContent: Record<string, React.ReactNode> = {
     spieler: <PlayerTab />,
@@ -47,21 +46,21 @@ export default function GameLayout() {
               className="text-muted-foreground hover:text-foreground transition-colors tap-target p-1"
               aria-label={t('game.back')}
             >
-              <ChevronLeft className="w-5 h-5" aria-hidden="true" />
+              <Glyph name="chevron-left" className="w-5 h-5" />
             </button>
             <button
               onClick={() => setHelpOpen(true)}
               className="text-sand hover:text-foreground transition-colors tap-target p-1"
               aria-label={t('help.title')}
             >
-              <HelpCircle className="w-5 h-5" aria-hidden="true" />
+              <Glyph name="help" className="w-5 h-5" />
             </button>
             <button
               onClick={() => setSettingsOpen(true)}
               className="text-sand hover:text-foreground transition-colors tap-target p-1"
               aria-label={t('af.settings')}
             >
-              <Settings className="w-5 h-5" />
+              <Glyph name="settings" className="w-5 h-5" />
             </button>
           </div>
           <h1 className={`absolute inset-x-0 font-display font-bold text-center truncate pointer-events-none ${accentClass}`} style={accentStyle}>
@@ -88,7 +87,7 @@ export default function GameLayout() {
           <div className="mt-6 p-4 rounded-xl border border-border bg-background flex items-start gap-3">
             <div className="flex-1 min-w-0">
               <div className="text-foreground text-sm font-bold inline-flex items-center gap-1.5">
-                <CupSoda className="w-4 h-4" aria-hidden="true" />{t('af.title')}
+                <PinIcon name="moment-alcoholfree" className="w-5 h-5" />{t('af.title')}
               </div>
               <p className="text-muted-foreground text-[11px] mt-1 leading-snug">{t('af.desc')}</p>
             </div>

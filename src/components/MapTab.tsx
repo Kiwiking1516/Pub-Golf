@@ -12,19 +12,8 @@ import MapChoiceDialog from './MapChoiceDialog';
 import { neutralizeDrinkLabel } from '@/utils/alcoholFree';
 import { fetchWalkingRoute } from '@/utils/osrmRouting';
 import { escapeHtml } from '@/lib/utils';
-import { Map as MapIcon } from 'lucide-react';
-
-const TYPE_ICONS: Record<string, string> = {
-  brauhaus: '🏠',
-  kneipe: '🍺',
-  bar: '🍹',
-  biergarten: '🌳',
-  cocktailbar: '🍸',
-  irish: '☘️',
-  sportbar: '⚽',
-  szene: '✨',
-  craft: '🍺',
-};
+import { pinSrc, venueIcon } from '@/utils/pinIcons';
+import PinIcon from '@/components/PinIcon';
 
 const CITY_COLORS: Record<string, string> = {
   münchen: '#d4af37',
@@ -59,6 +48,9 @@ function makeIcon(color: string, size: number = 13, label?: string) {
     iconAnchor: [size / 2, size / 2],
   });
 }
+
+const popupPin = (name: string) =>
+  `<img src="${pinSrc(name)}" alt="" style="width:15px;height:15px;display:inline;vertical-align:-3px">`;
 
 export default function MapTab() {
   const mapRef = useRef<HTMLDivElement>(null);
@@ -154,20 +146,20 @@ export default function MapTab() {
       const icon = makeIcon(`${cityColor}99`, 13, String(i + 1));
 
       const hole = holes[i];
-      const typeIcon = coord.bar ? TYPE_ICONS[coord.bar.type] || '🍺' : '🍺';
+      const typeIcon = pinSrc(venueIcon(coord.bar?.type));
 
       // Every interpolation below is escaped: hole.name/drink/time come from
       // shared `?course=` links and are attacker-controllable.
       const popup = `
         <div style="font-family:sans-serif;min-width:180px;">
           <div style="font-size:14px;font-weight:700;margin-bottom:4px;">${i + 1}. ${escapeHtml(hole.name)}</div>
-          ${coord.bar ? `<div style="font-size:11px;color:#666;margin-bottom:6px;">📍 ${escapeHtml(coord.bar.address)}${coord.bar.district ? ` · ${escapeHtml(coord.bar.district)}` : ''}</div>` : ''}
+          ${coord.bar ? `<div style="font-size:11px;color:#666;margin-bottom:6px;">${popupPin('head-location')} ${escapeHtml(coord.bar.address)}${coord.bar.district ? ` · ${escapeHtml(coord.bar.district)}` : ''}</div>` : ''}
           <div style="display:flex;gap:6px;margin-bottom:6px;">
-            <span style="padding:2px 8px;border-radius:10px;font-size:11px;font-weight:600;background:${cityColor}22;color:${cityColor}">${typeIcon} ${escapeHtml(coord.bar?.type || 'bar')}</span>
-            <span style="padding:2px 8px;border-radius:10px;font-size:11px;font-weight:600;background:#f0f0f0;color:#333">⛳ Par ${escapeHtml(hole.par)}</span>
+            <span style="padding:2px 8px;border-radius:10px;font-size:11px;font-weight:600;background:${cityColor}22;color:${cityColor}"><img src="${typeIcon}" alt="" style="width:16px;height:16px;display:inline;vertical-align:-3px"> ${escapeHtml(coord.bar?.type || 'bar')}</span>
+            <span style="padding:2px 8px;border-radius:10px;font-size:11px;font-weight:600;background:#f0f0f0;color:#333">${popupPin('tab-course')} Par ${escapeHtml(hole.par)}</span>
           </div>
-          <div style="font-size:12px;color:#444;">🍺 ${escapeHtml(neutralizeDrinkLabel(hole.drink, alcoholFreeMode, lang))}</div>
-          <div style="font-size:11px;color:#888;margin-top:4px;">🕐 ${escapeHtml(hole.time)}</div>
+          <div style="font-size:12px;color:#444;">${popupPin('moment-water')} ${escapeHtml(neutralizeDrinkLabel(hole.drink, alcoholFreeMode, lang))}</div>
+          <div style="font-size:11px;color:#888;margin-top:4px;">${popupPin('head-clock')} ${escapeHtml(hole.time)}</div>
           <button type="button" data-pg-nav
              style="display:inline-block;margin-top:8px;padding:4px 12px;border-radius:8px;font-size:12px;font-weight:600;background:${cityColor};color:white;text-decoration:none;border:none;cursor:pointer;">
              Route
@@ -258,7 +250,7 @@ export default function MapTab() {
           if (idx === -1) return;
           const updated =
             current.slice(0, idx) +
-            `<div style="margin-top:6px;font-size:11px;opacity:0.7">🚶 ~${walkMins} min walk to next stop</div>` +
+            `<div style="margin-top:6px;font-size:11px;opacity:0.7">${popupPin('head-walker')} ~${walkMins} min walk to next stop</div>` +
             current.slice(idx);
           popup.setContent(updated);
         });
@@ -340,7 +332,7 @@ export default function MapTab() {
   if (!hasCoords) {
     return (
       <div className="flex flex-col items-center justify-center h-full p-6 text-center">
-        <MapIcon className="w-10 h-10 mb-4 text-muted-foreground" aria-hidden="true" />
+        <PinIcon name="tab-map" className="w-12 h-12 mb-4" />
         <p className="text-foreground font-display text-lg mb-2">{t('map.noData')}</p>
         <p className="text-muted-foreground text-sm">
           {t('map.noDataDesc')}
@@ -351,7 +343,8 @@ export default function MapTab() {
 
   return (
     <div className="relative h-full w-full">
-      <div ref={mapRef} className="h-full w-full" style={{ minHeight: '300px' }} />
+      {/* isolate: keeps Leaflet's z-indexes (up to 1000) from covering sheets and dialogs */}
+      <div ref={mapRef} className="isolate h-full w-full" style={{ minHeight: '300px' }} />
       <MapAreaSelect
         map={mapReady}
         city={city}

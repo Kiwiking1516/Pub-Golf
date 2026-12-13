@@ -1,6 +1,6 @@
-import { ChevronLeft } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import { useLanguage } from '@/context/LanguageContext';
+import Glyph from '@/components/Glyph';
 
 export default function Privacy() {
   const navigate = useNavigate();
@@ -13,7 +13,7 @@ export default function Privacy() {
           className="flex items-center gap-1 text-sand text-sm mb-4 tap-target hover:text-foreground transition-colors"
           aria-label="Back"
         >
-          <ChevronLeft className="w-5 h-5" />
+          <Glyph name="chevron-left" className="w-5 h-5" />
         </button>
         <article className="prose prose-invert max-w-none text-foreground">
           <p className="whitespace-pre-line text-sm leading-relaxed text-foreground/90">

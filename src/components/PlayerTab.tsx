@@ -1,12 +1,12 @@
 import { useState } from 'react';
 import { useGame } from '@/context/GameContext';
 import { useLanguage } from '@/context/LanguageContext';
-import { getSecondCourseInfo } from '@/data/cities';
-import { Plus, X, Beer } from 'lucide-react';
 import { neutralizeDrinkLabel } from '@/utils/alcoholFree';
+import PinIcon from '@/components/PinIcon';
+import Glyph from '@/components/Glyph';
 
 export default function PlayerTab() {
-  const { players, addPlayer, removePlayer, holes, mode, city, startGame, gameStarted, isGreenMode, alcoholFreeMode } = useGame();
+  const { players, addPlayer, removePlayer, holes, mode, city, startGame, gameStarted, isGreenMode, alcoholFreeMode, scores, penalties } = useGame();
   const { t, lang } = useLanguage();
   const [input, setInput] = useState('');
   const [error, setError] = useState('');
@@ -14,8 +14,6 @@ export default function PlayerTab() {
   const accentClass = isGreenMode ? 'text-green-accent' : 'text-gold';
   const borderAccent = isGreenMode ? 'border-green-accent' : 'border-gold';
   const bgAccent = isGreenMode ? 'gradient-green' : 'gradient-gold';
-
-  const secondCourseRaw = city ? getSecondCourseInfo(city) : null;
 
   const handleAdd = () => {
     setError('');
@@ -27,11 +25,17 @@ export default function PlayerTab() {
     setInput('');
   };
 
+  // Only a player with something to lose gets asked.
+  const handleRemove = (p: string) => {
+    if ((scores[p] || penalties[p]) && !window.confirm(`${p}: ${t('player.removeConfirm')}`)) return;
+    removePlayer(p);
+  };
+
   const totalPar = holes.reduce((s, h) => s + h.par, 0);
 
   const modeName = isGreenMode && city
-    ? `${secondCourseRaw?.emoji || ''} ${t(`course2.${city}.name`)}`
-    : <span className="inline-flex items-center gap-1"><Beer className="w-4 h-4" aria-hidden="true" />Pub Golf</span>;
+    ? <span className="inline-flex items-center gap-1 justify-center"><PinIcon name={`course-${city}`} className="w-6 h-6" />{t(`course2.${city}.name`)}</span>
+    : <span className="inline-flex items-center gap-1"><PinIcon name="tab-game" className="w-5 h-5" />Pub Golf</span>;
   const modeDesc = isGreenMode && city
     ? neutralizeDrinkLabel(t(`course2.${city}.drink`), alcoholFreeMode, lang)
     : alcoholFreeMode ? t('mode.mix.af') : t('mode.mix');
@@ -46,7 +50,7 @@ export default function PlayerTab() {
           {holes.length} {t('player.holes')} · Par {totalPar} · {modeDesc}
         </p>
         {isGreenMode && city && t(`course2.${city}.warning`) !== `course2.${city}.warning` && (
-          <p className="text-penalty text-[10px] mt-1">{t(`course2.${city}.warning`)}</p>
+          <p className="text-penalty text-[10px] mt-1 flex items-center justify-center gap-1"><PinIcon name="head-warning" className="w-4 h-4" />{t(`course2.${city}.warning`)}</p>
         )}
       </div>
 
@@ -64,7 +68,7 @@ export default function PlayerTab() {
           onClick={handleAdd}
           className={`${bgAccent} text-primary-foreground rounded-lg px-4 tap-target font-bold text-lg transition-transform active:scale-95`}
         >
-          <Plus className="w-5 h-5" />
+          <Glyph name="plus" className="w-5 h-5" />
         </button>
       </div>
       {error && <p className="text-penalty text-xs mb-2">{error}</p>}
@@ -78,10 +82,10 @@ export default function PlayerTab() {
             <span className={`font-display font-bold ${accentClass} w-6 text-center`}>{i + 1}</span>
             <span className="flex-1 text-foreground font-medium">{p}</span>
             <button
-              onClick={() => removePlayer(p)}
+              onClick={() => handleRemove(p)}
               className="text-muted-foreground hover:text-penalty transition-colors tap-target flex items-center justify-center"
             >
-              <X className="w-5 h-5" />
+              <Glyph name="close" className="w-5 h-5" />
             </button>
           </div>
         ))}
@@ -92,7 +96,7 @@ export default function PlayerTab() {
           onClick={startGame}
           className={`mt-4 w-full ${bgAccent} text-primary-foreground font-display font-bold text-lg py-4 rounded-xl tap-target transition-transform active:scale-[0.98] animate-fade-in`}
         >
-          {t('player.start')}
+          <PinIcon name="tab-course" className="w-6 h-6 mr-2 align-[-5px]" />{t('player.start')}
         </button>
       )}
       {gameStarted && players.length >= 1 && (

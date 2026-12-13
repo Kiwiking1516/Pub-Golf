@@ -1,8 +1,10 @@
 import { ReactNode, useMemo, useState } from 'react';
-import { Search, X, Plus, House, Beer, GlassWater, Trees, Martini, Clover, Volleyball, Sparkles, type LucideIcon } from 'lucide-react';
 import { Input } from '@/components/ui/input';
 import { useLanguage } from '@/context/LanguageContext';
 import { PubLocation } from '@/types/game';
+import PinIcon from '@/components/PinIcon';
+import { venueIcon } from '@/utils/pinIcons';
+import Glyph from '@/components/Glyph';
 
 /**
  * Searchable, district-grouped pub list.
@@ -16,18 +18,6 @@ import { PubLocation } from '@/types/game';
  * Renders as a fragment: a fixed-height header followed by a flex-1 scroll
  * area. The caller supplies the flex column that contains them.
  */
-
-const TYPE_ICONS: Record<string, LucideIcon> = {
-  brauhaus: House,
-  kneipe: Beer,
-  bar: GlassWater,
-  biergarten: Trees,
-  cocktailbar: Martini,
-  irish: Clover,
-  sportbar: Volleyball,
-  szene: Sparkles,
-  craft: Beer,
-};
 
 interface Props {
   bars: PubLocation[];
@@ -123,7 +113,7 @@ export default function PubList({
       <div className="flex-shrink-0 bg-background border-b border-border px-4 py-3 pt-safe">
         <div className="flex items-center gap-2">
           <div className="relative flex-1">
-            <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
+            <Glyph name="search" className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
             <Input
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
@@ -135,7 +125,7 @@ export default function PubList({
                 onClick={() => setSearchQuery('')}
                 className="absolute right-3 top-1/2 -translate-y-1/2 text-muted-foreground"
               >
-                <X className="w-4 h-4" />
+                <Glyph name="close" className="w-4 h-4" />
               </button>
             )}
           </div>
@@ -185,7 +175,6 @@ function BarRow({
   cityColor: string;
   onToggle: () => void;
 }) {
-  const TypeIcon = TYPE_ICONS[bar.type] || Beer;
 
   return (
     <button
@@ -197,7 +186,7 @@ function BarRow({
       }`}
     >
       <span className="flex items-center justify-center flex-shrink-0 w-7">
-        <TypeIcon className="w-4 h-4" aria-hidden="true" />
+        <PinIcon name={venueIcon(bar.type)} className="w-7 h-7" />
       </span>
       <div className="flex-1 min-w-0">
         <div className="text-sm font-semibold text-foreground truncate">{bar.name}</div>
@@ -213,7 +202,7 @@ function BarRow({
           </div>
         ) : (
           <div className="w-7 h-7 rounded-full flex items-center justify-center border border-border text-muted-foreground">
-            <Plus className="w-3.5 h-3.5" />
+            <Glyph name="plus" className="w-3.5 h-3.5" />
           </div>
         )}
       </div>

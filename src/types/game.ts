@@ -8,7 +8,6 @@ export type RuleType = 'handicap' | 'bonus' | 'fun' | 'special';
 export interface CityConfig {
   id: CityId;
   name: string;
-  emoji: string;
   tagline: string;
   accentHue: number;
   accentSaturation: number;
@@ -30,7 +29,6 @@ export interface Hole {
 
 export interface Rule {
   id: string;
-  emoji: string;
   name: string;
   type: RuleType;
   shortEffect: string;

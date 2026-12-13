@@ -1,6 +1,5 @@
 import { useState, useRef, useEffect, useCallback, useMemo } from 'react';
 import L from 'leaflet';
-import { Route, X, Shuffle, Map, List, LocateFixed } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import PubList from '@/components/PubList';
 import { useGame } from '@/context/GameContext';
@@ -9,6 +8,8 @@ import { getBarsForCity, optimizeRoute, distanceKm } from '@/data/pubs';
 import { buildHolesFromPubs } from '@/utils/buildHoles';
 import { CityId, PubLocation } from '@/types/game';
 import { toast } from 'sonner';
+import Glyph from '@/components/Glyph';
+import { useConfirmDiscard } from '@/hooks/use-confirm-discard';
 
 const CITY_COLORS: Record<string, string> = {
   münchen: '#d4af37',
@@ -47,6 +48,7 @@ interface Props {
 export default function MapCourseBuilder({ map, city, active, onToggle }: Props) {
   const { setCustomHoles, setActiveTab, setMode, mode } = useGame();
   const { t } = useLanguage();
+  const confirmDiscard = useConfirmDiscard();
 
   const [selectedBars, setSelectedBars] = useState<PubLocation[]>([]);
   const [showMap, setShowMap] = useState(false);
@@ -214,6 +216,7 @@ export default function MapCourseBuilder({ map, city, active, onToggle }: Props)
 
   const generateCourse = () => {
     if (selectedBars.length < 2) return;
+    if (!confirmDiscard()) return;
 
     const holes = buildHolesFromPubs(selectedBars, city as CityId | null);
 
@@ -239,14 +242,14 @@ export default function MapCourseBuilder({ map, city, active, onToggle }: Props)
       {/* Toggle button */}
       <button
         onClick={onToggle}
-        className="absolute top-32 right-2.5 z-[1000] w-10 h-10 rounded-lg flex items-center justify-center shadow-lg transition-colors"
+        className="absolute top-32 right-2.5 z-10 w-10 h-10 rounded-lg flex items-center justify-center shadow-lg transition-colors"
         style={{
           background: active ? cityColor : 'hsl(var(--card))',
           color: active ? '#fff' : 'hsl(var(--foreground))',
         }}
         title={t('map.buildCourse')}
       >
-        <Route className="w-5 h-5" />
+        <Glyph name="route" className="w-5 h-5" />
       </button>
 
       {/* Full-screen overlay when active and showing list */}
@@ -273,7 +276,7 @@ export default function MapCourseBuilder({ map, city, active, onToggle }: Props)
                       >
                         <span className="font-bold" style={{ color: cityColor }}>{i + 1}</span>
                         <span className="truncate max-w-[80px]">{bar.name}</span>
-                        <X className="w-3 h-3 text-muted-foreground" />
+                        <Glyph name="close" className="w-3 h-3 text-muted-foreground" />
                       </button>
                     ))}
                   </div>
@@ -291,7 +294,7 @@ export default function MapCourseBuilder({ map, city, active, onToggle }: Props)
                   disabled={locating}
                   className="w-full flex items-center gap-3 py-3 px-3 rounded-xl mb-3 border-2 border-primary/30 bg-primary/5 hover:bg-primary/10 transition-colors tap-target text-left"
                 >
-                  <LocateFixed className="w-5 h-5 text-primary flex-shrink-0" />
+                  <Glyph name="locate" className="w-5 h-5 text-primary " />
                   <span className="text-sm font-semibold text-foreground">
                     {locating ? t('map.findingLocation') : t('map.startFromLocation')}
                   </span>
@@ -305,13 +308,13 @@ export default function MapCourseBuilder({ map, city, active, onToggle }: Props)
                   className="flex-shrink-0 w-10 h-10 rounded-lg flex items-center justify-center bg-muted text-foreground"
                   title={t('map.showMap')}
                 >
-                  <Map className="w-5 h-5" />
+                  <Glyph name="map" className="w-5 h-5" />
                 </button>
                 <button
                   onClick={onToggle}
                   className="flex-shrink-0 w-10 h-10 rounded-lg flex items-center justify-center bg-muted text-foreground"
                 >
-                  <X className="w-5 h-5" />
+                  <Glyph name="close" className="w-5 h-5" />
                 </button>
               </>
             }
@@ -334,7 +337,7 @@ export default function MapCourseBuilder({ map, city, active, onToggle }: Props)
                   className="gap-1"
                   disabled={locating}
                 >
-                  <LocateFixed className="w-3.5 h-3.5" />
+                  <Glyph name="locate" className="w-3.5 h-3.5" />
                   {t('map.sortFromHere')}
                 </Button>
               )}
@@ -345,7 +348,7 @@ export default function MapCourseBuilder({ map, city, active, onToggle }: Props)
                 className="gap-1"
                 disabled={selectedBars.length < 2}
               >
-                <Shuffle className="w-3.5 h-3.5" />
+                <Glyph name="shuffle" className="w-3.5 h-3.5" />
                 {t('map.optimizeRoute')}
               </Button>
               <Button
@@ -371,9 +374,9 @@ export default function MapCourseBuilder({ map, city, active, onToggle }: Props)
       {active && showMap && (
         <button
           onClick={() => setShowMap(false)}
-          className="fixed top-3 left-3 z-[1001] flex items-center gap-1.5 px-3 py-2 rounded-lg bg-card/95 backdrop-blur-sm shadow-lg border border-border text-sm font-medium text-foreground"
+          className="absolute top-2 left-14 z-10 flex items-center gap-1.5 px-3 py-2 rounded-lg bg-card/95 backdrop-blur-sm shadow-lg border border-border text-sm font-medium text-foreground"
         >
-          <List className="w-4 h-4" />
+          <Glyph name="list" className="w-4 h-4" />
           {t('map.showList')}
         </button>
       )}

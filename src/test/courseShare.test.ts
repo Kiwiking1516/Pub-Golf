@@ -53,3 +53,23 @@ describe('course encode/decode round-trip', () => {
     expect(decodeCourse('')).toBeNull();
   });
 });
+
+describe('AD2 — a broken shared link is rejected, not half-loaded', () => {
+  const link = (patch: object) => btoa(unescape(encodeURIComponent(
+    JSON.stringify({ v: 1, c: 'münchen', m: 'biergolf', h: [['Bar', 'Beer', 4]], ...patch }),
+  )));
+
+  it('accepts a well-formed one', () => {
+    expect(decodeCourse(link({}))?.holes).toHaveLength(1);
+  });
+
+  it.each([
+    ['unknown city', { c: 'xx' }],
+    ['unknown mode', { m: 'zzz' }],
+    ['no holes', { h: [] }],
+    ['hole without a name', { h: [[null, 'Beer', 4]] }],
+    ['hole without a numeric par', { h: [['Bar', 'Beer', 'four']] }],
+  ])('rejects %s', (_, patch) => {
+    expect(decodeCourse(link(patch))).toBeNull();
+  });
+});

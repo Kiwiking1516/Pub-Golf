@@ -5,6 +5,8 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { fetchOverpass } from '@/lib/overpass';
 import { classifyType } from '@/lib/classifyType';
+import Glyph from '@/components/Glyph';
+import PinIcon from '@/components/PinIcon';
 
 // ─── Types ────────────────────────────────────────────────────────────────────
 
@@ -487,7 +489,7 @@ export default function ScraperPage() {
         {/* Header */}
         <div className="mb-8">
           <div className="flex items-center gap-2 mb-1">
-            <span className="text-2xl">🍺</span>
+            <PinIcon name="venue-kneipe" className="w-8 h-8" />
             <h1 className="text-2xl font-bold text-foreground">City Scraper</h1>
             <span className="text-xs bg-yellow-500/20 text-yellow-400 border border-yellow-500/40 px-2 py-0.5 rounded-full font-mono">
               DEV ONLY
@@ -544,7 +546,7 @@ export default function ScraperPage() {
               disabled={!cityInput.trim() || isWorking}
               className="w-full"
             >
-              {phase === 'geocoding' ? 'Looking up…' : 'Find City →'}
+              {phase === 'geocoding' ? 'Looking up…' : <>Find City <Glyph name="arrow-right" className="w-4 h-4" /></>}
             </Button>
           </div>
         )}
@@ -636,7 +638,7 @@ export default function ScraperPage() {
         {/* Scrape button */}
         {phase === 'geocoded' && (
           <Button onClick={() => handleScrape(false)} className="w-full mt-4">
-            Scrape Bars →
+            Scrape Bars <Glyph name="arrow-right" className="w-4 h-4 ml-1.5" />
           </Button>
         )}
 
@@ -658,7 +660,7 @@ export default function ScraperPage() {
                   }>
                     {p.status === 'done'     ? p.count :
                      p.status === 'fetching' ? '…' :
-                     p.status === 'error'    ? '⚠' : '—'}
+                     p.status === 'error'    ? <PinIcon name="head-warning" className="w-3.5 h-3.5" /> : '—'}
                   </span>
                 </div>
               ))}
@@ -696,7 +698,7 @@ export default function ScraperPage() {
                 </div>
 
                 <Button onClick={handleDownload} disabled={failed.length > 0} className="w-full text-base py-5">
-                  ↓ Download {cityMatch.key}.json
+                  <Glyph name="arrow-down" className="w-4 h-4 mr-1.5" /> Download {cityMatch.key}.json
                 </Button>
 
                 <div className="p-4 bg-white/5 border border-white/10 rounded-lg space-y-2">
@@ -715,7 +717,7 @@ export default function ScraperPage() {
                     <li>
                       Wire city in{' '}
                       <code className="text-foreground/40 font-mono text-xs">src/data/cities.ts</code>
-                      {' '}(emoji, tagline, accent)
+                      {' '}(tagline, accent)
                     </li>
                   </ol>
                 </div>

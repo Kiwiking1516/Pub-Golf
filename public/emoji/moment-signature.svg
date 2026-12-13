@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><g transform="translate(0 1.2)"><polygon data-z="0" fill="#8F7330" points="32,3.5 41.09,20.49 60.06,23.88 46.7,37.78 49.34,56.87 32,48.46 14.66,56.87 17.3,37.78 3.94,23.88 22.91,20.49" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <polygon data-z="0" fill="#8F7330" points="32,12.5 38.55,23.99 51.5,26.67 42.59,36.44 44.05,49.58 32,44.14 19.95,49.58 21.41,36.44 12.5,26.67 25.45,23.99" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#8F7330" cx="32" cy="34" r="10.5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  </g><polygon data-z="0" fill="#C9A74A" points="32,3.5 41.09,20.49 60.06,23.88 46.7,37.78 49.34,56.87 32,48.46 14.66,56.87 17.3,37.78 3.94,23.88 22.91,20.49" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <polygon data-z="0" fill="#C9A74A" points="32,12.5 38.55,23.99 51.5,26.67 42.59,36.44 44.05,49.58 32,44.14 19.95,49.58 21.41,36.44 12.5,26.67 25.45,23.99" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#C9A74A" cx="32" cy="34" r="10.5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <polygon data-z="0" fill="#0A170A" points="32,3.5 41.09,20.49 60.06,23.88 46.7,37.78 49.34,56.87 32,48.46 14.66,56.87 17.3,37.78 3.94,23.88 22.91,20.49" />
+  <polygon data-z="0" fill="#0A170A" points="32,12.5 38.55,23.99 51.5,26.67 42.59,36.44 44.05,49.58 32,44.14 19.95,49.58 21.41,36.44 12.5,26.67 25.45,23.99" />
+  <circle data-z="0" fill="#0A170A" cx="32" cy="34" r="10.5" />
+  <polygon data-z="1" fill="#C9A74A" points="32,6 39.62,22.52 57.68,24.66 44.33,37 47.87,54.84 32,45.96 16.13,54.84 19.67,37 6.32,24.66 24.38,22.52" />
+  <polygon data-z="2" fill="#E0C46E" points="32,15 37.08,26.01 49.12,27.44 40.22,35.67 42.58,47.56 32,41.64 21.42,47.56 23.78,35.67 14.88,27.44 26.92,26.01" />
+  <circle data-z="3" fill="#F5ECD6" cx="32" cy="34" r="8" />
+<defs><clipPath id="c"><polygon data-z="0" fill="#0A170A" points="32,3.5 41.09,20.49 60.06,23.88 46.7,37.78 49.34,56.87 32,48.46 14.66,56.87 17.3,37.78 3.94,23.88 22.91,20.49" />
+  <polygon data-z="0" fill="#0A170A" points="32,12.5 38.55,23.99 51.5,26.67 42.59,36.44 44.05,49.58 32,44.14 19.95,49.58 21.41,36.44 12.5,26.67 25.45,23.99" />
+  <circle data-z="0" fill="#0A170A" cx="32" cy="34" r="10.5" />
+  </clipPath></defs><g clip-path="url(#c)"><ellipse cx="20" cy="12" rx="24" ry="12" fill="#F5ECD6" opacity="0.18" transform="rotate(-30 20 12)" /></g></svg>

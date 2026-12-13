@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
-import { Footprints, MapPin, Share2 } from 'lucide-react';
 import { useLanguage } from '@/context/LanguageContext';
 import { CITIES } from '@/data/cities';
 import LanguageToggle from './LanguageToggle';
+import PinIcon from '@/components/PinIcon';
 
 // Storage keys kept stable from the previous build so returning users
 // who already dismissed the gate continue to see the app directly.
@@ -50,9 +50,9 @@ export default function ResponsibilityGate({ children }: ResponsibilityGateProps
   if (accepted) return <>{children}</>;
 
   const pills: Pill[] = [
-    { icon: <Footprints className="w-6 h-6" aria-hidden="true" />, titleKey: 'welcome.pill1.title', descKey: 'welcome.pill1.desc' },
-    { icon: <MapPin className="w-6 h-6" aria-hidden="true" />, titleKey: 'welcome.pill2.title', descKey: 'welcome.pill2.desc' },
-    { icon: <Share2 className="w-6 h-6" aria-hidden="true" />, titleKey: 'welcome.pill3.title', descKey: 'welcome.pill3.desc' },
+    { icon: <PinIcon name="head-walker" className="w-8 h-8" />, titleKey: 'welcome.pill1.title', descKey: 'welcome.pill1.desc' },
+    { icon: <PinIcon name="head-location" className="w-8 h-8" />, titleKey: 'welcome.pill2.title', descKey: 'welcome.pill2.desc' },
+    { icon: <PinIcon name="head-share" className="w-8 h-8" />, titleKey: 'welcome.pill3.title', descKey: 'welcome.pill3.desc' },
   ];
 
   return (

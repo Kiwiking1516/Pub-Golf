@@ -1,9 +1,9 @@
 import * as SheetPrimitive from "@radix-ui/react-dialog";
 import { cva, type VariantProps } from "class-variance-authority";
-import { X } from "lucide-react";
 import * as React from "react";
 
 import { cn } from "@/lib/utils";
+import Glyph from '@/components/Glyph';
 
 const Sheet = SheetPrimitive.Root;
 
@@ -61,7 +61,7 @@ const SheetContent = React.forwardRef<React.ElementRef<typeof SheetPrimitive.Con
         {children}
         {!hideClose && (
           <SheetPrimitive.Close className="absolute right-4 [top:max(1rem,env(safe-area-inset-top,1rem))] rounded-sm opacity-70 ring-offset-background transition-opacity data-[state=open]:bg-secondary hover:opacity-100 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 disabled:pointer-events-none">
-            <X className="h-4 w-4" />
+            <Glyph name="close" className="w-4 h-4" />
             <span className="sr-only">Close</span>
           </SheetPrimitive.Close>
         )}

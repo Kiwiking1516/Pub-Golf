@@ -1,19 +1,20 @@
 export interface ScoreInfo {
   label: string;
-  emoji: string;
+  /** Name of the pin icon, see utils/pinIcons. */
+  icon: string;
   colorClass: string;
   isCircle: boolean;
 }
 
 export function getScoreInfo(score: number, par: number): ScoreInfo {
   const diff = score - par;
-  if (diff <= -3) return { label: 'Albatross', emoji: '🦅🦅', colorClass: 'bg-score-albatross text-background', isCircle: true };
-  if (diff === -2) return { label: 'Eagle', emoji: '🦅', colorClass: 'bg-score-eagle text-background', isCircle: true };
-  if (diff === -1) return { label: 'Birdie', emoji: '🐦', colorClass: 'bg-score-birdie text-background', isCircle: true };
-  if (diff === 0) return { label: 'Par', emoji: '✅', colorClass: 'bg-score-par text-background', isCircle: false };
-  if (diff === 1) return { label: 'Bogey', emoji: '', colorClass: 'bg-score-bogey text-background', isCircle: false };
-  if (diff === 2) return { label: 'Double', emoji: '💀', colorClass: 'bg-score-double text-background', isCircle: false };
-  return { label: 'Triple', emoji: '☠️', colorClass: 'bg-score-triple text-background', isCircle: false };
+  if (diff <= -3) return { label: 'Albatross', icon: 'score-albatross', colorClass: 'bg-score-albatross text-background', isCircle: true };
+  if (diff === -2) return { label: 'Eagle', icon: 'score-eagle', colorClass: 'bg-score-eagle text-background', isCircle: true };
+  if (diff === -1) return { label: 'Birdie', icon: 'score-birdie', colorClass: 'bg-score-birdie text-background', isCircle: true };
+  if (diff === 0) return { label: 'Par', icon: 'score-par', colorClass: 'bg-score-par text-background', isCircle: false };
+  if (diff === 1) return { label: 'Bogey', icon: 'score-bogey', colorClass: 'bg-score-bogey text-background', isCircle: false };
+  if (diff === 2) return { label: 'Double', icon: 'score-double', colorClass: 'bg-score-double text-background', isCircle: false };
+  return { label: 'Triple', icon: 'score-triple', colorClass: 'bg-score-triple text-background', isCircle: false };
 }
 
 export function getScoreColor(score: number, par: number): string {

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><g transform="translate(0 1.2)"><circle data-z="0" fill="#8F7330" cx="32.0" cy="32.0" r="26.6" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  </g><circle data-z="0" fill="#C9A74A" cx="32.0" cy="32.0" r="26.6" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#0A170A" cx="32.0" cy="32.0" r="26.6" />
+  <circle data-z="1" fill="#8F7330" cx="32.0" cy="32.0" r="24.0" />
+  <circle data-z="2" fill="#F5ECD6" cx="32.0" cy="32.0" r="20.0" />
+  <polygon data-z="3" fill="#0A170A" points="34.5,32.0 34.5,18.0 29.5,18.0 29.5,32.0" />
+  <circle data-z="3" fill="#0A170A" cx="32.0" cy="32.0" r="2.5" />
+  <circle data-z="3" fill="#0A170A" cx="32.0" cy="18.0" r="2.5" />
+  <polygon data-z="3" fill="#0A170A" points="30.8,34.2 41.8,40.2 44.2,35.8 33.2,29.8" />
+  <circle data-z="3" fill="#0A170A" cx="32.0" cy="32.0" r="2.5" />
+  <circle data-z="3" fill="#0A170A" cx="43.0" cy="38.0" r="2.5" />
+  <circle data-z="4" fill="#E7875A" cx="32.0" cy="32.0" r="3.5" />
+<defs><clipPath id="c"><circle data-z="0" fill="#0A170A" cx="32.0" cy="32.0" r="26.6" />
+  </clipPath></defs><g clip-path="url(#c)"><ellipse cx="20" cy="12" rx="24" ry="12" fill="#F5ECD6" opacity="0.18" transform="rotate(-30 20 12)" /></g></svg>

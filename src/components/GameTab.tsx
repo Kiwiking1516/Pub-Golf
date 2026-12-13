@@ -3,13 +3,13 @@ import { useLanguage } from '@/context/LanguageContext';
 import { getSecondCourseInfo } from '@/data/cities';
 import { getScoreInfo, getScoreColor, formatScoreVsPar, getTotalScoreColor } from '@/utils/scoring';
 import { getRuleById } from '@/data/rules';
-import { ChevronDown, ChevronUp, ChevronLeft, ChevronRight, Trophy, Beer, Dices, X, RefreshCw, Plus, Navigation as NavigationIcon, Medal, Sparkles, Check } from 'lucide-react';
 
-const RANK_MEDAL_COLORS = ['text-gold', 'text-slate-400', 'text-amber-700'];
 import { useState, useEffect, useRef } from 'react';
 import { toast } from 'sonner';
 import MapChoiceDialog from './MapChoiceDialog';
 import { neutralizeDrinkLabel } from '@/utils/alcoholFree';
+import PinIcon from '@/components/PinIcon';
+import Glyph from '@/components/Glyph';
 
 function ProgressBar() {
   const { holes, currentHole, setCurrentHole, scores, players, isGreenMode } = useGame();
@@ -63,8 +63,8 @@ function HoleInfoCard() {
 
   return (
     <div className={`mx-4 rounded-xl border-2 ${borderClass} ${isSignature ? 'bg-gold/5' : 'bg-card'} p-4 relative`}>
-      {isTurn && <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-green-accent text-background text-[10px] font-bold px-3 py-0.5 rounded-full">{t('game.turn')}</div>}
-      {isFinale && <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-score-albatross text-background text-[10px] font-bold px-3 py-0.5 rounded-full">{t('game.finale')}</div>}
+      {isTurn && <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-green-accent text-background text-[10px] font-bold px-3 py-0.5 rounded-full"><PinIcon name="moment-turn" className="w-4 h-4 align-[-3px] mr-1" />{t('game.turn')}</div>}
+      {isFinale && <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-score-albatross text-background text-[10px] font-bold px-3 py-0.5 rounded-full"><PinIcon name="moment-finale" className="w-4 h-4 align-[-3px] mr-1" />{t('game.finale')}</div>}
       <div className="flex items-start justify-between">
         <div>
           <div className="flex items-center gap-2 mb-1">
@@ -81,14 +81,14 @@ function HoleInfoCard() {
                 className="text-sand hover:text-foreground transition-colors tap-target mb-0.5"
                 title={t('game.navigate')}
               >
-                <NavigationIcon size={16} />
+                <Glyph name="navigation" />
               </button>
             )}
           </div>
           <p className="text-sand text-sm">{neutralizeDrinkLabel(hole.drink, alcoholFreeMode, lang)}</p>
           {isGreenMode && secondCourse && (
             <span className="inline-block mt-1 text-[10px] bg-green-accent/20 text-green-accent px-2 py-0.5 rounded-full font-bold">
-              {secondCourse.emoji} {scName.toUpperCase()} {currentHole + 1}/{holes.length}
+              <PinIcon name={`course-${city}`} className="w-4 h-4 align-[-3px] mr-1" />{scName.toUpperCase()} {currentHole + 1}/{holes.length}
             </span>
           )}
         </div>
@@ -99,6 +99,7 @@ function HoleInfoCard() {
       </div>
       {hole.flags.includes('signature') && (
         <div className="mt-2 flex items-center gap-1">
+          <PinIcon name="moment-signature" className="w-5 h-5" />
           <span className="text-gold text-xs">{t('game.signatureHole')}</span>
         </div>
       )}
@@ -181,7 +182,7 @@ function RulesPanel({ isFirstVisit }: { isFirstVisit: boolean }) {
     <div className={`mx-4 mt-3 rounded-lg border ${isSurpriseArrival ? 'border-rule-fun bg-rule-fun/15' : 'border-rule-fun/60 bg-rule-fun/10'}`}>
       <div className="bg-rule-fun/20 px-3 py-2">
         <span className="text-rule-fun text-xs font-bold inline-flex items-center gap-1">
-          <Dices className="w-3.5 h-3.5" aria-hidden="true" />
+          <PinIcon name="moment-dice" className="w-4 h-4" />
           {count > 0 ? `${count} ${count > 1 ? t('game.specialRulesPlural') : t('game.specialRules')}` : t('game.noRules')}
         </span>
       </div>
@@ -205,7 +206,7 @@ function RulesPanel({ isFirstVisit }: { isFirstVisit: boolean }) {
       {rollResult === 'none' && (
         <div className="px-3 pt-2 text-center animate-fade-in">
           <span className="text-sand text-sm inline-flex items-center gap-1">
-            <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />{t('game.noRuleRolled')}
+            <PinIcon name="head-clover" className="w-4 h-4" />{t('game.noRuleRolled')}
           </span>
         </div>
       )}
@@ -217,7 +218,7 @@ function RulesPanel({ isFirstVisit }: { isFirstVisit: boolean }) {
             disabled={rolling}
             className={`w-full py-2.5 rounded-lg text-sm font-bold bg-rule-fun/25 hover:bg-rule-fun/35 text-rule-fun flex items-center justify-center gap-2 tap-target transition-all ${rolling ? 'animate-pulse' : ''} ${pulseButton ? 'animate-pulse ring-2 ring-rule-fun/50' : ''}`}
           >
-            <Dices className={`w-4 h-4 ${rolling ? 'animate-spin' : ''}`} /> {rolling ? '...' : t('game.rollRule')}
+            <PinIcon name="moment-dice" className={`w-6 h-6 ${rolling ? 'animate-spin' : ''}`} /> {rolling ? '...' : t('game.rollRule')}
           </button>
         ) : (
           <div className="flex gap-2">
@@ -226,14 +227,14 @@ function RulesPanel({ isFirstVisit }: { isFirstVisit: boolean }) {
               disabled={rolling}
               className={`flex-1 py-2.5 rounded-lg text-sm font-bold bg-score-bogey/20 hover:bg-score-bogey/30 text-score-bogey flex items-center justify-center gap-2 tap-target transition-all ${rolling && rollingType === 'reroll' ? 'animate-pulse' : ''}`}
             >
-              <RefreshCw className={`w-4 h-4 ${rolling && rollingType === 'reroll' ? 'animate-spin' : ''}`} /> {rolling && rollingType === 'reroll' ? '...' : t('game.reRoll')}
+              <Glyph name="refresh" className={`w-4 h-4 ${rolling && rollingType === 'reroll' ? 'animate-spin' : ''}`} /> {rolling && rollingType === 'reroll' ? '...' : t('game.reRoll')}
             </button>
             <button
               onClick={() => doRoll('add')}
               disabled={rolling}
               className={`flex-1 py-2.5 rounded-lg text-sm font-bold bg-rule-fun/25 hover:bg-rule-fun/35 text-rule-fun flex items-center justify-center gap-2 tap-target transition-all ${rolling && rollingType === 'add' ? 'animate-pulse' : ''}`}
             >
-              <Plus className={`w-4 h-4 ${rolling && rollingType === 'add' ? 'animate-spin' : ''}`} /> {rolling && rollingType === 'add' ? '...' : t('game.addRule')}
+              <Glyph name="plus" className={`w-4 h-4 ${rolling && rollingType === 'add' ? 'animate-spin' : ''}`} /> {rolling && rollingType === 'add' ? '...' : t('game.addRule')}
             </button>
           </div>
         )}
@@ -253,7 +254,7 @@ function RulesPanel({ isFirstVisit }: { isFirstVisit: boolean }) {
               <div key={rId} className={`flex items-start gap-1 animate-fade-in ${isFlashing ? 'animate-pulse' : ''}`}>
                 <div className="flex-1 p-2 rounded-md">
                   <div className="flex items-center gap-2">
-                    <span>{rule.emoji}</span>
+                    <PinIcon name={`rule-${rule.id}`} className="w-6 h-6" />
                     <span className="text-foreground text-sm font-medium flex-1">{ruleName}</span>
                     <span className="text-sand text-[10px]">{ruleShort}</span>
                   </div>
@@ -263,7 +264,7 @@ function RulesPanel({ isFirstVisit }: { isFirstVisit: boolean }) {
                   onClick={() => removeRuleFromHole(currentHole, rId)}
                   className="p-2 text-sand hover:text-penalty transition-colors tap-target"
                 >
-                  <X className="w-3.5 h-3.5" />
+                  <Glyph name="close" className="w-3.5 h-3.5" />
                 </button>
               </div>
             );
@@ -288,20 +289,20 @@ function PlayerScoreInput({ player }: { player: string }) {
     <div className={`bg-card rounded-lg border ${hasScore ? 'border-border' : 'border-border/50'} p-3 animate-fade-in`}>
       <div className="flex items-center justify-between mb-2">
         <span className="text-foreground font-medium text-sm">{player}</span>
-        {hasScore && <span className={`text-[10px] font-bold ${scoreColor}`}>{info.label} {info.emoji}</span>}
+        {hasScore && <span className={`text-[10px] font-bold ${scoreColor}`}>{info.label} <PinIcon name={info.icon} className="w-5 h-5 align-middle" /></span>}
       </div>
       <div className="flex items-center justify-center gap-3">
         <button
           onClick={() => setScore(player, currentHole, score - 1)}
           className="w-12 h-12 rounded-xl bg-muted text-foreground font-bold text-xl tap-target transition-transform active:scale-90 flex items-center justify-center"
-        >−</button>
+         aria-label="−1"><Glyph name="minus" className="w-5 h-5 mx-auto" /></button>
         <span className={`font-display text-4xl font-bold ${hasScore ? scoreColor : 'text-muted-foreground'} w-16 text-center transition-colors`}>
           {hasScore ? score : '–'}
         </span>
         <button
           onClick={() => setScore(player, currentHole, score + 1)}
           className="w-12 h-12 rounded-xl bg-muted text-foreground font-bold text-xl tap-target transition-transform active:scale-90 flex items-center justify-center"
-        >+</button>
+         aria-label="+1"><Glyph name="plus" className="w-5 h-5 mx-auto" /></button>
         <button
           onClick={() => {
             if (!hasScore) setScore(player, currentHole, score);
@@ -309,7 +310,7 @@ function PlayerScoreInput({ player }: { player: string }) {
           }}
           className="relative w-12 h-12 rounded-xl bg-penalty/20 text-penalty tap-target transition-transform active:scale-90 flex items-center justify-center"
         >
-          <Beer className="w-5 h-5" />
+          <PinIcon name="moment-penalty" className="w-7 h-7" />
           {penaltyCount > 0 && (
             <span className="absolute -top-1 -right-1 bg-penalty text-background text-[10px] font-bold w-5 h-5 rounded-full flex items-center justify-center">
               {penaltyCount}
@@ -347,7 +348,7 @@ function Leaderboard() {
             <div key={p} className={`flex items-center gap-2 px-3 py-2 rounded-lg text-sm ${i === 0 && played > 0 ? 'bg-gold/10 border border-gold/20' : 'bg-card'}`}>
               <span className="w-6 flex items-center justify-center">
                 {i < 3
-                  ? <Medal className={`w-4 h-4 ${RANK_MEDAL_COLORS[i]}`} aria-hidden="true" />
+                  ? <PinIcon name={`rank-${i + 1}`} className="w-5 h-5" />
                   : `${i + 1}.`}
               </span>
               <span className="flex-1 text-foreground font-medium">{p}</span>
@@ -428,26 +429,26 @@ export default function GameTab() {
           disabled={isFirst}
           className={`flex-1 py-3 rounded-xl border border-border text-foreground font-bold tap-target transition-all flex items-center justify-center gap-1 ${isFirst ? 'opacity-30 cursor-not-allowed' : 'active:scale-[0.98]'}`}
         >
-          <ChevronLeft className="w-4 h-4" /> {t('game.back')}
+          <Glyph name="chevron-left" className="w-4 h-4" /> {t('game.back')}
         </button>
         {isLast ? (
           <button
             onClick={() => setActiveTab('karte')}
             className={`flex-[2] py-3 rounded-xl ${accentBg} text-primary-foreground font-bold tap-target transition-transform active:scale-[0.98] flex items-center justify-center gap-1`}
           >
-            <Trophy className="w-4 h-4" /> {t('game.results')}
+            <PinIcon name="head-trophy" className="w-5 h-5" /> {t('game.results')}
           </button>
         ) : (
           <button
             onClick={() => {
               // Water reminder before advancing. Button is only shown when !isLast,
               // so this never fires after the final hole.
-              toast(t('game.waterBreak'), { duration: 5000 });
+              toast(t('game.waterBreak'), { duration: 5000, icon: <PinIcon name="moment-water" /> });
               setCurrentHole(currentHole + 1);
             }}
             className={`flex-[2] py-3 rounded-xl ${accentBg} text-primary-foreground font-bold tap-target transition-transform active:scale-[0.98] flex items-center justify-center gap-1`}
           >
-            {allScored && <Check className="w-4 h-4" aria-hidden="true" />}{t('game.next')} <ChevronRight className="w-4 h-4" />
+            {allScored && <Glyph name="check" className="w-4 h-4" />}{t('game.next')} <Glyph name="chevron-right" className="w-4 h-4" />
           </button>
         )}
       </div>

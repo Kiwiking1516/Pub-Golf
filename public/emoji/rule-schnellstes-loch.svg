@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><g transform="translate(0 1.2)"><path data-z="0" fill="#8F7330" d="M5.5 42A24.5 20.5 0 0 1 54.5 42V44.5H5.5Z" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#8F7330" cx="24" cy="38" r="6.5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#8F7330" cx="31" cy="31" r="6.5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#8F7330" cx="38" cy="38" r="6.5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#8F7330" x="5.5" y="38.5" width="49" height="14" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#8F7330" x="9.5" y="47.5" width="11" height="14.5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#8F7330" x="19.5" y="47.5" width="11" height="14.5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#8F7330" x="33.5" y="47.5" width="11" height="14.5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#8F7330" x="43.5" y="47.5" width="11" height="14.5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#8F7330" cx="54" cy="42" r="8" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  </g><path data-z="0" fill="#C9A74A" d="M5.5 42A24.5 20.5 0 0 1 54.5 42V44.5H5.5Z" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#C9A74A" cx="24" cy="38" r="6.5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#C9A74A" cx="31" cy="31" r="6.5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#C9A74A" cx="38" cy="38" r="6.5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#C9A74A" x="5.5" y="38.5" width="49" height="14" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#C9A74A" x="9.5" y="47.5" width="11" height="14.5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#C9A74A" x="19.5" y="47.5" width="11" height="14.5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#C9A74A" x="33.5" y="47.5" width="11" height="14.5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#C9A74A" x="43.5" y="47.5" width="11" height="14.5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#C9A74A" cx="54" cy="42" r="8" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <path data-z="0" fill="#0A170A" d="M5.5 42A24.5 20.5 0 0 1 54.5 42V44.5H5.5Z" />
+  <circle data-z="0" fill="#0A170A" cx="24" cy="38" r="6.5" />
+  <circle data-z="0" fill="#0A170A" cx="31" cy="31" r="6.5" />
+  <circle data-z="0" fill="#0A170A" cx="38" cy="38" r="6.5" />
+  <rect data-z="0" fill="#0A170A" x="5.5" y="38.5" width="49" height="14" />
+  <rect data-z="0" fill="#0A170A" x="9.5" y="47.5" width="11" height="14.5" />
+  <rect data-z="0" fill="#0A170A" x="19.5" y="47.5" width="11" height="14.5" />
+  <rect data-z="0" fill="#0A170A" x="33.5" y="47.5" width="11" height="14.5" />
+  <rect data-z="0" fill="#0A170A" x="43.5" y="47.5" width="11" height="14.5" />
+  <circle data-z="0" fill="#0A170A" cx="54" cy="42" r="8" />
+  <path data-z="1" fill="#4F8F4F" d="M8 42A22 18 0 0 1 52 42Z" />
+  <circle data-z="2" fill="#81C581" cx="24" cy="38" r="4" />
+  <circle data-z="2" fill="#81C581" cx="31" cy="31" r="4" />
+  <circle data-z="2" fill="#81C581" cx="38" cy="38" r="4" />
+  <rect data-z="2" fill="#D9CBA8" x="8" y="42" width="44" height="8" />
+  <rect data-z="2" fill="#D9CBA8" x="12" y="50" width="6" height="10" />
+  <rect data-z="2" fill="#D9CBA8" x="22" y="50" width="6" height="10" />
+  <rect data-z="2" fill="#D9CBA8" x="36" y="50" width="6" height="10" />
+  <rect data-z="2" fill="#D9CBA8" x="46" y="50" width="6" height="10" />
+  <circle data-z="3" fill="#D9CBA8" cx="54" cy="42" r="7" />
+<defs><clipPath id="c"><path data-z="0" fill="#0A170A" d="M5.5 42A24.5 20.5 0 0 1 54.5 42V44.5H5.5Z" />
+  <circle data-z="0" fill="#0A170A" cx="24" cy="38" r="6.5" />
+  <circle data-z="0" fill="#0A170A" cx="31" cy="31" r="6.5" />
+  <circle data-z="0" fill="#0A170A" cx="38" cy="38" r="6.5" />
+  <rect data-z="0" fill="#0A170A" x="5.5" y="38.5" width="49" height="14" />
+  <rect data-z="0" fill="#0A170A" x="9.5" y="47.5" width="11" height="14.5" />
+  <rect data-z="0" fill="#0A170A" x="19.5" y="47.5" width="11" height="14.5" />
+  <rect data-z="0" fill="#0A170A" x="33.5" y="47.5" width="11" height="14.5" />
+  <rect data-z="0" fill="#0A170A" x="43.5" y="47.5" width="11" height="14.5" />
+  <circle data-z="0" fill="#0A170A" cx="54" cy="42" r="8" />
+  </clipPath></defs><g clip-path="url(#c)"><ellipse cx="20" cy="12" rx="24" ry="12" fill="#F5ECD6" opacity="0.18" transform="rotate(-30 20 12)" /></g></svg>

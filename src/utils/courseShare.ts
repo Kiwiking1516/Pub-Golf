@@ -1,4 +1,5 @@
 import { Hole, CityId, GameMode } from '@/types/game';
+import { getCityById } from '@/data/cities';
 
 /** Public web origin — the only one a share recipient can actually open. */
 export const SHARE_ORIGIN = 'https://pub-golf-munich.vercel.app';
@@ -33,7 +34,7 @@ export function decodeCourse(encoded: string): { city: CityId; mode: GameMode; h
   try {
     const json = decodeURIComponent(escape(atob(encoded)));
     const p = JSON.parse(json);
-    if (p.v !== 1) return null;
+    if (p.v !== 1 || !getCityById(p.c) || !['biergolf', 'biergarten'].includes(p.m) || !p.h?.length) return null;
     const holes: Hole[] = p.h.map((h: Record<string, unknown>, i: number) => ({
       name: Array.isArray(h) ? h[0] : h.n,
       drink: Array.isArray(h) ? h[1] : h.d,
@@ -47,6 +48,7 @@ export function decodeCourse(encoded: string): { city: CityId; mode: GameMode; h
       lng: (Array.isArray(h) ? h[4] : h.ln) || undefined,
       barId: (Array.isArray(h) ? h[5] : h.b) || undefined,
     }));
+    if (!holes.every(h => typeof h.name === 'string' && Number.isFinite(h.par))) return null;
     return { city: p.c, mode: p.m, holes };
   } catch {
     return null;

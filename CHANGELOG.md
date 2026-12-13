@@ -2,7 +2,17 @@
 
 ## Unreleased
 
+### Fixed
+
+- The app now asks before anything throws away a game: another region, city or course, loading a shared link, generating a course from the map, removing a player with scores, surprise mode and voting again.
+- A broken shared link or saved game no longer leaves a blank screen.
+- A full or blocked browser storage no longer blanks the app; it says that the game is not being saved.
+- After removing the last player, a new player gets the Start button again.
+- Help and settings sheets no longer open behind the map.
+- The course builder's "List" button is no longer hidden under the iPhone status bar.
+
 ### Changed
+- Every emoji and stock line icon is replaced by the app's own: enamel pins for pictures (with a small bounce on tap) and flat control shapes for arrows, plus, close and the like.
 - The code is now under the MIT licence.
 - Every feature is free, in the app and on the web: map course builders, live GPS position and course sharing.
 

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><g transform="translate(0 1.2)"><circle data-z="0" fill="#8F7330" cx="29" cy="22" r="9.5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <path data-z="0" fill="#8F7330" d="M26.5 31.7L27.5 42.7A7.5 7.5 0 0 0 42.5 41.3L41.5 30.3A7.5 7.5 0 0 0 26.5 31.7Z" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <path data-z="0" fill="#8F7330" d="M29.9 39.4L22.9 53.4A5.8 5.8 0 0 0 33.1 58.6L40.1 44.6A5.8 5.8 0 0 0 29.9 39.4Z" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <path data-z="0" fill="#8F7330" d="M30.3 45.3L40.3 59.3A5.8 5.8 0 0 0 49.7 52.7L39.7 38.7A5.8 5.8 0 0 0 30.3 45.3Z" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <path data-z="0" fill="#8F7330" d="M35.8 36.5L51.8 26.5A5.2 5.2 0 0 0 46.2 17.5L30.2 27.5A5.2 5.2 0 0 0 35.8 36.5Z" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <path data-z="0" fill="#8F7330" d="M50.5 18L14.5 4A4.2 4.2 0 0 0 11.5 12L47.5 26A4.2 4.2 0 0 0 50.5 18Z" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <path data-z="0" fill="#8F7330" d="M8.1 5.5L4.1 13.5A5.5 5.5 0 0 0 13.9 18.5L17.9 10.5A5.5 5.5 0 0 0 8.1 5.5Z" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#8F7330" cx="12" cy="51" r="8" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <polygon data-z="0" fill="#8F7330" points="7.3,58.7 8.5,54 15.5,54 16.7,58.7 12,61.4" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  </g><circle data-z="0" fill="#C9A74A" cx="29" cy="22" r="9.5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <path data-z="0" fill="#C9A74A" d="M26.5 31.7L27.5 42.7A7.5 7.5 0 0 0 42.5 41.3L41.5 30.3A7.5 7.5 0 0 0 26.5 31.7Z" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <path data-z="0" fill="#C9A74A" d="M29.9 39.4L22.9 53.4A5.8 5.8 0 0 0 33.1 58.6L40.1 44.6A5.8 5.8 0 0 0 29.9 39.4Z" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <path data-z="0" fill="#C9A74A" d="M30.3 45.3L40.3 59.3A5.8 5.8 0 0 0 49.7 52.7L39.7 38.7A5.8 5.8 0 0 0 30.3 45.3Z" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <path data-z="0" fill="#C9A74A" d="M35.8 36.5L51.8 26.5A5.2 5.2 0 0 0 46.2 17.5L30.2 27.5A5.2 5.2 0 0 0 35.8 36.5Z" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <path data-z="0" fill="#C9A74A" d="M50.5 18L14.5 4A4.2 4.2 0 0 0 11.5 12L47.5 26A4.2 4.2 0 0 0 50.5 18Z" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <path data-z="0" fill="#C9A74A" d="M8.1 5.5L4.1 13.5A5.5 5.5 0 0 0 13.9 18.5L17.9 10.5A5.5 5.5 0 0 0 8.1 5.5Z" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#C9A74A" cx="12" cy="51" r="8" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <polygon data-z="0" fill="#C9A74A" points="7.3,58.7 8.5,54 15.5,54 16.7,58.7 12,61.4" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#0A170A" cx="29" cy="22" r="9.5" />
+  <path data-z="0" fill="#0A170A" d="M26.5 31.7L27.5 42.7A7.5 7.5 0 0 0 42.5 41.3L41.5 30.3A7.5 7.5 0 0 0 26.5 31.7Z" />
+  <path data-z="0" fill="#0A170A" d="M29.9 39.4L22.9 53.4A5.8 5.8 0 0 0 33.1 58.6L40.1 44.6A5.8 5.8 0 0 0 29.9 39.4Z" />
+  <path data-z="0" fill="#0A170A" d="M30.3 45.3L40.3 59.3A5.8 5.8 0 0 0 49.7 52.7L39.7 38.7A5.8 5.8 0 0 0 30.3 45.3Z" />
+  <path data-z="0" fill="#0A170A" d="M35.8 36.5L51.8 26.5A5.2 5.2 0 0 0 46.2 17.5L30.2 27.5A5.2 5.2 0 0 0 35.8 36.5Z" />
+  <path data-z="0" fill="#0A170A" d="M50.5 18L14.5 4A4.2 4.2 0 0 0 11.5 12L47.5 26A4.2 4.2 0 0 0 50.5 18Z" />
+  <path data-z="0" fill="#0A170A" d="M8.1 5.5L4.1 13.5A5.5 5.5 0 0 0 13.9 18.5L17.9 10.5A5.5 5.5 0 0 0 8.1 5.5Z" />
+  <circle data-z="0" fill="#0A170A" cx="12" cy="51" r="8" />
+  <polygon data-z="0" fill="#0A170A" points="7.3,58.7 8.5,54 15.5,54 16.7,58.7 12,61.4" />
+  <polygon data-z="1" fill="#E7875A" points="8.5,56.5 15.5,56.5 12,58.5" />
+<path data-z="2" fill="#F5ECD6" d="M29 31.5L30 42.5A5 5 0 0 0 40 41.5L39 30.5A5 5 0 0 0 29 31.5Z" />
+  <path data-z="2" fill="#F5ECD6" d="M32.1 40.5L25.1 54.5A3.2 3.2 0 0 0 30.9 57.5L37.9 43.5A3.2 3.2 0 0 0 32.1 40.5Z" />
+  <path data-z="2" fill="#F5ECD6" d="M32.4 43.9L42.4 57.9A3.2 3.2 0 0 0 47.6 54.1L37.6 40.1A3.2 3.2 0 0 0 32.4 43.9Z" />
+  <circle data-z="2" fill="#F5ECD6" cx="12" cy="51" r="5.5" />
+  <circle data-z="3" fill="#F5ECD6" cx="29" cy="22" r="7" />
+  <path data-z="3" fill="#F5ECD6" d="M34.5 34.3L50.5 24.3A2.8 2.8 0 0 0 47.5 19.7L31.5 29.7A2.8 2.8 0 0 0 34.5 34.3Z" />
+  <path data-z="4" fill="#E0C46E" d="M49.6 20.4L13.6 6.4A1.8 1.8 0 0 0 12.4 9.6L48.4 23.6A1.8 1.8 0 0 0 49.6 20.4Z" />
+  <path data-z="4" fill="#E0C46E" d="M10.3 6.7L6.3 14.7A3 3 0 0 0 11.7 17.3L15.7 9.3A3 3 0 0 0 10.3 6.7Z" />
+  <defs><clipPath id="c"><circle data-z="0" fill="#0A170A" cx="29" cy="22" r="9.5" />
+  <path data-z="0" fill="#0A170A" d="M26.5 31.7L27.5 42.7A7.5 7.5 0 0 0 42.5 41.3L41.5 30.3A7.5 7.5 0 0 0 26.5 31.7Z" />
+  <path data-z="0" fill="#0A170A" d="M29.9 39.4L22.9 53.4A5.8 5.8 0 0 0 33.1 58.6L40.1 44.6A5.8 5.8 0 0 0 29.9 39.4Z" />
+  <path data-z="0" fill="#0A170A" d="M30.3 45.3L40.3 59.3A5.8 5.8 0 0 0 49.7 52.7L39.7 38.7A5.8 5.8 0 0 0 30.3 45.3Z" />
+  <path data-z="0" fill="#0A170A" d="M35.8 36.5L51.8 26.5A5.2 5.2 0 0 0 46.2 17.5L30.2 27.5A5.2 5.2 0 0 0 35.8 36.5Z" />
+  <path data-z="0" fill="#0A170A" d="M50.5 18L14.5 4A4.2 4.2 0 0 0 11.5 12L47.5 26A4.2 4.2 0 0 0 50.5 18Z" />
+  <path data-z="0" fill="#0A170A" d="M8.1 5.5L4.1 13.5A5.5 5.5 0 0 0 13.9 18.5L17.9 10.5A5.5 5.5 0 0 0 8.1 5.5Z" />
+  <circle data-z="0" fill="#0A170A" cx="12" cy="51" r="8" />
+  <polygon data-z="0" fill="#0A170A" points="7.3,58.7 8.5,54 15.5,54 16.7,58.7 12,61.4" />
+  </clipPath></defs><g clip-path="url(#c)"><ellipse cx="20" cy="12" rx="24" ry="12" fill="#F5ECD6" opacity="0.18" transform="rotate(-30 20 12)" /></g></svg>

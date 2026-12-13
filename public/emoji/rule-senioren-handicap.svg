@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><g transform="translate(0 1.2)"><ellipse data-z="0" fill="#8F7330" cx="32" cy="31" rx="23.5" ry="28.5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#8F7330" cx="9" cy="32" r="8.5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#8F7330" cx="55" cy="32" r="8.5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <path data-z="0" fill="#8F7330" d="M32 37C40 33 52 37 61 45C54 56 40 55 32 51C24 55 10 56 3 45C12 37 24 33 32 37Z" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  </g><ellipse data-z="0" fill="#C9A74A" cx="32" cy="31" rx="23.5" ry="28.5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#C9A74A" cx="9" cy="32" r="8.5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#C9A74A" cx="55" cy="32" r="8.5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <path data-z="0" fill="#C9A74A" d="M32 37C40 33 52 37 61 45C54 56 40 55 32 51C24 55 10 56 3 45C12 37 24 33 32 37Z" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <ellipse data-z="0" fill="#0A170A" cx="32" cy="31" rx="23.5" ry="28.5" />
+  <circle data-z="0" fill="#0A170A" cx="9" cy="32" r="8.5" />
+  <circle data-z="0" fill="#0A170A" cx="55" cy="32" r="8.5" />
+  <path data-z="0" fill="#0A170A" d="M32 37C40 33 52 37 61 45C54 56 40 55 32 51C24 55 10 56 3 45C12 37 24 33 32 37Z" />
+  <ellipse data-z="1" fill="#E7875A" cx="32" cy="31" rx="21" ry="26" />
+  <circle data-z="2" fill="#F5ECD6" cx="10" cy="30" r="6" />
+  <circle data-z="2" fill="#F5ECD6" cx="54" cy="30" r="6" />
+  <circle data-z="2" fill="#F5ECD6" cx="11" cy="37" r="4.5" />
+  <circle data-z="2" fill="#F5ECD6" cx="53" cy="37" r="4.5" />
+  <rect data-z="3" fill="#F5ECD6" x="17" y="17" width="12" height="4" rx="2" transform="rotate(-10 23 19)" />
+  <rect data-z="3" fill="#F5ECD6" x="35" y="17" width="12" height="4" rx="2" transform="rotate(10 41 19)" />
+  <circle data-z="3" fill="#0A170A" cx="22" cy="30" r="9" />
+  <circle data-z="3" fill="#0A170A" cx="42" cy="30" r="9" />
+  <rect data-z="3" fill="#0A170A" x="28" y="27" width="8" height="3.5" />
+  <circle data-z="4" fill="#A9D3E3" cx="22" cy="30" r="6" />
+  <circle data-z="4" fill="#A9D3E3" cx="42" cy="30" r="6" />
+  <path data-z="4" fill="#F5ECD6" d="M32 39.500C39 35.500 50 39 58 45.500C52 53 40 53 32 48C24 53 12 53 6 45.500C14 39 25 35.500 32 39.500Z" />
+  <circle data-z="5" fill="#0A170A" cx="22" cy="30" r="2.2" />
+  <circle data-z="5" fill="#0A170A" cx="42" cy="30" r="2.2" />
+  <circle data-z="5" fill="#E7875A" cx="32" cy="38.5" r="4.5" />
+<defs><clipPath id="c"><ellipse data-z="0" fill="#0A170A" cx="32" cy="31" rx="23.5" ry="28.5" />
+  <circle data-z="0" fill="#0A170A" cx="9" cy="32" r="8.5" />
+  <circle data-z="0" fill="#0A170A" cx="55" cy="32" r="8.5" />
+  <path data-z="0" fill="#0A170A" d="M32 37C40 33 52 37 61 45C54 56 40 55 32 51C24 55 10 56 3 45C12 37 24 33 32 37Z" />
+  </clipPath></defs><g clip-path="url(#c)"><ellipse cx="20" cy="12" rx="24" ry="12" fill="#F5ECD6" opacity="0.18" transform="rotate(-30 20 12)" /></g></svg>

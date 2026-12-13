@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><g transform="translate(0 1.2)"><ellipse data-z="0" fill="#8F7330" cx="16" cy="28" rx="14.5" ry="10.5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <ellipse data-z="0" fill="#8F7330" cx="48" cy="28" rx="14.5" ry="10.5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <ellipse data-z="0" fill="#8F7330" cx="32" cy="38" rx="16.5" ry="22.5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  </g><ellipse data-z="0" fill="#C9A74A" cx="16" cy="28" rx="14.5" ry="10.5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <ellipse data-z="0" fill="#C9A74A" cx="48" cy="28" rx="14.5" ry="10.5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <ellipse data-z="0" fill="#C9A74A" cx="32" cy="38" rx="16.5" ry="22.5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <ellipse data-z="0" fill="#0A170A" cx="16" cy="28" rx="14.5" ry="10.5" />
+  <ellipse data-z="0" fill="#0A170A" cx="48" cy="28" rx="14.5" ry="10.5" />
+  <ellipse data-z="0" fill="#0A170A" cx="32" cy="38" rx="16.5" ry="22.5" />
+  <ellipse data-z="1" fill="#F5ECD6" cx="16" cy="28" rx="12" ry="8" />
+  <ellipse data-z="1" fill="#F5ECD6" cx="48" cy="28" rx="12" ry="8" />
+  <ellipse data-z="2" fill="#C9A74A" cx="32" cy="38" rx="14" ry="20" />
+  <rect data-z="3" fill="#0A170A" x="20" y="28.5" width="24" height="3" />
+  <rect data-z="3" fill="#0A170A" x="19" y="36.5" width="26" height="3" />
+  <rect data-z="3" fill="#0A170A" x="20" y="44.5" width="24" height="3" />
+  <circle data-z="3" fill="#0A170A" cx="32" cy="14" r="8" />
+<defs><clipPath id="c"><ellipse data-z="0" fill="#0A170A" cx="16" cy="28" rx="14.5" ry="10.5" />
+  <ellipse data-z="0" fill="#0A170A" cx="48" cy="28" rx="14.5" ry="10.5" />
+  <ellipse data-z="0" fill="#0A170A" cx="32" cy="38" rx="16.5" ry="22.5" />
+  </clipPath></defs><g clip-path="url(#c)"><ellipse cx="20" cy="12" rx="24" ry="12" fill="#F5ECD6" opacity="0.18" transform="rotate(-30 20 12)" /></g></svg>

@@ -2,7 +2,6 @@ import { useState, useRef, useEffect, useCallback, useMemo } from 'react';
 import L from 'leaflet';
 import { Geolocation } from '@capacitor/geolocation';
 import { toast } from 'sonner';
-import { CircleDot, X, MapPin } from 'lucide-react';
 import { Slider } from '@/components/ui/slider';
 import { Button } from '@/components/ui/button';
 import { useGame } from '@/context/GameContext';
@@ -10,6 +9,8 @@ import { useLanguage } from '@/context/LanguageContext';
 import { getBarsForCity, distanceKm, optimizeRoute, shuffle } from '@/data/pubs';
 import { buildHolesFromPubs } from '@/utils/buildHoles';
 import { CityId } from '@/types/game';
+import Glyph from '@/components/Glyph';
+import { useConfirmDiscard } from '@/hooks/use-confirm-discard';
 
 const CITY_COLORS: Record<string, string> = {
   münchen: '#d4af37',
@@ -29,6 +30,7 @@ interface Props {
 export default function MapAreaSelect({ map, city, active, onToggle }: Props) {
   const { setCustomHoles, setActiveTab } = useGame();
   const { t } = useLanguage();
+  const confirmDiscard = useConfirmDiscard();
   const [center, setCenter] = useState<{ lat: number; lng: number } | null>(null);
   const [radius, setRadius] = useState(1500);
   const [showInstruction, setShowInstruction] = useState(false);
@@ -147,6 +149,7 @@ export default function MapAreaSelect({ map, city, active, onToggle }: Props) {
 
   const generateCourse = (count: 9 | 18) => {
     if (barsInRadius.length < count || !center) return;
+    if (!confirmDiscard()) return;
 
     const selected = shuffle(barsInRadius).slice(0, count);
     const routed = optimizeRoute(selected);
@@ -165,25 +168,25 @@ export default function MapAreaSelect({ map, city, active, onToggle }: Props) {
       {/* Toggle button */}
       <button
         onClick={toggleActive}
-        className="absolute top-20 right-2.5 z-[1000] w-10 h-10 rounded-lg flex items-center justify-center shadow-lg transition-colors"
+        className="absolute top-20 right-2.5 z-10 w-10 h-10 rounded-lg flex items-center justify-center shadow-lg transition-colors"
         style={{
           background: active ? cityColor : 'hsl(var(--card))',
           color: active ? '#fff' : 'hsl(var(--foreground))',
         }}
         title={t('map.selectArea')}
       >
-        <CircleDot className="w-5 h-5" />
+        <Glyph name="circle-dot" className="w-5 h-5" />
       </button>
 
       {/* Instruction overlay */}
       {active && showInstruction && !center && (
-        <div className="absolute top-2 left-2 right-14 z-[1000] bg-card/95 backdrop-blur-sm rounded-lg p-3 flex items-center gap-2 animate-fade-in">
+        <div className="absolute top-2 left-2 right-14 z-10 bg-card/95 backdrop-blur-sm rounded-lg p-3 flex items-center gap-2 animate-fade-in">
           <p className="text-foreground text-xs flex-1">{t('map.tapInstruction')}</p>
           <button
             onClick={useMyLocation}
             className="flex items-center gap-1 text-xs font-semibold px-2 py-1 rounded-md bg-primary/20 text-primary whitespace-nowrap"
           >
-            <MapPin className="w-3 h-3" />
+            <Glyph name="pin" className="w-3 h-3" />
             {t('map.useMyLocation')}
           </button>
         </div>
@@ -191,7 +194,7 @@ export default function MapAreaSelect({ map, city, active, onToggle }: Props) {
 
       {/* Radius panel */}
       {active && center && (
-        <div className="absolute bottom-0 left-0 right-0 z-[1000] bg-card/95 backdrop-blur-sm border-t border-border p-4 pb-6 animate-fade-in safe-bottom">
+        <div className="absolute bottom-0 left-0 right-0 z-10 bg-card/95 backdrop-blur-sm border-t border-border p-4 pb-6 animate-fade-in safe-bottom">
           <div className="flex items-center justify-between mb-3">
             <div>
               <span className="text-foreground text-sm font-semibold">{t('map.radius')}: {radiusKm} km</span>
@@ -203,7 +206,7 @@ export default function MapAreaSelect({ map, city, active, onToggle }: Props) {
               onClick={() => { onToggle(); setShowInstruction(false); }}
               className="w-8 h-8 rounded-full flex items-center justify-center bg-muted text-muted-foreground"
             >
-              <X className="w-4 h-4" />
+              <Glyph name="close" className="w-4 h-4" />
             </button>
           </div>
 
@@ -225,7 +228,7 @@ export default function MapAreaSelect({ map, city, active, onToggle }: Props) {
               onClick={useMyLocation}
               className="flex items-center gap-1 text-xs px-2 py-1 rounded-md bg-muted text-muted-foreground"
             >
-              <MapPin className="w-3 h-3" />
+              <Glyph name="pin" className="w-3 h-3" />
               {t('map.useMyLocation')}
             </button>
           </div>

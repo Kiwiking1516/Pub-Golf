@@ -2,7 +2,6 @@ import { useState, useRef, useEffect, useCallback, useMemo } from 'react';
 import L from 'leaflet';
 import { Geolocation } from '@capacitor/geolocation';
 import { toast } from 'sonner';
-import { MoveRight, X, MapPin, List as ListIcon } from 'lucide-react';
 import { Slider } from '@/components/ui/slider';
 import { Button } from '@/components/ui/button';
 import PubList from '@/components/PubList';
@@ -18,6 +17,8 @@ import {
   SprintAnchor,
 } from '@/utils/pubSprint';
 import { CityId, PubLocation } from '@/types/game';
+import Glyph from '@/components/Glyph';
+import { useConfirmDiscard } from '@/hooks/use-confirm-discard';
 
 const CITY_COLORS: Record<string, string> = {
   münchen: '#d4af37',
@@ -59,6 +60,7 @@ interface Props {
 export default function MapSprintSelect({ map, city, active, onToggle }: Props) {
   const { setCustomHoles, setActiveTab, setMode, mode } = useGame();
   const { t } = useLanguage();
+  const confirmDiscard = useConfirmDiscard();
 
   // Both ends live in one state object so the map-click handler can decide which
   // one it is setting from the *latest* value. With two separate useStates, two
@@ -276,6 +278,7 @@ export default function MapSprintSelect({ map, city, active, onToggle }: Props) 
 
   const generateCourse = (count: 9 | 18) => {
     if (!start || !finish || candidates.length < count) return;
+    if (!confirmDiscard()) return;
 
     const pubs = pickSprintCourse(candidates, count, start, finish);
     const holes = buildHolesFromPubs(pubs, city as CityId | null);
@@ -296,19 +299,19 @@ export default function MapSprintSelect({ map, city, active, onToggle }: Props) 
       {/* Toggle button */}
       <button
         onClick={toggleActive}
-        className="absolute top-44 right-2.5 z-[1000] w-10 h-10 rounded-lg flex items-center justify-center shadow-lg transition-colors"
+        className="absolute top-44 right-2.5 z-10 w-10 h-10 rounded-lg flex items-center justify-center shadow-lg transition-colors"
         style={{
           background: active ? cityColor : 'hsl(var(--card))',
           color: active ? '#fff' : 'hsl(var(--foreground))',
         }}
         title={t('sprint.title')}
       >
-        <MoveRight className="w-5 h-5" />
+        <Glyph name="arrow-right" className="w-5 h-5" />
       </button>
 
       {/* Instruction overlay */}
       {active && showInstruction && !finish && (
-        <div className="absolute top-2 left-2 right-14 z-[1000] bg-card/95 backdrop-blur-sm rounded-lg p-3 flex items-center gap-2 animate-fade-in">
+        <div className="absolute top-2 left-2 right-14 z-10 bg-card/95 backdrop-blur-sm rounded-lg p-3 flex items-center gap-2 animate-fade-in">
           <p className="text-foreground text-xs flex-1">
             {start ? t('sprint.tapFinish') : t('sprint.tapStart')}
           </p>
@@ -316,7 +319,7 @@ export default function MapSprintSelect({ map, city, active, onToggle }: Props) 
             onClick={useMyLocation}
             className="flex items-center gap-1 text-xs font-semibold px-2 py-1 rounded-md bg-primary/20 text-primary whitespace-nowrap"
           >
-            <MapPin className="w-3 h-3" />
+            <Glyph name="pin" className="w-3 h-3" />
             {t('map.useMyLocation')}
           </button>
         </div>
@@ -325,7 +328,7 @@ export default function MapSprintSelect({ map, city, active, onToggle }: Props) 
       {/* Control sheet — visible as soon as the mode is on, so the pub list is
           reachable without having to tap the map first. */}
       {active && (
-        <div className="absolute bottom-0 left-0 right-0 z-[1000] bg-card/95 backdrop-blur-sm border-t border-border p-4 pb-6 animate-fade-in safe-bottom">
+        <div className="absolute bottom-0 left-0 right-0 z-10 bg-card/95 backdrop-blur-sm border-t border-border p-4 pb-6 animate-fade-in safe-bottom">
           <div className="flex items-start justify-between mb-3 gap-2">
             <div className="min-w-0 flex-1 space-y-1">
               {(['start', 'finish'] as const).map(end => {
@@ -342,7 +345,7 @@ export default function MapSprintSelect({ map, city, active, onToggle }: Props) 
                     <span className={`text-xs truncate ${anchor ? 'text-foreground' : 'text-muted-foreground'}`}>
                       {anchor ? anchorLabel(anchor) : t('sprint.notSet')}
                     </span>
-                    <ListIcon className="w-3.5 h-3.5 text-muted-foreground shrink-0 ml-auto" />
+                    <Glyph name="list" className="w-3.5 h-3.5 text-muted-foreground shrink-0 ml-auto" />
                   </button>
                 );
               })}
@@ -354,7 +357,7 @@ export default function MapSprintSelect({ map, city, active, onToggle }: Props) 
               }}
               className="w-8 h-8 shrink-0 rounded-full flex items-center justify-center bg-muted text-muted-foreground"
             >
-              <X className="w-4 h-4" />
+              <Glyph name="close" className="w-4 h-4" />
             </button>
           </div>
 
@@ -377,7 +380,7 @@ export default function MapSprintSelect({ map, city, active, onToggle }: Props) 
               onClick={useMyLocation}
               className="flex items-center gap-1 text-xs px-2 py-1 rounded-md bg-muted text-muted-foreground"
             >
-              <MapPin className="w-3 h-3" />
+              <Glyph name="pin" className="w-3 h-3" />
               {t('map.useMyLocation')}
             </button>
           </div>
@@ -460,7 +463,7 @@ export default function MapSprintSelect({ map, city, active, onToggle }: Props) 
                 onClick={() => setPicking(null)}
                 className="flex-shrink-0 w-10 h-10 rounded-lg flex items-center justify-center bg-muted text-foreground"
               >
-                <X className="w-5 h-5" />
+                <Glyph name="close" className="w-5 h-5" />
               </button>
             }
           />

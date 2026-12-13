@@ -2,13 +2,14 @@ import { useState, useRef, useEffect } from 'react';
 import { useGame } from '@/context/GameContext';
 import { useLanguage } from '@/context/LanguageContext';
 import { getRuleTypeColor, getRulesForCity } from '@/data/rules';
-import { ChevronDown, ChevronUp, RotateCcw, Shuffle, Dices, Trash2, Sparkles, Share2, Copy, Check } from 'lucide-react';
 import { Switch } from '@/components/ui/switch';
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from '@/components/ui/dialog';
 import { Hole } from '@/types/game';
 import { encodeCourse, buildShareUrl } from '@/utils/courseShare';
 import { neutralizeDrinkLabel } from '@/utils/alcoholFree';
 import qrcode from 'qrcode-generator';
+import PinIcon from '@/components/PinIcon';
+import Glyph from '@/components/Glyph';
 
 
 function HoleFlagBadge({ flag }: { flag: string }) {
@@ -19,7 +20,8 @@ function HoleFlagBadge({ flag }: { flag: string }) {
     finale: t('flag.finale'),
   };
   return (
-    <span className="text-[10px] bg-gold/20 text-gold px-2 py-0.5 rounded-full font-bold">
+    <span className="text-[10px] bg-gold/20 text-gold px-2 py-0.5 rounded-full font-bold inline-flex items-center gap-1">
+      <PinIcon name={`moment-${flag}`} className="w-3.5 h-3.5" />
       {map[flag] || flag}
     </span>
   );
@@ -53,7 +55,7 @@ function HoleCard({ hole, index, onUpdate }: { hole: Hole; index: number; onUpda
         {ruleCount > 0 && (
           <span className="bg-rule-fun/20 text-rule-fun text-[10px] font-bold px-2 py-0.5 rounded-full">{ruleCount}</span>
         )}
-        {open ? <ChevronUp className="w-4 h-4 text-sand" /> : <ChevronDown className="w-4 h-4 text-sand" />}
+        {open ? <Glyph name="chevron-up" className="w-4 h-4 text-sand" /> : <Glyph name="chevron-down" className="w-4 h-4 text-sand" />}
       </button>
 
       {open && (
@@ -76,9 +78,9 @@ function HoleCard({ hole, index, onUpdate }: { hole: Hole; index: number; onUpda
               <Field label={t('course.time')} value={hole.time} onChange={v => onUpdate({ ...hole, time: v })} />
               <div className="flex items-center gap-3">
                 <span className="text-sand text-xs w-16">Par</span>
-                <button onClick={() => onUpdate({ ...hole, par: Math.max(1, hole.par - 1) })} className="bg-muted text-foreground w-9 h-9 rounded-lg font-bold tap-target">−</button>
+                <button onClick={() => onUpdate({ ...hole, par: Math.max(1, hole.par - 1) })} className="bg-muted text-foreground w-9 h-9 rounded-lg font-bold tap-target" aria-label="−1"><Glyph name="minus" className="w-4 h-4 mx-auto" /></button>
                 <span className="font-display font-bold text-foreground text-lg w-8 text-center">{hole.par}</span>
-                <button onClick={() => onUpdate({ ...hole, par: Math.min(9, hole.par + 1) })} className="bg-muted text-foreground w-9 h-9 rounded-lg font-bold tap-target">+</button>
+                <button onClick={() => onUpdate({ ...hole, par: Math.min(9, hole.par + 1) })} className="bg-muted text-foreground w-9 h-9 rounded-lg font-bold tap-target" aria-label="+1"><Glyph name="plus" className="w-4 h-4 mx-auto" /></button>
               </div>
               <div className="flex gap-2 flex-wrap">
                 {(['signature', 'turn', 'finale'] as const).map(flag => {
@@ -92,6 +94,7 @@ function HoleCard({ hole, index, onUpdate }: { hole: Hole; index: number; onUpda
                       }}
                       className={`text-xs px-3 py-1.5 rounded-full border transition-colors tap-target ${active ? 'bg-gold/20 border-gold text-gold' : 'border-border text-sand'}`}
                     >
+                      <PinIcon name={`moment-${flag}`} className="w-4 h-4 align-[-3px] mr-1" />
                       {t(`flag.${flag}`)}
                     </button>
                   );
@@ -102,7 +105,7 @@ function HoleCard({ hole, index, onUpdate }: { hole: Hole; index: number; onUpda
             <div className="p-3 space-y-2 max-h-80 overflow-y-auto">
               {surpriseMode ? (
                 <div className="text-center py-4">
-                  <Sparkles className="w-5 h-5 text-rule-fun mx-auto mb-2" />
+                  <PinIcon name="moment-sparkle" className="w-8 h-8 mx-auto mb-2" />
                   <p className="text-sand text-xs">{t('course.surpriseModeDesc')}</p>
                 </div>
               ) : (
@@ -157,9 +160,9 @@ function RuleRow({ rule, active, onToggle }: { rule: import('@/types/game').Rule
             aria-label={t(`rule.${rule.id}.name`)}
             className={`w-6 h-6 rounded-full border-2 flex items-center justify-center shrink-0 transition-colors ${active ? 'border-rule-fun bg-rule-fun text-background' : 'border-sand'}`}
           >
-            {active && <Check className="w-3.5 h-3.5" aria-hidden="true" />}
+            {active && <Glyph name="check" className="w-3.5 h-3.5" />}
           </button>
-          <span className="text-base">{rule.emoji}</span>
+          <PinIcon name={`rule-${rule.id}`} className="w-7 h-7" />
           <div className="flex-1 min-w-0">
             <div className="flex items-center gap-1.5">
               <span className="text-foreground text-sm font-medium truncate">{t(`rule.${rule.id}.name`)}</span>
@@ -170,7 +173,7 @@ function RuleRow({ rule, active, onToggle }: { rule: import('@/types/game').Rule
             <p className="text-sand text-[11px] truncate">{t(`rule.${rule.id}.short`)}</p>
         </div>
         <button onClick={() => setExpanded(!expanded)} className="text-sand tap-target p-1">
-          {expanded ? <ChevronUp className="w-3 h-3" /> : <ChevronDown className="w-3 h-3" />}
+          {expanded ? <Glyph name="chevron-up" className="w-3 h-3" /> : <Glyph name="chevron-down" className="w-3 h-3" />}
         </button>
       </div>
       {expanded && <p className="px-3 pb-2 text-sand text-xs leading-relaxed">{t(`rule.${rule.id}.desc`)}</p>}
@@ -246,19 +249,19 @@ export default function CourseTab() {
             onClick={() => setShowShare(true)}
             className="text-sand text-xs flex items-center gap-1 tap-target hover:text-foreground transition-colors"
           >
-            <Share2 className="w-3.5 h-3.5" /> {t('course.share')}
+            <Glyph name="share" className="w-3.5 h-3.5" /> {t('course.share')}
           </button>
           <button
             onClick={() => { if (window.confirm(t('course.shuffle_confirm'))) shuffleCourse(); }}
             className="text-sand text-xs flex items-center gap-1 tap-target hover:text-foreground transition-colors"
           >
-            <Shuffle className="w-3.5 h-3.5" /> {t('course.shuffle')}
+            <Glyph name="shuffle" className="w-3.5 h-3.5" /> {t('course.shuffle')}
           </button>
           <button
             onClick={() => { if (window.confirm(t('course.reset_confirm'))) resetCourse(); }}
             className="text-sand text-xs flex items-center gap-1 tap-target hover:text-foreground transition-colors"
           >
-            <RotateCcw className="w-3.5 h-3.5" /> {t('course.reset')}
+            <Glyph name="reset" className="w-3.5 h-3.5" /> {t('course.reset')}
           </button>
         </div>
       </div>
@@ -281,7 +284,7 @@ export default function CourseTab() {
                 onClick={handleCopy}
                 className="bg-muted text-foreground px-3 py-2 rounded-md text-xs font-medium flex items-center gap-1 hover:bg-accent transition-colors"
               >
-                {copied ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
+                {copied ? <Glyph name="check" className="w-3.5 h-3.5" /> : <Glyph name="copy" className="w-3.5 h-3.5" />}
                 {copied ? t('course.copied') : t('course.copy')}
               </button>
             </div>
@@ -294,13 +297,17 @@ export default function CourseTab() {
       {/* Surprise Mode toggle */}
       <div className="flex items-center justify-between px-4 pb-2">
         <div className="flex items-center gap-2">
-          <Sparkles className="w-4 h-4 text-rule-fun" />
+          <PinIcon name="moment-sparkle" className="w-5 h-5" />
           <div>
             <span className="text-foreground text-xs font-bold">{t('course.surpriseMode')}</span>
             {surpriseMode && <p className="text-sand text-[10px]">{t('course.surpriseModeDesc')}</p>}
           </div>
         </div>
-        <Switch checked={surpriseMode} onCheckedChange={setSurpriseMode} aria-label={t('course.surpriseMode')} />
+        <Switch checked={surpriseMode} onCheckedChange={on => {
+          // Surprise mode wipes every rule.
+          if (on && totalRules > 0 && !window.confirm(t('course.clearRules_confirm'))) return;
+          setSurpriseMode(on);
+        }} aria-label={t('course.surpriseMode')} />
       </div>
 
       {!surpriseMode && (
@@ -309,13 +316,13 @@ export default function CourseTab() {
             onClick={() => randomizeRules()}
             className="text-rule-fun text-xs flex items-center gap-1 tap-target hover:opacity-80 transition-opacity bg-rule-fun/10 px-2.5 py-1.5 rounded-lg"
           >
-            <Dices className="w-3.5 h-3.5" /> {t('course.randomizeRules')}
+            <PinIcon name="moment-dice" className="w-4 h-4" /> {t('course.randomizeRules')}
           </button>
           <button
             onClick={() => { if (window.confirm(t('course.clearRules_confirm'))) clearAllRules(); }}
             className="text-sand text-xs flex items-center gap-1 tap-target hover:text-foreground transition-colors bg-muted px-2.5 py-1.5 rounded-lg"
           >
-            <Trash2 className="w-3.5 h-3.5" /> {t('course.clearRules')}
+            <Glyph name="trash" className="w-3.5 h-3.5" /> {t('course.clearRules')}
           </button>
         </div>
       )}

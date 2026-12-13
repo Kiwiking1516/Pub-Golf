@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><g transform="translate(0 1.2)"><rect data-z="0" fill="#8F7330" x="6" y="23.5" width="18" height="38.5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <polygon data-z="0" fill="#8F7330" points="15,3.49 18.78,9.17 22.65,11.58 26.28,15.82 27.61,21.15 25.65,26.38 22.54,29.5 7.46,29.5 4.35,26.38 2.39,21.15 3.72,15.82 7.35,11.58 11.22,9.17" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#8F7330" x="11.25" y="2" width="7.5" height="10" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#8F7330" x="40" y="23.5" width="18" height="38.5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <polygon data-z="0" fill="#8F7330" points="49,3.49 52.78,9.17 56.65,11.58 60.28,15.82 61.61,21.15 59.65,26.38 56.54,29.5 41.46,29.5 38.35,26.38 36.39,21.15 37.72,15.82 41.35,11.58 45.22,9.17" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#8F7330" x="45.25" y="2" width="7.5" height="10" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#8F7330" x="17.5" y="39.5" width="29" height="22.5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <polygon data-z="0" fill="#8F7330" points="21,45.5 19.03,41.46 32,24.95 44.97,41.46 43,45.5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  </g><rect data-z="0" fill="#C9A74A" x="6" y="23.5" width="18" height="38.5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <polygon data-z="0" fill="#C9A74A" points="15,3.49 18.78,9.17 22.65,11.58 26.28,15.82 27.61,21.15 25.65,26.38 22.54,29.5 7.46,29.5 4.35,26.38 2.39,21.15 3.72,15.82 7.35,11.58 11.22,9.17" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#C9A74A" x="11.25" y="2" width="7.5" height="10" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#C9A74A" x="40" y="23.5" width="18" height="38.5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <polygon data-z="0" fill="#C9A74A" points="49,3.49 52.78,9.17 56.65,11.58 60.28,15.82 61.61,21.15 59.65,26.38 56.54,29.5 41.46,29.5 38.35,26.38 36.39,21.15 37.72,15.82 41.35,11.58 45.22,9.17" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#C9A74A" x="45.25" y="2" width="7.5" height="10" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#C9A74A" x="17.5" y="39.5" width="29" height="22.5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <polygon data-z="0" fill="#C9A74A" points="21,45.5 19.03,41.46 32,24.95 44.97,41.46 43,45.5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#0A170A" x="6" y="23.5" width="18" height="38.5" />
+  <polygon data-z="0" fill="#0A170A" points="15,3.49 18.78,9.17 22.65,11.58 26.28,15.82 27.61,21.15 25.65,26.38 22.54,29.5 7.46,29.5 4.35,26.38 2.39,21.15 3.72,15.82 7.35,11.58 11.22,9.17" />
+  <rect data-z="0" fill="#0A170A" x="11.25" y="2" width="7.5" height="10" />
+  <rect data-z="0" fill="#0A170A" x="40" y="23.5" width="18" height="38.5" />
+  <polygon data-z="0" fill="#0A170A" points="49,3.49 52.78,9.17 56.65,11.58 60.28,15.82 61.61,21.15 59.65,26.38 56.54,29.5 41.46,29.5 38.35,26.38 36.39,21.15 37.72,15.82 41.35,11.58 45.22,9.17" />
+  <rect data-z="0" fill="#0A170A" x="45.25" y="2" width="7.5" height="10" />
+  <rect data-z="0" fill="#0A170A" x="17.5" y="39.5" width="29" height="22.5" />
+  <polygon data-z="0" fill="#0A170A" points="21,45.5 19.03,41.46 32,24.95 44.97,41.46 43,45.5" />
+  <rect data-z="1" fill="#F5ECD6" x="20" y="42" width="24" height="17.5" />
+  <rect data-z="2" fill="#D9CBA8" x="8.5" y="26" width="13" height="33.5" />
+  <rect data-z="2" fill="#D9CBA8" x="42.5" y="26" width="13" height="33.5" />
+  <polygon data-z="3" fill="#4F8F4F" points="15,8 17,11 21,13.5 24,17 25,21 23.5,25 21.5,27 8.5,27 6.5,25 5,21 6,17 9,13.5 13,11 15,8" />
+  <polygon data-z="3" fill="#4F8F4F" points="49,8 51,11 55,13.5 58,17 59,21 57.5,25 55.5,27 42.5,27 40.5,25 39,21 40,17 43,13.5 47,11 49,8" />
+  <polygon data-z="3" fill="#E7875A" points="21,43 32,29 43,43" />
+  <rect data-z="4" fill="#C9A74A" x="13.75" y="4.5" width="2.5" height="5" />
+  <rect data-z="4" fill="#0E200E" x="12.5" y="31" width="5" height="7" />
+  <rect data-z="4" fill="#0E200E" x="12.5" y="43" width="5" height="7" />
+  <rect data-z="4" fill="#C9A74A" x="47.75" y="4.5" width="2.5" height="5" />
+  <rect data-z="4" fill="#0E200E" x="46.5" y="31" width="5" height="7" />
+  <rect data-z="4" fill="#0E200E" x="46.5" y="43" width="5" height="7" />
+  <rect data-z="4" fill="#0E200E" x="28.5" y="49" width="7" height="10.5" />
+<defs><clipPath id="c"><rect data-z="0" fill="#0A170A" x="6" y="23.5" width="18" height="38.5" />
+  <polygon data-z="0" fill="#0A170A" points="15,3.49 18.78,9.17 22.65,11.58 26.28,15.82 27.61,21.15 25.65,26.38 22.54,29.5 7.46,29.5 4.35,26.38 2.39,21.15 3.72,15.82 7.35,11.58 11.22,9.17" />
+  <rect data-z="0" fill="#0A170A" x="11.25" y="2" width="7.5" height="10" />
+  <rect data-z="0" fill="#0A170A" x="40" y="23.5" width="18" height="38.5" />
+  <polygon data-z="0" fill="#0A170A" points="49,3.49 52.78,9.17 56.65,11.58 60.28,15.82 61.61,21.15 59.65,26.38 56.54,29.5 41.46,29.5 38.35,26.38 36.39,21.15 37.72,15.82 41.35,11.58 45.22,9.17" />
+  <rect data-z="0" fill="#0A170A" x="45.25" y="2" width="7.5" height="10" />
+  <rect data-z="0" fill="#0A170A" x="17.5" y="39.5" width="29" height="22.5" />
+  <polygon data-z="0" fill="#0A170A" points="21,45.5 19.03,41.46 32,24.95 44.97,41.46 43,45.5" />
+  </clipPath></defs><g clip-path="url(#c)"><ellipse cx="20" cy="12" rx="24" ry="12" fill="#F5ECD6" opacity="0.18" transform="rotate(-30 20 12)" /></g></svg>

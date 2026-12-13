@@ -200,3 +200,18 @@ describe('F6 — score totals never go NaN', () => {
     expect(Number.isNaN(total - result.current.getPlayerTotal('Rich'))).toBe(false);
   });
 });
+
+describe('AD2 — a broken save opens a usable screen', () => {
+  const load = (saved: object) => {
+    localStorage.setItem('pubgolf-state', JSON.stringify(saved));
+    return renderHook(() => useGame(), { wrapper }).result.current;
+  };
+
+  it('unknown city goes back to region select', () => {
+    expect(load({ screen: 'mode', region: 'de', city: 'xx', holes: [] }).screen).toBe('region');
+  });
+
+  it('a game without holes goes back to mode select', () => {
+    expect(load({ screen: 'game', region: 'de', city: 'münchen', mode: 'biergolf', holes: [] }).screen).toBe('mode');
+  });
+});

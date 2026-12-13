@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><g transform="translate(0 1.2)"><circle data-z="0" fill="#8F7330" cx="32" cy="24" r="20.5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <polygon data-z="0" fill="#8F7330" points="13.65,27.81 50.35,27.81 41.64,48.5 22.36,48.5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#8F7330" x="21.5" y="43.5" width="21" height="18" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#8F7330" x="21.5" y="47" width="21" height="7.5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#8F7330" x="21.5" y="51.5" width="21" height="7.5" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#8F7330" x="20.73" y="25.75" width="13.54" height="8.5" rx="4.25" transform="rotate(69.44 27.5 30)" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#8F7330" x="23.73" y="25.75" width="13.54" height="8.5" rx="4.25" transform="rotate(-69.44 30.5 30)" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#8F7330" x="26.73" y="25.75" width="13.54" height="8.5" rx="4.25" transform="rotate(69.44 33.5 30)" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#8F7330" x="29.73" y="25.75" width="13.54" height="8.5" rx="4.25" transform="rotate(-69.44 36.5 30)" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  </g><circle data-z="0" fill="#C9A74A" cx="32" cy="24" r="20.5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <polygon data-z="0" fill="#C9A74A" points="13.65,27.81 50.35,27.81 41.64,48.5 22.36,48.5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#C9A74A" x="21.5" y="43.5" width="21" height="18" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#C9A74A" x="21.5" y="47" width="21" height="7.5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#C9A74A" x="21.5" y="51.5" width="21" height="7.5" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#C9A74A" x="20.73" y="25.75" width="13.54" height="8.5" rx="4.25" transform="rotate(69.44 27.5 30)" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#C9A74A" x="23.73" y="25.75" width="13.54" height="8.5" rx="4.25" transform="rotate(-69.44 30.5 30)" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#C9A74A" x="26.73" y="25.75" width="13.54" height="8.5" rx="4.25" transform="rotate(69.44 33.5 30)" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#C9A74A" x="29.73" y="25.75" width="13.54" height="8.5" rx="4.25" transform="rotate(-69.44 36.5 30)" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#0a170a" cx="32" cy="24" r="20.5" />
+  <polygon data-z="0" fill="#0a170a" points="13.65,27.81 50.35,27.81 41.64,48.5 22.36,48.5" />
+  <rect data-z="0" fill="#0a170a" x="21.5" y="43.5" width="21" height="18" />
+  <rect data-z="0" fill="#0a170a" x="21.5" y="47" width="21" height="7.5" />
+  <rect data-z="0" fill="#0a170a" x="21.5" y="51.5" width="21" height="7.5" />
+  <rect data-z="0" fill="#0a170a" x="20.73" y="25.75" width="13.54" height="8.5" rx="4.25" transform="rotate(69.44 27.5 30)" />
+  <rect data-z="0" fill="#0a170a" x="23.73" y="25.75" width="13.54" height="8.5" rx="4.25" transform="rotate(-69.44 30.5 30)" />
+  <rect data-z="0" fill="#0a170a" x="26.73" y="25.75" width="13.54" height="8.5" rx="4.25" transform="rotate(69.44 33.5 30)" />
+  <rect data-z="0" fill="#0a170a" x="29.73" y="25.75" width="13.54" height="8.5" rx="4.25" transform="rotate(-69.44 36.5 30)" />
+  <circle data-z="1" fill="#a9d3e3" cx="32" cy="24" r="18" />
+  <polygon data-z="1" fill="#a9d3e3" points="17,30 47,30 40,46 24,46" />
+  <rect data-z="2" fill="#c9a74a" x="24" y="46" width="16" height="13" />
+  <rect data-z="3" fill="#d9cba8" x="24" y="49.5" width="16" height="2.5" />
+  <rect data-z="3" fill="#d9cba8" x="24" y="54" width="16" height="2.5" />
+  <rect data-z="3" fill="#e7875a" x="23.23" y="28.25" width="8.54" height="3.5" rx="1.75" transform="rotate(69.44 27.5 30)" />
+  <rect data-z="3" fill="#e7875a" x="26.23" y="28.25" width="8.54" height="3.5" rx="1.75" transform="rotate(-69.44 30.5 30)" />
+  <rect data-z="3" fill="#e7875a" x="29.23" y="28.25" width="8.54" height="3.5" rx="1.75" transform="rotate(69.44 33.5 30)" />
+  <rect data-z="3" fill="#e7875a" x="32.23" y="28.25" width="8.54" height="3.5" rx="1.75" transform="rotate(-69.44 36.5 30)" />
+<defs><clipPath id="c"><circle data-z="0" fill="#0a170a" cx="32" cy="24" r="20.5" />
+  <polygon data-z="0" fill="#0a170a" points="13.65,27.81 50.35,27.81 41.64,48.5 22.36,48.5" />
+  <rect data-z="0" fill="#0a170a" x="21.5" y="43.5" width="21" height="18" />
+  <rect data-z="0" fill="#0a170a" x="21.5" y="47" width="21" height="7.5" />
+  <rect data-z="0" fill="#0a170a" x="21.5" y="51.5" width="21" height="7.5" />
+  <rect data-z="0" fill="#0a170a" x="20.73" y="25.75" width="13.54" height="8.5" rx="4.25" transform="rotate(69.44 27.5 30)" />
+  <rect data-z="0" fill="#0a170a" x="23.73" y="25.75" width="13.54" height="8.5" rx="4.25" transform="rotate(-69.44 30.5 30)" />
+  <rect data-z="0" fill="#0a170a" x="26.73" y="25.75" width="13.54" height="8.5" rx="4.25" transform="rotate(69.44 33.5 30)" />
+  <rect data-z="0" fill="#0a170a" x="29.73" y="25.75" width="13.54" height="8.5" rx="4.25" transform="rotate(-69.44 36.5 30)" />
+  </clipPath></defs><g clip-path="url(#c)"><ellipse cx="20" cy="12" rx="24" ry="12" fill="#F5ECD6" opacity="0.18" transform="rotate(-30 20 12)" /></g></svg>

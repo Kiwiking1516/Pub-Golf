@@ -1,4 +1,5 @@
 import { useLanguage } from '@/context/LanguageContext';
+import PinIcon from '@/components/PinIcon';
 
 export default function LanguageToggle({ className = '' }: { className?: string }) {
   const { lang, setLang } = useLanguage();
@@ -9,9 +10,9 @@ export default function LanguageToggle({ className = '' }: { className?: string 
       className={`flex items-center gap-1.5 text-sm tap-target transition-all active:scale-95 ${className}`}
       aria-label="Switch language"
     >
-      <span className={`text-lg leading-none ${lang === 'de' ? 'opacity-100 scale-110' : 'opacity-50 scale-90'} transition-all`}>🇩🇪</span>
+      <PinIcon name="flag-de" className={`w-6 h-6 transition-all ${lang === 'de' ? 'opacity-100 scale-110' : 'opacity-50 scale-90'}`} />
       <span className="text-muted-foreground text-[10px] font-bold">/</span>
-      <span className={`text-lg leading-none ${lang === 'en' ? 'opacity-100 scale-110' : 'opacity-50 scale-90'} transition-all`}>🇬🇧</span>
+      <PinIcon name="flag-gb" className={`w-6 h-6 transition-all ${lang === 'en' ? 'opacity-100 scale-110' : 'opacity-50 scale-90'}`} />
     </button>
   );
 }

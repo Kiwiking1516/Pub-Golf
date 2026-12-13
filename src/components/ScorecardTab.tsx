@@ -3,9 +3,11 @@ import { useGame } from '@/context/GameContext';
 import { useLanguage } from '@/context/LanguageContext';
 import { getScoreInfo, formatScoreVsPar, getTotalScoreColor } from '@/utils/scoring';
 import { getRuleById } from '@/data/rules';
-import { Beer, Medal } from 'lucide-react';
+import PinIcon from '@/components/PinIcon';
+import Glyph from '@/components/Glyph';
+import { toast } from 'sonner';
+import { save } from '@/utils/storage';
 
-const RANK_MEDAL_COLORS = ['text-gold', 'text-slate-400', 'text-amber-700'];
 
 const KOLSCH_RANKING_KEY = 'pubgolf-koelsch-ranking';
 
@@ -45,10 +47,13 @@ function KolschRanking() {
 
   const handleSubmit = () => {
     setSubmitted(true);
-    localStorage.setItem(KOLSCH_RANKING_KEY, JSON.stringify({ votes, submitted: true }));
+    if (!save(KOLSCH_RANKING_KEY, JSON.stringify({ votes, submitted: true }))) {
+      toast.error(t('storage.failed'), { id: 'storage' });
+    }
   };
 
   const handleReset = () => {
+    if (!window.confirm(t('kolsch.revoteConfirm'))) return;
     setVotes({});
     setSubmitted(false);
     localStorage.removeItem(KOLSCH_RANKING_KEY);
@@ -61,7 +66,7 @@ function KolschRanking() {
   return (
     <div className="mx-4 mt-4 rounded-xl border-2 border-rule-special/30 bg-rule-special/5 overflow-hidden">
       <div className="bg-rule-special/20 px-4 py-3">
-        <h3 className="font-display font-bold text-foreground text-sm">{t('kolsch.title')}</h3>
+        <h3 className="font-display font-bold text-foreground text-sm flex items-center gap-1.5"><PinIcon name="head-trophy" className="w-5 h-5" />{t('kolsch.title')}</h3>
         <p className="text-sand text-[11px]">{t('kolsch.subtitle')}</p>
       </div>
 
@@ -108,7 +113,7 @@ function KolschRanking() {
               <div key={sorte} className="flex items-center gap-2">
                 <span className="w-5 flex items-center justify-center text-xs">
                   {i < 3
-                    ? <Medal className={`w-4 h-4 ${RANK_MEDAL_COLORS[i]}`} aria-hidden="true" />
+                    ? <PinIcon name={`rank-${i + 1}`} className="w-5 h-5" />
                     : `${i + 1}.`}
                 </span>
                 <div className="flex-1">
@@ -123,7 +128,7 @@ function KolschRanking() {
               </div>
             );
           })}
-          <button onClick={handleReset} className="text-sand text-[10px] underline mt-2">{t('kolsch.revote')}</button>
+          <button onClick={handleReset} className="text-sand text-[10px] underline mt-2 py-2 tap-target">{t('kolsch.revote')}</button>
         </div>
       )}
     </div>
@@ -137,8 +142,8 @@ export default function ScorecardTab() {
   const accentClass = isGreenMode ? 'text-green-accent' : 'text-gold';
 
   const courseName = isGreenMode && city
-    ? t(`course2.${city}.name`)
-    : <span className="inline-flex items-center gap-1"><Beer className="w-4 h-4" aria-hidden="true" />Pub Golf</span>;
+    ? <span className="inline-flex items-center gap-1"><PinIcon name={`course-${city}`} className="w-6 h-6" />{t(`course2.${city}.name`)}</span>
+    : <span className="inline-flex items-center gap-1"><PinIcon name="tab-game" className="w-5 h-5" />Pub Golf</span>;
 
   const sorted = [...players].sort((a, b) => getPlayerTotal(a) - getPlayerTotal(b));
   const totalPar = holes.reduce((s, h) => s + h.par, 0);
@@ -158,7 +163,7 @@ export default function ScorecardTab() {
               <div className="flex items-center gap-2 mb-2">
                 <span className="flex items-center justify-center">
                   {i < 3
-                    ? <Medal className={`w-4 h-4 ${RANK_MEDAL_COLORS[i]}`} aria-hidden="true" />
+                    ? <PinIcon name={`rank-${i + 1}`} className="w-5 h-5" />
                     : <span className="text-lg">{i + 1}.</span>}
                 </span>
                 <span className="text-foreground font-bold text-sm truncate">{p}</span>
@@ -167,7 +172,7 @@ export default function ScorecardTab() {
                 {played > 0 ? formatScoreVsPar(total) : '–'}
               </div>
               <div className="flex items-center gap-2 text-sand text-[10px]">
-                <span className="inline-flex items-center gap-1"><Beer className="w-3 h-3" aria-hidden="true" />{totalPen}</span>
+                <span className="inline-flex items-center gap-1"><PinIcon name="moment-penalty" className="w-4 h-4" />{totalPen}</span>
                 <span>·</span>
                 <span>{played}/{holes.length} {t('score.holes')}</span>
               </div>
@@ -199,11 +204,10 @@ export default function ScorecardTab() {
                   <td className="py-2 px-1 text-foreground">
                     <span className="truncate block">{hole.name}</span>
                     {hole.activeRules.length > 0 && (
-                      <span className="text-rule-fun text-[9px]">
-                        {hole.activeRules.map(rId => {
-                          const r = getRuleById(rId);
-                          return r?.emoji;
-                        }).join(' ')}
+                      <span className="flex flex-wrap gap-0.5">
+                        {hole.activeRules.filter(getRuleById).map(rId => (
+                          <PinIcon key={rId} name={`rule-${rId}`} className="w-4 h-4" alt={t(`rule.${rId}.name`)} />
+                        ))}
                       </span>
                     )}
                   </td>
@@ -250,20 +254,20 @@ export default function ScorecardTab() {
           onClick={() => setActiveTab('spiel')}
           className="w-full py-3 rounded-xl border border-border text-foreground font-bold tap-target transition-all active:scale-[0.98]"
         >
-          {t('score.backToGame')}
+          <Glyph name="arrow-left" className="w-4 h-4 inline mr-1.5 align-[-2px]" />{t('score.backToGame')}
         </button>
         <div className="flex gap-2">
           <button
             onClick={clearMode}
             className="flex-1 py-3 rounded-xl border border-border text-sand font-bold tap-target text-sm"
           >
-            {t('score.changeMode')}
+            <PinIcon name="tab-course" className="w-5 h-5 mr-1.5 align-[-4px]" />{t('score.changeMode')}
           </button>
           <button
             onClick={() => { if (window.confirm(t('score.resetConfirm'))) resetGame(); }}
             className="flex-1 py-3 rounded-xl border border-penalty/30 text-penalty font-bold tap-target text-sm"
           >
-            {t('score.resetGame')}
+            <Glyph name="trash" className="w-4 h-4 inline mr-1.5 align-[-2px]" />{t('score.resetGame')}
           </button>
         </div>
       </div>

@@ -4,7 +4,11 @@ import { decodeCourse } from '@/utils/courseShare';
 import { getDefaultHoles, assignDefaultRules } from '@/data/courses';
 import { generateRandomCourse, calculateTotalPar } from '@/data/pubs';
 import { getRulesForCity } from '@/data/rules';
+import { getCityById } from '@/data/cities';
 import { HoleFlag } from '@/types/game';
+import { toast } from 'sonner';
+import { useLanguage } from '@/context/LanguageContext';
+import { save } from '@/utils/storage';
 
 const STORAGE_KEY = 'pubgolf-state';
 
@@ -41,6 +45,9 @@ function loadState(): GameState {
           : parsed.region ? 'city'
           : 'region';
       }
+      // A city this build doesn't know, or a game without holes, renders nothing.
+      if (parsed.city && !getCityById(parsed.city)) parsed.screen = 'region';
+      if (parsed.screen === 'game' && !parsed.holes?.length) parsed.screen = 'mode';
       // Strip rules that have since been removed from the catalogue
       if (Array.isArray(parsed.holes)) {
         parsed.holes = parsed.holes.map((h: Hole) => ({
@@ -120,6 +127,7 @@ globalGameContext.__pubgolf_game_context__ = GameContext;
 
 export function GameProvider({ children }: { children: React.ReactNode }) {
   const [state, setState] = useState<GameState>(loadState);
+  const { t } = useLanguage();
   const [pendingImport, setPendingImport] = useState<PendingImport | null>(null);
   const importChecked = useRef(false);
   const initialAssertChecked = useRef(false);
@@ -171,8 +179,8 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
   const clearPendingImport = useCallback(() => setPendingImport(null), []);
 
   useEffect(() => {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-  }, [state]);
+    if (!save(STORAGE_KEY, JSON.stringify(state))) toast.error(t('storage.failed'), { id: 'storage' });
+  }, [state, t]);
 
   const update = useCallback((partial: Partial<GameState>) => {
     setState(prev => ({ ...prev, ...partial }));
@@ -229,7 +237,7 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
   }, []);
 
   const setCustomHoles = useCallback((holes: Hole[], source?: 'builder' | 'import') => {
-    update({ holes, scores: {}, penalties: {}, currentHole: 0, gameStarted: false, activeTab: 'spieler', isCustomCourse: source === 'builder' });
+    update({ holes, scores: {}, penalties: {}, currentHole: 0, gameStarted: false, activeTab: 'spieler', isCustomCourse: source !== undefined });
   }, [update]);
 
   const shuffleCourse = useCallback(() => {
@@ -309,7 +317,9 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
       const penalties = { ...prev.penalties };
       delete scores[name];
       delete penalties[name];
-      return { ...prev, players: prev.players.filter(p => p !== name), scores, penalties };
+      const players = prev.players.filter(p => p !== name);
+      // With nobody left the game is over, or re-adding would show no Start button.
+      return { ...prev, players, scores, penalties, gameStarted: players.length > 0 && prev.gameStarted };
     });
   }, []);
 

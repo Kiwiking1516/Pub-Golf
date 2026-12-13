@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><g transform="translate(0 1.2)"><circle data-z="0" fill="#8F7330" cx="39" cy="32" r="23" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#8F7330" x="2" y="10.5" width="36" height="43" stroke="#8F7330" stroke-width="3" stroke-linejoin="round" />
+  </g><circle data-z="0" fill="#C9A74A" cx="39" cy="32" r="23" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <rect data-z="0" fill="#C9A74A" x="2" y="10.5" width="36" height="43" stroke="#C9A74A" stroke-width="3" stroke-linejoin="round" />
+  <circle data-z="0" fill="#0A170A" cx="39" cy="32" r="23" />
+  <rect data-z="0" fill="#0A170A" x="2" y="10.5" width="36" height="43" />
+  <circle data-z="1" fill="#0E200E" cx="39" cy="32" r="20.5" />
+  <circle data-z="2" fill="#4F8F4F" cx="39" cy="32" r="16" />
+  <circle data-z="2" fill="#0E200E" cx="39" cy="32" r="14.2" />
+  <circle data-z="2" fill="#4F8F4F" cx="39" cy="32" r="11.5" />
+  <circle data-z="2" fill="#0E200E" cx="39" cy="32" r="10" />
+  <circle data-z="3" fill="#E0C46E" cx="39" cy="32" r="8" />
+  <polygon data-z="3" fill="#F5ECD6" points="45.93,14.85 46.78,15.21 47.6,15.62 48.41,16.07 49.19,16.56 49.95,17.09 50.68,17.65 51.38,18.25 52.05,18.89 52.69,19.55 53.29,20.25 53.86,20.98 54.39,21.73 54.88,22.51 55.33,23.31 51.8,25.19 51.45,24.56 51.06,23.95 50.65,23.36 50.2,22.79 49.73,22.24 49.23,21.72 48.7,21.22 48.15,20.75 47.58,20.31 46.99,19.9 46.37,19.52 45.74,19.16 45.1,18.84 44.43,18.56" />
+  <circle data-z="4" fill="#0E200E" cx="39" cy="32" r="2" />
+  <rect data-z="4" fill="#E7875A" x="4.5" y="13" width="31" height="38" />
+  <circle data-z="5" fill="#F5ECD6" cx="20" cy="32" r="9" />
+  <circle data-z="5" fill="#E7875A" cx="20" cy="32" r="3.5" />
+<defs><clipPath id="c"><circle data-z="0" fill="#0A170A" cx="39" cy="32" r="23" />
+  <rect data-z="0" fill="#0A170A" x="2" y="10.5" width="36" height="43" />
+  </clipPath></defs><g clip-path="url(#c)"><ellipse cx="20" cy="12" rx="24" ry="12" fill="#F5ECD6" opacity="0.18" transform="rotate(-30 20 12)" /></g></svg>
