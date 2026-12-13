@@ -1,0 +1,22 @@
+name: Bug report
+description: Something does not work
+labels: [bug]
+body:
+  - type: checkboxes
+    attributes:
+      label: Before you post
+      options:
+        - label: I searched the existing issues
+          required: true
+  - type: textarea
+    attributes: {label: What happened}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: What you expected}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: Steps to reproduce}
+    validations: {required: true}
+  - type: input
+    attributes: {label: Version and device, placeholder: "1.1.2, iPhone 15, iOS 18"}
+    validations: {required: true}

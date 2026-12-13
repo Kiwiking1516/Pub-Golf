@@ -1,0 +1,9 @@
+name: Idea
+description: Suggest a feature or a city
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes: {label: What problem would this solve}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: Your idea}

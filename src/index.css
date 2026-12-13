@@ -1,0 +1,224 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --app-height: 100dvh;
+}
+
+@supports not (height: 100dvh) {
+  :root {
+    --app-height: 100vh;
+  }
+}
+
+html, body, #root {
+  height: var(--app-height);
+  overflow: hidden;
+}
+
+@layer base {
+  :root {
+    --background: 120 41% 9%;
+    --foreground: 43 61% 90%;
+
+    --card: 120 20% 13%;
+    --card-foreground: 43 61% 90%;
+
+    --popover: 120 20% 13%;
+    --popover-foreground: 43 61% 90%;
+
+    --primary: 44 54% 54%;
+    --primary-foreground: 120 55% 6%;
+
+    --secondary: 120 37% 64%;
+    --secondary-foreground: 120 55% 6%;
+
+    --muted: 120 12% 15%;
+    --muted-foreground: 36 24% 55%;
+
+    --accent: 44 54% 54%;
+    --accent-foreground: 120 55% 6%;
+
+    --destructive: 5 48% 52%;
+    --destructive-foreground: 43 61% 90%;
+
+    --border: 44 15% 20%;
+    --input: 44 12% 18%;
+    --ring: 44 54% 54%;
+
+    --radius: 0.75rem;
+
+    /* Custom tokens */
+    --gold: 44 54% 54%;
+    --gold-glow: 44 65% 62%;
+    --green-accent: 120 37% 64%;
+    --green-glow: 120 50% 72%;
+    --cream: 43 61% 90%;
+    --sand: 36 24% 55%;
+    --penalty: 19 75% 63%;
+    --success: 142 39% 59%;
+
+    /* Score colors */
+    --score-albatross: 44 54% 54%;
+    --score-eagle: 44 54% 54%;
+    --score-birdie: 142 39% 59%;
+    --score-par: 36 24% 60%;
+    --score-bogey: 19 75% 63%;
+    --score-double: 5 48% 52%;
+    --score-triple: 5 48% 44%;
+
+    /* Rule type colors */
+    --rule-handicap: 25 95% 55%;
+    --rule-bonus: 152 60% 55%;
+    --rule-fun: 270 60% 70%;
+    --rule-special: 330 80% 65%;
+
+    /* Sidebar (unused but required) */
+    --sidebar-background: 120 41% 9%;
+    --sidebar-foreground: 43 61% 90%;
+    --sidebar-primary: 44 54% 54%;
+    --sidebar-primary-foreground: 120 55% 6%;
+    --sidebar-accent: 120 12% 15%;
+    --sidebar-accent-foreground: 43 61% 90%;
+    --sidebar-border: 44 15% 20%;
+    --sidebar-ring: 44 54% 54%;
+
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  /* Keyboard focus was invisible on 33 of 36 controls — only the browser
+     default outline, which this dark theme swallows. `:focus-visible` (not
+     `:focus`) so the ring never appears on tap or mouse click. */
+  :focus-visible {
+    outline: 2px solid hsl(var(--ring));
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overscroll-behavior: none;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+
+  .font-body {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  .text-gold {
+    color: hsl(var(--gold));
+  }
+
+  .text-cream {
+    color: hsl(var(--cream));
+  }
+
+  .text-sand {
+    color: hsl(var(--sand));
+  }
+
+  .bg-deep-green {
+    background-color: hsl(120 55% 8%);
+  }
+
+  .bg-card-elevated {
+    background-color: hsl(120 20% 16%);
+  }
+
+  .border-gold {
+    border-color: hsl(var(--gold));
+  }
+
+  .glow-gold {
+    box-shadow: 0 0 20px hsl(var(--gold) / 0.2), 0 0 40px hsl(var(--gold) / 0.1);
+  }
+
+  .glow-green {
+    box-shadow: 0 0 20px hsl(var(--green-accent) / 0.2), 0 0 40px hsl(var(--green-accent) / 0.1);
+  }
+
+  .gradient-gold {
+    background: linear-gradient(135deg, hsl(var(--gold)), hsl(var(--gold-glow)));
+  }
+
+  .gradient-green {
+    background: linear-gradient(135deg, hsl(var(--green-accent)), hsl(var(--green-glow)));
+  }
+
+  .tap-target {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  .score-badge-circle {
+    @apply rounded-full w-9 h-9 flex items-center justify-center text-sm font-bold;
+  }
+
+  .score-badge-rect {
+    @apply rounded-md px-2.5 py-1 flex items-center justify-center text-sm font-bold;
+  }
+}
+
+/* GPS pulse animation */
+@keyframes gpsPulse {
+  0% { transform: scale(1); opacity: 1; }
+  100% { transform: scale(2.5); opacity: 0; }
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--border));
+  border-radius: 2px;
+}
+
+/* Safe area for mobile */
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom, 0.5rem);
+}
+
+.pt-safe {
+  padding-top: max(1.5rem, env(safe-area-inset-top, 1.5rem));
+}
+
+.pb-safe {
+  padding-bottom: max(1.5rem, env(safe-area-inset-bottom, 1.5rem));
+}
+
+.header-safe {
+  padding-top: max(0.75rem, env(safe-area-inset-top, 0.75rem));
+}
+
+/* Dynamic Island / notch support — Sonner's internal offset system splits desktop
+   (--offset-top) and mobile (--mobile-offset-top < 600px) and only the desktop
+   variable is fed by the `offset` prop. Since iPhones are always < 600px they use
+   the mobile variable which defaults to 16px — behind the Dynamic Island (~59px).
+   Overriding `top` directly bypasses both variables at all breakpoints. */
+[data-sonner-toaster][data-y-position="top"] {
+  top: calc(env(safe-area-inset-top, 0px) + 8px) !important;
+}

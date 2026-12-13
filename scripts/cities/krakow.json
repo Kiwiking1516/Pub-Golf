@@ -1,0 +1,3969 @@
+{
+  "key": "krakow",
+  "prefix": "kra",
+  "label": "Krakow",
+  "bbox": "49.9677,19.7922,50.1261,20.2173",
+  "defaultDrink": "Beer 0.5l",
+  "scrapedAt": "2026-10-11T10:34:43.024Z",
+  "barCount": 278,
+  "bars": [
+    {
+      "id": "kra-001",
+      "city": "krakow",
+      "name": "Duffy's Irish Bar",
+      "address": "Świętego Wawrzyńca 18",
+      "lat": 50.0504,
+      "lng": 19.9489,
+      "drink": "Beer 0.5l",
+      "par": 4,
+      "type": "irish",
+      "tags": [
+        "irish"
+      ]
+    },
+    {
+      "id": "kra-003",
+      "city": "krakow",
+      "name": "Scandale Royal",
+      "address": "Plac Szczepański 2",
+      "lat": 50.0634,
+      "lng": 19.9351,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "kra-004",
+      "city": "krakow",
+      "name": "BaniaLuka",
+      "address": "Szewska 13",
+      "lat": 50.0626,
+      "lng": 19.9349,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-005",
+      "city": "krakow",
+      "name": "Pijalnia Wódki i Piwa",
+      "address": "Address unknown",
+      "lat": 50.0628,
+      "lng": 19.9341,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar",
+        "local"
+      ]
+    },
+    {
+      "id": "kra-006",
+      "city": "krakow",
+      "name": "Eau de Vie Bar",
+      "address": "Address unknown",
+      "lat": 50.065,
+      "lng": 19.9392,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar",
+        "regional"
+      ]
+    },
+    {
+      "id": "kra-007",
+      "city": "krakow",
+      "name": "Dworcowa",
+      "address": "Dworcowa",
+      "lat": 50.0337,
+      "lng": 19.9729,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "kra-008",
+      "city": "krakow",
+      "name": "Cawa Cafe & Wine",
+      "address": "Nadwiślańska 1",
+      "lat": 50.046,
+      "lng": 19.9492,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "kra-009",
+      "city": "krakow",
+      "name": "SNY - Klub i Sala prób",
+      "address": "Stefana Batorego 1",
+      "lat": 50.0676,
+      "lng": 19.9334,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-010",
+      "city": "krakow",
+      "name": "Propaganda",
+      "address": "Miodowa 20",
+      "lat": 50.0528,
+      "lng": 19.9439,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-011",
+      "city": "krakow",
+      "name": "Mr.Black",
+      "address": "Szewska 21",
+      "lat": 50.0629,
+      "lng": 19.9344,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-012",
+      "city": "krakow",
+      "name": "Bill Hickman",
+      "address": "Address unknown",
+      "lat": 50.0508,
+      "lng": 19.9457,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-013",
+      "city": "krakow",
+      "name": "Eszeweria",
+      "address": "Józefa 9",
+      "lat": 50.0505,
+      "lng": 19.9445,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-014",
+      "city": "krakow",
+      "name": "Pianola",
+      "address": "Address unknown",
+      "lat": 50.0576,
+      "lng": 19.9377,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-016",
+      "city": "krakow",
+      "name": "Infuzja Cocktail Bar",
+      "address": "Pędzichów 23",
+      "lat": 50.0711,
+      "lng": 19.9392,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "cocktailbar",
+      "tags": [
+        "cocktailbar"
+      ]
+    },
+    {
+      "id": "kra-017",
+      "city": "krakow",
+      "name": "Punkt",
+      "address": "Address unknown",
+      "lat": 50.045,
+      "lng": 19.948,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-018",
+      "city": "krakow",
+      "name": "The Trust",
+      "address": "Węgłowa 3",
+      "lat": 50.0488,
+      "lng": 19.9423,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "kra-019",
+      "city": "krakow",
+      "name": "Entropia",
+      "address": "Jonatana Warszauera 1",
+      "lat": 50.0521,
+      "lng": 19.9452,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "kra-020",
+      "city": "krakow",
+      "name": "Bar \"777\"",
+      "address": "Address unknown",
+      "lat": 50.0658,
+      "lng": 20.0454,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-021",
+      "city": "krakow",
+      "name": "Layla Lounge Bar",
+      "address": "Józefa Dietla 91",
+      "lat": 50.0564,
+      "lng": 19.9459,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "cocktailbar",
+      "tags": [
+        "cocktailbar",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "kra-022",
+      "city": "krakow",
+      "name": "Bania Luka",
+      "address": "Plac Szczepański 6",
+      "lat": 50.0641,
+      "lng": 19.9361,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-023",
+      "city": "krakow",
+      "name": "Poli",
+      "address": "Józefa Dietla 97",
+      "lat": 50.0569,
+      "lng": 19.9463,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-025",
+      "city": "krakow",
+      "name": "Winne Grono",
+      "address": "Czarnowiejska 23",
+      "lat": 50.0658,
+      "lng": 19.9255,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-026",
+      "city": "krakow",
+      "name": "Pod Chochołami",
+      "address": "Address unknown",
+      "lat": 50.0596,
+      "lng": 19.951,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-027",
+      "city": "krakow",
+      "name": "Pijana Wiśnia",
+      "address": "Address unknown",
+      "lat": 50.0597,
+      "lng": 19.9379,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-028",
+      "city": "krakow",
+      "name": "Cocktail Bar&Bilard",
+      "address": "Bracka 4",
+      "lat": 50.0604,
+      "lng": 19.9367,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "cocktailbar",
+      "tags": [
+        "cocktailbar"
+      ]
+    },
+    {
+      "id": "kra-029",
+      "city": "krakow",
+      "name": "Cudowne Lata",
+      "address": "Garncarska 5",
+      "lat": 50.0624,
+      "lng": 19.9275,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-030",
+      "city": "krakow",
+      "name": "Omega",
+      "address": "Address unknown",
+      "lat": 50.1016,
+      "lng": 20.0121,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-031",
+      "city": "krakow",
+      "name": "Barawino",
+      "address": "Address unknown",
+      "lat": 50.0483,
+      "lng": 19.945,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-032",
+      "city": "krakow",
+      "name": "N'Joy",
+      "address": "Address unknown",
+      "lat": 50.0604,
+      "lng": 19.9365,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-033",
+      "city": "krakow",
+      "name": "Wódka Cafe Bar",
+      "address": "Address unknown",
+      "lat": 50.0613,
+      "lng": 19.9416,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-034",
+      "city": "krakow",
+      "name": "Resto Bar orientalny Tre Xanh",
+      "address": "Stefana Grota-Roweckiego 37c",
+      "lat": 50.0281,
+      "lng": 19.9102,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar",
+        "oriental"
+      ]
+    },
+    {
+      "id": "kra-035",
+      "city": "krakow",
+      "name": "Szklanki",
+      "address": "Address unknown",
+      "lat": 50.0519,
+      "lng": 19.9466,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-036",
+      "city": "krakow",
+      "name": "Posiadówka",
+      "address": "Świętego Tomasza 7",
+      "lat": 50.0637,
+      "lng": 19.9369,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-037",
+      "city": "krakow",
+      "name": "La Habana",
+      "address": "Miodowa 22",
+      "lat": 50.0528,
+      "lng": 19.944,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-038",
+      "city": "krakow",
+      "name": "Noto",
+      "address": "Beera Meiselsa 14",
+      "lat": 50.0512,
+      "lng": 19.9428,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar",
+        "outdoor",
+        "accessible"
+      ]
+    },
+    {
+      "id": "kra-039",
+      "city": "krakow",
+      "name": "MashRoom",
+      "address": "Plac Wolnica 10",
+      "lat": 50.0488,
+      "lng": 19.9448,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "kra-040",
+      "city": "krakow",
+      "name": "Eliksir",
+      "address": "Sukiennicza 8",
+      "lat": 50.051,
+      "lng": 19.939,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "kra-041",
+      "city": "krakow",
+      "name": "Pauza",
+      "address": "Stolarska 5/3",
+      "lat": 50.0605,
+      "lng": 19.9391,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-042",
+      "city": "krakow",
+      "name": "Zaraz Wracam Tu",
+      "address": "Address unknown",
+      "lat": 50.0538,
+      "lng": 19.9492,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-043",
+      "city": "krakow",
+      "name": "Nievinna?",
+      "address": "Plac Dominikański 4",
+      "lat": 50.059,
+      "lng": 19.9386,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "kra-044",
+      "city": "krakow",
+      "name": "Pijana Wiśnia",
+      "address": "Address unknown",
+      "lat": 50.0643,
+      "lng": 19.9408,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-045",
+      "city": "krakow",
+      "name": "Lindo",
+      "address": "Sławkowska",
+      "lat": 50.0649,
+      "lng": 19.9386,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-046",
+      "city": "krakow",
+      "name": "Emalia Zablocie",
+      "address": "Tadeusza Romanowicza 5",
+      "lat": 50.0488,
+      "lng": 19.9638,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar",
+        "accessible"
+      ]
+    },
+    {
+      "id": "kra-047",
+      "city": "krakow",
+      "name": "Czeczotka",
+      "address": "Address unknown",
+      "lat": 50.0613,
+      "lng": 19.9352,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-048",
+      "city": "krakow",
+      "name": "Lato",
+      "address": "Address unknown",
+      "lat": 50.0455,
+      "lng": 19.9361,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-049",
+      "city": "krakow",
+      "name": "BarOn",
+      "address": "Stefana Batorego 1",
+      "lat": 50.0676,
+      "lng": 19.9336,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-050",
+      "city": "krakow",
+      "name": "Czarna Owca",
+      "address": "Address unknown",
+      "lat": 50.0506,
+      "lng": 19.9497,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-051",
+      "city": "krakow",
+      "name": "Piękny Pies",
+      "address": "Plac Wolnica 9",
+      "lat": 50.0489,
+      "lng": 19.9448,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-052",
+      "city": "krakow",
+      "name": "Absynt",
+      "address": "Address unknown",
+      "lat": 50.0531,
+      "lng": 19.9455,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-053",
+      "city": "krakow",
+      "name": "HIRU TO YORU",
+      "address": "Miodowa 32",
+      "lat": 50.0534,
+      "lng": 19.9467,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-054",
+      "city": "krakow",
+      "name": "Budda Drink&Garden",
+      "address": "Address unknown",
+      "lat": 50.0609,
+      "lng": 19.9387,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar",
+        "outdoor",
+        "accessible"
+      ]
+    },
+    {
+      "id": "kra-055",
+      "city": "krakow",
+      "name": "Szoto",
+      "address": "Address unknown",
+      "lat": 50.0606,
+      "lng": 19.9356,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-056",
+      "city": "krakow",
+      "name": "Let's Sing",
+      "address": "Grodzka 34",
+      "lat": 50.0585,
+      "lng": 19.9381,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-057",
+      "city": "krakow",
+      "name": "Sababa",
+      "address": "Address unknown",
+      "lat": 50.0532,
+      "lng": 19.9475,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-058",
+      "city": "krakow",
+      "name": "Dolce Vita",
+      "address": "Address unknown",
+      "lat": 50.0541,
+      "lng": 19.9454,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-059",
+      "city": "krakow",
+      "name": "103,8 FM Pub And Music",
+      "address": "Address unknown",
+      "lat": 50.0516,
+      "lng": 19.9433,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-060",
+      "city": "krakow",
+      "name": "Ministerstwo Śledzia I Wódki",
+      "address": "Bożego Ciała 11",
+      "lat": 50.0514,
+      "lng": 19.9435,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-061",
+      "city": "krakow",
+      "name": "Kornet",
+      "address": "Address unknown",
+      "lat": 50.0587,
+      "lng": 19.9259,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-062",
+      "city": "krakow",
+      "name": "Pijalnia Wódki i Piwa",
+      "address": "Address unknown",
+      "lat": 50.0518,
+      "lng": 19.9443,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-063",
+      "city": "krakow",
+      "name": "Weźże Szota",
+      "address": "Address unknown",
+      "lat": 50.063,
+      "lng": 19.9367,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-064",
+      "city": "krakow",
+      "name": "Bar \"Stokrotka\"",
+      "address": "Address unknown",
+      "lat": 50.0378,
+      "lng": 20.0013,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-065",
+      "city": "krakow",
+      "name": "Poncho Café",
+      "address": "Długa 47/1",
+      "lat": 50.0706,
+      "lng": 19.9368,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-066",
+      "city": "krakow",
+      "name": "Pijalnia Wódki i Piwa",
+      "address": "Address unknown",
+      "lat": 50.0642,
+      "lng": 19.9407,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-067",
+      "city": "krakow",
+      "name": "La Parisienne",
+      "address": "Address unknown",
+      "lat": 50.0523,
+      "lng": 19.949,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-068",
+      "city": "krakow",
+      "name": "Kawiarnia Literacka",
+      "address": "Krakowska 41",
+      "lat": 50.0476,
+      "lng": 19.9435,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-069",
+      "city": "krakow",
+      "name": "Zakąski u Ani",
+      "address": "Plac Nowy 9",
+      "lat": 50.052,
+      "lng": 19.9446,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-070",
+      "city": "krakow",
+      "name": "Królicze Oczy",
+      "address": "Estery 14",
+      "lat": 50.0517,
+      "lng": 19.9455,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-071",
+      "city": "krakow",
+      "name": "Vis-à-vis",
+      "address": "Rynek Główny 29",
+      "lat": 50.0618,
+      "lng": 19.9357,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "kra-072",
+      "city": "krakow",
+      "name": "Huki Muki",
+      "address": "Floriańska 26",
+      "lat": 50.0636,
+      "lng": 19.9402,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-075",
+      "city": "krakow",
+      "name": "Busz",
+      "address": "Address unknown",
+      "lat": 50.0613,
+      "lng": 19.9425,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "kra-077",
+      "city": "krakow",
+      "name": "Piano Bar",
+      "address": "Stolarska 10",
+      "lat": 50.0597,
+      "lng": 19.9391,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-078",
+      "city": "krakow",
+      "name": "Śledź u Fryzjera",
+      "address": "Stolarska 5",
+      "lat": 50.0604,
+      "lng": 19.9388,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-079",
+      "city": "krakow",
+      "name": "L'Apéro",
+      "address": "Address unknown",
+      "lat": 50.063,
+      "lng": 19.9372,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-080",
+      "city": "krakow",
+      "name": "Szara Bar",
+      "address": "Address unknown",
+      "lat": 50.0611,
+      "lng": 19.9384,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-081",
+      "city": "krakow",
+      "name": "Targowa 2",
+      "address": "Address unknown",
+      "lat": 50.0459,
+      "lng": 19.9536,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "kra-082",
+      "city": "krakow",
+      "name": "Wiśniewski",
+      "address": "Plac Szczepański 2",
+      "lat": 50.0635,
+      "lng": 19.935,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-083",
+      "city": "krakow",
+      "name": "Szototo",
+      "address": "Address unknown",
+      "lat": 50.0606,
+      "lng": 19.9385,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-084",
+      "city": "krakow",
+      "name": "Dzikie Wino",
+      "address": "Address unknown",
+      "lat": 50.0617,
+      "lng": 19.935,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-085",
+      "city": "krakow",
+      "name": "Międzymiastowa",
+      "address": "Address unknown",
+      "lat": 50.0624,
+      "lng": 19.9363,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-086",
+      "city": "krakow",
+      "name": "V Pub",
+      "address": "Address unknown",
+      "lat": 50.0579,
+      "lng": 19.9441,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-087",
+      "city": "krakow",
+      "name": "The Moon Lounge Bar",
+      "address": "Address unknown",
+      "lat": 50.0549,
+      "lng": 19.9482,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "cocktailbar",
+      "tags": [
+        "cocktailbar"
+      ]
+    },
+    {
+      "id": "kra-088",
+      "city": "krakow",
+      "name": "Nova Klubova",
+      "address": "Estery 18",
+      "lat": 50.0515,
+      "lng": 19.9456,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-089",
+      "city": "krakow",
+      "name": "Komisariat",
+      "address": "Address unknown",
+      "lat": 50.0516,
+      "lng": 19.9456,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-090",
+      "city": "krakow",
+      "name": "Trzcina",
+      "address": "Address unknown",
+      "lat": 50.0514,
+      "lng": 19.944,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-091",
+      "city": "krakow",
+      "name": "Bang Bang",
+      "address": "Miodowa 31",
+      "lat": 50.053,
+      "lng": 19.9462,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-092",
+      "city": "krakow",
+      "name": "Movida",
+      "address": "Address unknown",
+      "lat": 50.0614,
+      "lng": 19.9422,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-093",
+      "city": "krakow",
+      "name": "Baza",
+      "address": "Address unknown",
+      "lat": 50.0484,
+      "lng": 19.9453,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-094",
+      "city": "krakow",
+      "name": "By Clouds",
+      "address": "Address unknown",
+      "lat": 50.0543,
+      "lng": 19.9442,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-095",
+      "city": "krakow",
+      "name": "Kochanka Folk Shotbar",
+      "address": "Address unknown",
+      "lat": 50.0517,
+      "lng": 19.9444,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-096",
+      "city": "krakow",
+      "name": "Wino Metal",
+      "address": "Address unknown",
+      "lat": 50.0511,
+      "lng": 19.9433,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "kra-097",
+      "city": "krakow",
+      "name": "Globus",
+      "address": "Address unknown",
+      "lat": 50.0439,
+      "lng": 19.9508,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-098",
+      "city": "krakow",
+      "name": "Zlew",
+      "address": "Address unknown",
+      "lat": 50.0515,
+      "lng": 19.9425,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-099",
+      "city": "krakow",
+      "name": "Empire of cocktails",
+      "address": "Address unknown",
+      "lat": 50.0517,
+      "lng": 19.9432,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "cocktailbar",
+      "tags": [
+        "cocktailbar"
+      ]
+    },
+    {
+      "id": "kra-100",
+      "city": "krakow",
+      "name": "Cyklop drink bar",
+      "address": "Address unknown",
+      "lat": 50.0516,
+      "lng": 19.9433,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-101",
+      "city": "krakow",
+      "name": "Skwer",
+      "address": "Address unknown",
+      "lat": 50.0525,
+      "lng": 19.9448,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-102",
+      "city": "krakow",
+      "name": "Zagadka",
+      "address": "Address unknown",
+      "lat": 50.0522,
+      "lng": 19.9466,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-103",
+      "city": "krakow",
+      "name": "Cafe Piast",
+      "address": "Address unknown",
+      "lat": 50.0703,
+      "lng": 19.9051,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar",
+        "accessible"
+      ]
+    },
+    {
+      "id": "kra-105",
+      "city": "krakow",
+      "name": "Betel",
+      "address": "Address unknown",
+      "lat": 50.0634,
+      "lng": 19.9346,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-106",
+      "city": "krakow",
+      "name": "Hedwig's Club",
+      "address": "Stradomska 12/14",
+      "lat": 50.0529,
+      "lng": 19.9409,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-108",
+      "city": "krakow",
+      "name": "Lastriko",
+      "address": "Address unknown",
+      "lat": 50.0603,
+      "lng": 19.9354,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-110",
+      "city": "krakow",
+      "name": "Moja Resto Bar",
+      "address": "Wadowicka 8a",
+      "lat": 50.0314,
+      "lng": 19.9402,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-111",
+      "city": "krakow",
+      "name": "Sky Lobby Bar",
+      "address": "Lubicz 9",
+      "lat": 50.0644,
+      "lng": 19.9471,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar",
+        "outdoor",
+        "brewery"
+      ]
+    },
+    {
+      "id": "kra-113",
+      "city": "krakow",
+      "name": "cafe (No4) bar",
+      "address": "Address unknown",
+      "lat": 50.0769,
+      "lng": 19.9055,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-114",
+      "city": "krakow",
+      "name": "Ciut Ciut",
+      "address": "Address unknown",
+      "lat": 50.0511,
+      "lng": 19.9424,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-115",
+      "city": "krakow",
+      "name": "Retro",
+      "address": "Address unknown",
+      "lat": 50.0528,
+      "lng": 19.9451,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-116",
+      "city": "krakow",
+      "name": "Wiśnioffka",
+      "address": "Address unknown",
+      "lat": 50.0518,
+      "lng": 19.9426,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-117",
+      "city": "krakow",
+      "name": "Gin Mill",
+      "address": "Address unknown",
+      "lat": 50.0523,
+      "lng": 19.9426,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "cocktailbar",
+      "tags": [
+        "cocktailbar"
+      ]
+    },
+    {
+      "id": "kra-118",
+      "city": "krakow",
+      "name": "Weźże Krafta",
+      "address": "Dajwór",
+      "lat": 50.051,
+      "lng": 19.9499,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-119",
+      "city": "krakow",
+      "name": "Bez_Nazwy",
+      "address": "Address unknown",
+      "lat": 50.0541,
+      "lng": 19.9455,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-120",
+      "city": "krakow",
+      "name": "Grzechu Warte",
+      "address": "Address unknown",
+      "lat": 50.0513,
+      "lng": 19.9449,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-121",
+      "city": "krakow",
+      "name": "Volver.",
+      "address": "Address unknown",
+      "lat": 50.051,
+      "lng": 19.9449,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-122",
+      "city": "krakow",
+      "name": "Wódka Cafe Bar",
+      "address": "Address unknown",
+      "lat": 50.0512,
+      "lng": 19.9439,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-123",
+      "city": "krakow",
+      "name": "Galileo Lounge Bar",
+      "address": "Address unknown",
+      "lat": 50.0512,
+      "lng": 19.942,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "cocktailbar",
+      "tags": [
+        "cocktailbar"
+      ]
+    },
+    {
+      "id": "kra-124",
+      "city": "krakow",
+      "name": "Kajtek",
+      "address": "Szewska 26",
+      "lat": 50.0631,
+      "lng": 19.9334,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-125",
+      "city": "krakow",
+      "name": "Six rooftop",
+      "address": "Świętego Stanisława 10",
+      "lat": 50.0494,
+      "lng": 19.9371,
+      "drink": "Beer 0.5l",
+      "par": 5,
+      "type": "biergarten",
+      "tags": [
+        "biergarten"
+      ]
+    },
+    {
+      "id": "kra-126",
+      "city": "krakow",
+      "name": "Prawda bar",
+      "address": "Koletek 2",
+      "lat": 50.0523,
+      "lng": 19.9399,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar",
+        "brewery"
+      ]
+    },
+    {
+      "id": "kra-130",
+      "city": "krakow",
+      "name": "Bar & pub Majka",
+      "address": "Address unknown",
+      "lat": 50.0777,
+      "lng": 20.0304,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "kra-131",
+      "city": "krakow",
+      "name": "ShotZone",
+      "address": "Kawiory 35",
+      "lat": 50.068,
+      "lng": 19.91,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-132",
+      "city": "krakow",
+      "name": "Rumour",
+      "address": "Address unknown",
+      "lat": 50.0651,
+      "lng": 19.939,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-133",
+      "city": "krakow",
+      "name": "akwarium",
+      "address": "Mariana Smoluchowskiego 7",
+      "lat": 50.0721,
+      "lng": 19.9085,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-134",
+      "city": "krakow",
+      "name": "Pijalnia Wódki i Piwa",
+      "address": "Address unknown",
+      "lat": 50.0604,
+      "lng": 19.9391,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-135",
+      "city": "krakow",
+      "name": "Dart",
+      "address": "Address unknown",
+      "lat": 50.0744,
+      "lng": 20.013,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-137",
+      "city": "krakow",
+      "name": "Puszka Pandory",
+      "address": "Address unknown",
+      "lat": 50.0639,
+      "lng": 19.942,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-139",
+      "city": "krakow",
+      "name": "Sweet & Sour",
+      "address": "Address unknown",
+      "lat": 50.0633,
+      "lng": 19.9359,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-140",
+      "city": "krakow",
+      "name": "Barwy",
+      "address": "Address unknown",
+      "lat": 50.0472,
+      "lng": 19.9521,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-141",
+      "city": "krakow",
+      "name": "Prominent",
+      "address": "Address unknown",
+      "lat": 50.0754,
+      "lng": 19.9409,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-142",
+      "city": "krakow",
+      "name": "Pijana Wiśnia",
+      "address": "Plac Nowy 8",
+      "lat": 50.0518,
+      "lng": 19.9444,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar",
+        "brewery"
+      ]
+    },
+    {
+      "id": "kra-143",
+      "city": "krakow",
+      "name": "Stuku Puku",
+      "address": "Address unknown",
+      "lat": 50.0638,
+      "lng": 19.9363,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-144",
+      "city": "krakow",
+      "name": "Róg Brackiej i Reformackiej",
+      "address": "Address unknown",
+      "lat": 50.0644,
+      "lng": 19.9359,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-145",
+      "city": "krakow",
+      "name": "The Artist cocktailbar",
+      "address": "Address unknown",
+      "lat": 50.0644,
+      "lng": 19.9376,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "cocktailbar",
+      "tags": [
+        "cocktailbar"
+      ]
+    },
+    {
+      "id": "kra-146",
+      "city": "krakow",
+      "name": "La casa del habano",
+      "address": "Address unknown",
+      "lat": 50.065,
+      "lng": 19.9384,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-147",
+      "city": "krakow",
+      "name": "Paragraf 22",
+      "address": "Address unknown",
+      "lat": 50.0813,
+      "lng": 19.8818,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "bar",
+      "tags": [
+        "bar"
+      ]
+    },
+    {
+      "id": "kra-148",
+      "city": "krakow",
+      "name": "Tawerna Stary Port",
+      "address": "Floriana Straszewskiego 27",
+      "lat": 50.0613,
+      "lng": 19.9318,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "kra-149",
+      "city": "krakow",
+      "name": "Krawat",
+      "address": "Rynek Główny 29",
+      "lat": 50.062,
+      "lng": 19.9353,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-150",
+      "city": "krakow",
+      "name": "Harris Piano Jazz Bar",
+      "address": "Rynek Główny 28",
+      "lat": 50.0617,
+      "lng": 19.9355,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-151",
+      "city": "krakow",
+      "name": "Klub U Louisa",
+      "address": "Rynek Główny 13",
+      "lat": 50.0602,
+      "lng": 19.9381,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-152",
+      "city": "krakow",
+      "name": "Klub Pod Jaszczurami",
+      "address": "Rynek Główny 8",
+      "lat": 50.0609,
+      "lng": 19.9382,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-153",
+      "city": "krakow",
+      "name": "Klub Kulturalny",
+      "address": "Szewska",
+      "lat": 50.0629,
+      "lng": 19.9342,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-154",
+      "city": "krakow",
+      "name": "U Kacpra",
+      "address": "Sławkowska 2",
+      "lat": 50.063,
+      "lng": 19.9369,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-155",
+      "city": "krakow",
+      "name": "Chicago live Music",
+      "address": "Sławkowska 11",
+      "lat": 50.0639,
+      "lng": 19.938,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-156",
+      "city": "krakow",
+      "name": "Beer House",
+      "address": "Floriańska 43",
+      "lat": 50.064,
+      "lng": 19.9409,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "kra-157",
+      "city": "krakow",
+      "name": "Dotyk",
+      "address": "Address unknown",
+      "lat": 50.0642,
+      "lng": 19.9412,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-158",
+      "city": "krakow",
+      "name": "Feniks Dancing Bar",
+      "address": "Rynek Główny",
+      "lat": 50.0627,
+      "lng": 19.9381,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-159",
+      "city": "krakow",
+      "name": "Irish Pub \"Pod Papugami\"",
+      "address": "Address unknown",
+      "lat": 50.0638,
+      "lng": 19.9389,
+      "drink": "Beer 0.5l",
+      "par": 4,
+      "type": "irish",
+      "tags": [
+        "irish"
+      ]
+    },
+    {
+      "id": "kra-160",
+      "city": "krakow",
+      "name": "Cafe Szafe",
+      "address": "Address unknown",
+      "lat": 50.0577,
+      "lng": 19.9297,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-161",
+      "city": "krakow",
+      "name": "Garage Pub",
+      "address": "Marszałka Józefa Piłsudskiego 27",
+      "lat": 50.0598,
+      "lng": 19.9263,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-162",
+      "city": "krakow",
+      "name": "Victoria",
+      "address": "Address unknown",
+      "lat": 50.0549,
+      "lng": 19.9297,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-163",
+      "city": "krakow",
+      "name": "Alchemia",
+      "address": "Estery 5",
+      "lat": 50.0521,
+      "lng": 19.9449,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe",
+        "breakfast"
+      ]
+    },
+    {
+      "id": "kra-164",
+      "city": "krakow",
+      "name": "Amnezja",
+      "address": "Address unknown",
+      "lat": 50.0652,
+      "lng": 19.8644,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-165",
+      "city": "krakow",
+      "name": "Drukarnia",
+      "address": "Nadwiślańska 1",
+      "lat": 50.0462,
+      "lng": 19.9492,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "kra-166",
+      "city": "krakow",
+      "name": "Cafe Albo Tak",
+      "address": "Mały Rynek 4",
+      "lat": 50.0611,
+      "lng": 19.9406,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-167",
+      "city": "krakow",
+      "name": "Kraina Szeptów",
+      "address": "Izaaka",
+      "lat": 50.0513,
+      "lng": 19.9459,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-168",
+      "city": "krakow",
+      "name": "Dym",
+      "address": "Świętego Tomasza 13",
+      "lat": 50.063,
+      "lng": 19.9389,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe",
+        "accessible"
+      ]
+    },
+    {
+      "id": "kra-169",
+      "city": "krakow",
+      "name": "Klub Zaścianek",
+      "address": "Józefa Rostafińskiego 4",
+      "lat": 50.0681,
+      "lng": 19.9055,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-170",
+      "city": "krakow",
+      "name": "Klub Filutek",
+      "address": "Józefa Rostafińskiego 10",
+      "lat": 50.0693,
+      "lng": 19.906,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-171",
+      "city": "krakow",
+      "name": "R'lyeh Cafe",
+      "address": "Lubicz 28",
+      "lat": 50.0653,
+      "lng": 19.9519,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-172",
+      "city": "krakow",
+      "name": "Kawa i Papierosy",
+      "address": "Józefa 16",
+      "lat": 50.0507,
+      "lng": 19.9445,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-173",
+      "city": "krakow",
+      "name": "Strefa Piwa",
+      "address": "Address unknown",
+      "lat": 50.0504,
+      "lng": 19.9435,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe",
+        "food"
+      ]
+    },
+    {
+      "id": "kra-174",
+      "city": "krakow",
+      "name": "Omerta Pub & more...",
+      "address": "Warszauera 3",
+      "lat": 50.0522,
+      "lng": 19.9458,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-175",
+      "city": "krakow",
+      "name": "Klub Gwarek",
+      "address": "Władysława Reymonta 17",
+      "lat": 50.0658,
+      "lng": 19.9157,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-177",
+      "city": "krakow",
+      "name": "Hex",
+      "address": "Address unknown",
+      "lat": 50.0594,
+      "lng": 19.9493,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe",
+        "accessible"
+      ]
+    },
+    {
+      "id": "kra-178",
+      "city": "krakow",
+      "name": "The Stage",
+      "address": "Address unknown",
+      "lat": 50.0665,
+      "lng": 19.9344,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-179",
+      "city": "krakow",
+      "name": "Pub \"Pod Ziemią\"",
+      "address": "Address unknown",
+      "lat": 50.0534,
+      "lng": 19.9477,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-180",
+      "city": "krakow",
+      "name": "Zaginiony Świat",
+      "address": "Address unknown",
+      "lat": 50.0679,
+      "lng": 19.9333,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-181",
+      "city": "krakow",
+      "name": "Korba",
+      "address": "Address unknown",
+      "lat": 50.0668,
+      "lng": 19.9428,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-182",
+      "city": "krakow",
+      "name": "Polibuda",
+      "address": "Address unknown",
+      "lat": 50.0697,
+      "lng": 19.9439,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-183",
+      "city": "krakow",
+      "name": "Café Zakątek",
+      "address": "Grodzka 2",
+      "lat": 50.0601,
+      "lng": 19.938,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-184",
+      "city": "krakow",
+      "name": "Viva la Pinta",
+      "address": "Floriańska 13",
+      "lat": 50.0624,
+      "lng": 19.9402,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-185",
+      "city": "krakow",
+      "name": "T.E.A. Time",
+      "address": "Józefa Dietla 1",
+      "lat": 50.0501,
+      "lng": 19.9365,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-186",
+      "city": "krakow",
+      "name": "Multi Qlti Tap Bar",
+      "address": "Address unknown",
+      "lat": 50.0629,
+      "lng": 19.9344,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "craft",
+      "tags": [
+        "craft"
+      ]
+    },
+    {
+      "id": "kra-187",
+      "city": "krakow",
+      "name": "House of Beer",
+      "address": "Świętego Tomasza 35",
+      "lat": 50.0619,
+      "lng": 19.9424,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-188",
+      "city": "krakow",
+      "name": "BeerGallery - Luxury",
+      "address": "Świętego Tomasza 30",
+      "lat": 50.0621,
+      "lng": 19.9425,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "kra-189",
+      "city": "krakow",
+      "name": "MyPub",
+      "address": "Address unknown",
+      "lat": 50.0605,
+      "lng": 19.9361,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-190",
+      "city": "krakow",
+      "name": "Klub Muzyczny Imbir",
+      "address": "Świętego Tomasza 35",
+      "lat": 50.062,
+      "lng": 19.9425,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-191",
+      "city": "krakow",
+      "name": "Radocha",
+      "address": "Świętego Sebastiana 6",
+      "lat": 50.0558,
+      "lng": 19.9411,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-192",
+      "city": "krakow",
+      "name": "Craftownia",
+      "address": "Świętego Wawrzyńca 22",
+      "lat": 50.0505,
+      "lng": 19.9493,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "craft",
+      "tags": [
+        "craft",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "kra-193",
+      "city": "krakow",
+      "name": "Rabona Pub",
+      "address": "Świętego Andrzeja Boboli 5",
+      "lat": 50.0876,
+      "lng": 19.9573,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "kra-194",
+      "city": "krakow",
+      "name": "Buszek Nutka Smaku",
+      "address": "Address unknown",
+      "lat": 50.0635,
+      "lng": 19.9461,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-195",
+      "city": "krakow",
+      "name": "Bull Pub",
+      "address": "Szpitalna 1",
+      "lat": 50.0617,
+      "lng": 19.9407,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe",
+        "burger",
+        "international",
+        "grill"
+      ]
+    },
+    {
+      "id": "kra-196",
+      "city": "krakow",
+      "name": "Ulica Krokodyli",
+      "address": "Address unknown",
+      "lat": 50.0519,
+      "lng": 19.9481,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-197",
+      "city": "krakow",
+      "name": "BeerStreet",
+      "address": "Address unknown",
+      "lat": 50.0509,
+      "lng": 19.9431,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "kra-198",
+      "city": "krakow",
+      "name": "Klub Wódki",
+      "address": "Józefa 12",
+      "lat": 50.0506,
+      "lng": 19.9441,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "kra-199",
+      "city": "krakow",
+      "name": "Magistrat",
+      "address": "Plac Wszystkich Świętych 8",
+      "lat": 50.0595,
+      "lng": 19.9369,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-201",
+      "city": "krakow",
+      "name": "Antycafe",
+      "address": "Address unknown",
+      "lat": 50.0639,
+      "lng": 19.9376,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "kra-202",
+      "city": "krakow",
+      "name": "Domówka",
+      "address": "a Miodowa 28",
+      "lat": 50.0532,
+      "lng": 19.9458,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-203",
+      "city": "krakow",
+      "name": "Oliwa Pub",
+      "address": "Miodowa 14",
+      "lat": 50.0525,
+      "lng": 19.9435,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-204",
+      "city": "krakow",
+      "name": "Dobry Kumpel",
+      "address": "Floriańska 47",
+      "lat": 50.0642,
+      "lng": 19.941,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-205",
+      "city": "krakow",
+      "name": "Święta Krowa",
+      "address": "Floriańska 16",
+      "lat": 50.0631,
+      "lng": 19.9398,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-206",
+      "city": "krakow",
+      "name": "Schizofrenia Café",
+      "address": "Topolowa 42",
+      "lat": 50.0665,
+      "lng": 19.9557,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "kra-207",
+      "city": "krakow",
+      "name": "Piwnica Pod Baranami",
+      "address": "Address unknown",
+      "lat": 50.0616,
+      "lng": 19.9354,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-208",
+      "city": "krakow",
+      "name": "Hospůdka u nás",
+      "address": "Address unknown",
+      "lat": 50.0482,
+      "lng": 19.9456,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe",
+        "czech"
+      ]
+    },
+    {
+      "id": "kra-209",
+      "city": "krakow",
+      "name": "Cricoteka",
+      "address": "Address unknown",
+      "lat": 50.0471,
+      "lng": 19.951,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-210",
+      "city": "krakow",
+      "name": "Jazz Club",
+      "address": "Address unknown",
+      "lat": 50.048,
+      "lng": 19.9531,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-211",
+      "city": "krakow",
+      "name": "Runa Game Cafe & Pub",
+      "address": "Address unknown",
+      "lat": 50.0541,
+      "lng": 19.9444,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-212",
+      "city": "krakow",
+      "name": "Nowy Kraftowy",
+      "address": "Plac Nowy 8",
+      "lat": 50.0518,
+      "lng": 19.9443,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "kra-213",
+      "city": "krakow",
+      "name": "Drewutnia",
+      "address": "Władysława Łokietka 43",
+      "lat": 50.0833,
+      "lng": 19.9255,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-214",
+      "city": "krakow",
+      "name": "Cafe Kratka",
+      "address": "Address unknown",
+      "lat": 50.0606,
+      "lng": 19.9357,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-215",
+      "city": "krakow",
+      "name": "Whisky Bar Egon",
+      "address": "Urzędnicza 26",
+      "lat": 50.0698,
+      "lng": 19.9183,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe",
+        "outdoor",
+        "brewery"
+      ]
+    },
+    {
+      "id": "kra-216",
+      "city": "krakow",
+      "name": "Baza Pub",
+      "address": "Address unknown",
+      "lat": 50.0626,
+      "lng": 19.9401,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-217",
+      "city": "krakow",
+      "name": "Sinatra's",
+      "address": "Address unknown",
+      "lat": 50.0628,
+      "lng": 19.934,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-218",
+      "city": "krakow",
+      "name": "BarBakan",
+      "address": "Address unknown",
+      "lat": 50.0417,
+      "lng": 20.0001,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe",
+        "outdoor",
+        "accessible"
+      ]
+    },
+    {
+      "id": "kra-219",
+      "city": "krakow",
+      "name": "Black Gallery Pub",
+      "address": "Address unknown",
+      "lat": 50.0616,
+      "lng": 19.9424,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "kra-220",
+      "city": "krakow",
+      "name": "Hubertus",
+      "address": "Address unknown",
+      "lat": 50.0738,
+      "lng": 20.0446,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-222",
+      "city": "krakow",
+      "name": "Klub Buda",
+      "address": "Czapskich 2",
+      "lat": 50.0609,
+      "lng": 19.9301,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-223",
+      "city": "krakow",
+      "name": "Mauretania",
+      "address": "Address unknown",
+      "lat": 50.0466,
+      "lng": 19.9466,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-224",
+      "city": "krakow",
+      "name": "Free Pub",
+      "address": "Address unknown",
+      "lat": 50.0633,
+      "lng": 19.937,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-225",
+      "city": "krakow",
+      "name": "Bar po schodkach",
+      "address": "Address unknown",
+      "lat": 50.0379,
+      "lng": 19.9395,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-226",
+      "city": "krakow",
+      "name": "Cybermachina Game Pub",
+      "address": "Stolarska 11",
+      "lat": 50.0598,
+      "lng": 19.9387,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-228",
+      "city": "krakow",
+      "name": "Cosmic Games Pub",
+      "address": "Address unknown",
+      "lat": 50.0662,
+      "lng": 19.9301,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-229",
+      "city": "krakow",
+      "name": "Singer Klub",
+      "address": "Estery 20",
+      "lat": 50.0512,
+      "lng": 19.9458,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-230",
+      "city": "krakow",
+      "name": "Cudny Józef",
+      "address": "Address unknown",
+      "lat": 50.0505,
+      "lng": 19.9435,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-231",
+      "city": "krakow",
+      "name": "Lost Bar",
+      "address": "Szewska 20",
+      "lat": 50.0628,
+      "lng": 19.9341,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-232",
+      "city": "krakow",
+      "name": "BroPub Craft Beer & Burgers",
+      "address": "Stradomska 11",
+      "lat": 50.0532,
+      "lng": 19.9393,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "craft",
+      "tags": [
+        "craft",
+        "burger",
+        "pizza",
+        "mexican",
+        "fries",
+        "brewery"
+      ]
+    },
+    {
+      "id": "kra-233",
+      "city": "krakow",
+      "name": "Świat Piwa",
+      "address": "Rajska 6",
+      "lat": 50.0648,
+      "lng": 19.9307,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-234",
+      "city": "krakow",
+      "name": "442 sport pub",
+      "address": "Address unknown",
+      "lat": 50.0627,
+      "lng": 19.9406,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "sportbar",
+      "tags": [
+        "sportbar"
+      ]
+    },
+    {
+      "id": "kra-235",
+      "city": "krakow",
+      "name": "Ewa",
+      "address": "Address unknown",
+      "lat": 50.0102,
+      "lng": 19.9617,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-236",
+      "city": "krakow",
+      "name": "New Day Blues Pub",
+      "address": "Address unknown",
+      "lat": 50.0514,
+      "lng": 19.9434,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "kra-237",
+      "city": "krakow",
+      "name": "BaniaLuka",
+      "address": "Address unknown",
+      "lat": 50.0622,
+      "lng": 19.9395,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-238",
+      "city": "krakow",
+      "name": "Nalej Se",
+      "address": "Podgórska 34",
+      "lat": 50.0529,
+      "lng": 19.9547,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe",
+        "burger",
+        "brewery"
+      ]
+    },
+    {
+      "id": "kra-239",
+      "city": "krakow",
+      "name": "Krakowskie Zakąski",
+      "address": "Address unknown",
+      "lat": 50.064,
+      "lng": 19.9377,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-240",
+      "city": "krakow",
+      "name": "Dřevný Kocůr",
+      "address": "Address unknown",
+      "lat": 50.063,
+      "lng": 19.9384,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-241",
+      "city": "krakow",
+      "name": "Klub bilardowy Diament",
+      "address": "Address unknown",
+      "lat": 50.0604,
+      "lng": 19.945,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-242",
+      "city": "krakow",
+      "name": "Fog House Pub & Grill",
+      "address": "Koletek 11",
+      "lat": 50.0522,
+      "lng": 19.9382,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-243",
+      "city": "krakow",
+      "name": "Gadka Szmatka",
+      "address": "Address unknown",
+      "lat": 50.0533,
+      "lng": 19.9434,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-244",
+      "city": "krakow",
+      "name": "Mechanoff",
+      "address": "Address unknown",
+      "lat": 50.052,
+      "lng": 19.9453,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-245",
+      "city": "krakow",
+      "name": "DymNo",
+      "address": "Address unknown",
+      "lat": 50.0544,
+      "lng": 19.9248,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-247",
+      "city": "krakow",
+      "name": "Vinci Bar",
+      "address": "Address unknown",
+      "lat": 50.0684,
+      "lng": 19.9008,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-248",
+      "city": "krakow",
+      "name": "Irish Pub",
+      "address": "Address unknown",
+      "lat": 50.0617,
+      "lng": 19.9406,
+      "drink": "Beer 0.5l",
+      "par": 4,
+      "type": "irish",
+      "tags": [
+        "irish"
+      ]
+    },
+    {
+      "id": "kra-249",
+      "city": "krakow",
+      "name": "Classic Rock Club",
+      "address": "Address unknown",
+      "lat": 50.0644,
+      "lng": 19.9281,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-250",
+      "city": "krakow",
+      "name": "Stary Pies",
+      "address": "Address unknown",
+      "lat": 50.0694,
+      "lng": 19.9382,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-251",
+      "city": "krakow",
+      "name": "Project Manhattan",
+      "address": "Address unknown",
+      "lat": 50.0617,
+      "lng": 19.9347,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-252",
+      "city": "krakow",
+      "name": "Polski Pub",
+      "address": "Address unknown",
+      "lat": 50.0623,
+      "lng": 19.9386,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-253",
+      "city": "krakow",
+      "name": "Fast Beer",
+      "address": "Andrzeja Zauchy 7/LU4",
+      "lat": 50.1011,
+      "lng": 19.954,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe",
+        "outdoor",
+        "brewery"
+      ]
+    },
+    {
+      "id": "kra-254",
+      "city": "krakow",
+      "name": "English Football Club",
+      "address": "Mikołajska 5",
+      "lat": 50.0612,
+      "lng": 19.9415,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "sportbar",
+      "tags": [
+        "sportbar"
+      ]
+    },
+    {
+      "id": "kra-255",
+      "city": "krakow",
+      "name": "Zielono Mi",
+      "address": "Królowej Jadwigi 4",
+      "lat": 50.0527,
+      "lng": 19.9133,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "kra-256",
+      "city": "krakow",
+      "name": "Winiarnia \"Jeszcze ranek nie tak bliski\"",
+      "address": "Address unknown",
+      "lat": 50.0208,
+      "lng": 19.9026,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-257",
+      "city": "krakow",
+      "name": "Pub Spoko",
+      "address": "Address unknown",
+      "lat": 50.0432,
+      "lng": 19.9468,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe"
+      ]
+    },
+    {
+      "id": "kra-258",
+      "city": "krakow",
+      "name": "Luz - Blues",
+      "address": "Address unknown",
+      "lat": 50.0902,
+      "lng": 19.9647,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "kneipe",
+      "tags": [
+        "kneipe",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "kra-260",
+      "city": "krakow",
+      "name": "Re",
+      "address": "Świętego Krzyża 4",
+      "lat": 50.0611,
+      "lng": 19.9415,
+      "drink": "Beer 0.5l",
+      "par": 5,
+      "type": "biergarten",
+      "tags": [
+        "biergarten"
+      ]
+    },
+    {
+      "id": "kra-261",
+      "city": "krakow",
+      "name": "Drink Bar",
+      "address": "Wacława Lipińskiego 20a",
+      "lat": 50.0273,
+      "lng": 19.9217,
+      "drink": "Beer 0.5l",
+      "par": 5,
+      "type": "biergarten",
+      "tags": [
+        "biergarten"
+      ]
+    },
+    {
+      "id": "kra-262",
+      "city": "krakow",
+      "name": "Ogród",
+      "address": "Address unknown",
+      "lat": 50.0598,
+      "lng": 19.9316,
+      "drink": "Beer 0.5l",
+      "par": 5,
+      "type": "biergarten",
+      "tags": [
+        "biergarten"
+      ]
+    },
+    {
+      "id": "kra-263",
+      "city": "krakow",
+      "name": "Grill Bar Posterunek",
+      "address": "Kosynierów 5",
+      "lat": 50.0668,
+      "lng": 19.9765,
+      "drink": "Beer 0.5l",
+      "par": 5,
+      "type": "biergarten",
+      "tags": [
+        "biergarten"
+      ]
+    },
+    {
+      "id": "kra-264",
+      "city": "krakow",
+      "name": "Ogródek Pan&Cake",
+      "address": "Address unknown",
+      "lat": 50.0145,
+      "lng": 19.8903,
+      "drink": "Beer 0.5l",
+      "par": 5,
+      "type": "biergarten",
+      "tags": [
+        "biergarten",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "kra-265",
+      "city": "krakow",
+      "name": "Gorzko Gorzko",
+      "address": "Plac Szczepański 7",
+      "lat": 50.0642,
+      "lng": 19.9364,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-266",
+      "city": "krakow",
+      "name": "The Legends",
+      "address": "Szczepańska 3",
+      "lat": 50.0635,
+      "lng": 19.9347,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-267",
+      "city": "krakow",
+      "name": "Społem Deluxe",
+      "address": "Floriańska 53",
+      "lat": 50.0644,
+      "lng": 19.9414,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-268",
+      "city": "krakow",
+      "name": "Jazz Club U Muniaka",
+      "address": "Floriańska 3",
+      "lat": 50.0622,
+      "lng": 19.9396,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-269",
+      "city": "krakow",
+      "name": "Stalowe Magnolie",
+      "address": "Address unknown",
+      "lat": 50.0621,
+      "lng": 19.9406,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-270",
+      "city": "krakow",
+      "name": "Klub Kwadrat",
+      "address": "Stanisława Skarżyńskiego 1",
+      "lat": 50.0838,
+      "lng": 19.996,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-271",
+      "city": "krakow",
+      "name": "Single Scena Music Bar",
+      "address": "Address unknown",
+      "lat": 50.0635,
+      "lng": 19.9406,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-272",
+      "city": "krakow",
+      "name": "Klub30",
+      "address": "Tadeusza Kościuszki 3",
+      "lat": 50.0551,
+      "lng": 19.9268,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-273",
+      "city": "krakow",
+      "name": "Lips",
+      "address": "Mikołajska 4",
+      "lat": 50.0617,
+      "lng": 19.941,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-274",
+      "city": "krakow",
+      "name": "La Bodega Del Ron",
+      "address": "Rynek Główny 6",
+      "lat": 50.0612,
+      "lng": 19.9385,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-275",
+      "city": "krakow",
+      "name": "Forty Kraków",
+      "address": "Address unknown",
+      "lat": 50.0748,
+      "lng": 19.9377,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-276",
+      "city": "krakow",
+      "name": "Prozak 2.0",
+      "address": "Plac Dominikański 6",
+      "lat": 50.059,
+      "lng": 19.9382,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-277",
+      "city": "krakow",
+      "name": "Bracka 4",
+      "address": "Address unknown",
+      "lat": 50.0605,
+      "lng": 19.9365,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-278",
+      "city": "krakow",
+      "name": "Piec Art",
+      "address": "Address unknown",
+      "lat": 50.0625,
+      "lng": 19.9347,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-279",
+      "city": "krakow",
+      "name": "Teatro Cubano",
+      "address": "Jagiellońska 10",
+      "lat": 50.0621,
+      "lng": 19.9347,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-280",
+      "city": "krakow",
+      "name": "Shine",
+      "address": "Starowiślna 16",
+      "lat": 50.0576,
+      "lng": 19.9445,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-281",
+      "city": "krakow",
+      "name": "Awaria",
+      "address": "Mikołajska 9",
+      "lat": 50.0613,
+      "lng": 19.9421,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-282",
+      "city": "krakow",
+      "name": "Four Music Club",
+      "address": "Jagiellońska 6",
+      "lat": 50.0628,
+      "lng": 19.9353,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-283",
+      "city": "krakow",
+      "name": "Guapo",
+      "address": "Address unknown",
+      "lat": 50.0604,
+      "lng": 19.9365,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-284",
+      "city": "krakow",
+      "name": "Kiosk Events",
+      "address": "Address unknown",
+      "lat": 50.044,
+      "lng": 19.9488,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-285",
+      "city": "krakow",
+      "name": "Klub Studencki Żaczek",
+      "address": "Address unknown",
+      "lat": 50.0604,
+      "lng": 19.9223,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene",
+        "accessible"
+      ]
+    },
+    {
+      "id": "kra-286",
+      "city": "krakow",
+      "name": "Rin",
+      "address": "Address unknown",
+      "lat": 50.0626,
+      "lng": 19.9346,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-287",
+      "city": "krakow",
+      "name": "Drukarnia Jazz Pub",
+      "address": "Address unknown",
+      "lat": 50.0461,
+      "lng": 19.9492,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-288",
+      "city": "krakow",
+      "name": "Papuga",
+      "address": "Address unknown",
+      "lat": 50.0548,
+      "lng": 19.9435,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-289",
+      "city": "krakow",
+      "name": "Klub Alternatywy",
+      "address": "Address unknown",
+      "lat": 50.0611,
+      "lng": 19.9407,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-290",
+      "city": "krakow",
+      "name": "Coco",
+      "address": "Szpitalna 38",
+      "lat": 50.0643,
+      "lng": 19.9422,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-291",
+      "city": "krakow",
+      "name": "Choice",
+      "address": "Address unknown",
+      "lat": 50.0626,
+      "lng": 19.94,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-292",
+      "city": "krakow",
+      "name": "SpaceClub",
+      "address": "Szewska 4",
+      "lat": 50.0622,
+      "lng": 19.9352,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-293",
+      "city": "krakow",
+      "name": "Sekta Selekta",
+      "address": "Address unknown",
+      "lat": 50.0512,
+      "lng": 19.9448,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-294",
+      "city": "krakow",
+      "name": "Zoo Klub",
+      "address": "Address unknown",
+      "lat": 50.0506,
+      "lng": 19.9433,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-295",
+      "city": "krakow",
+      "name": "STK 47 Warehouse",
+      "address": "Address unknown",
+      "lat": 50.0513,
+      "lng": 19.9711,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-296",
+      "city": "krakow",
+      "name": "BlueXL",
+      "address": "Address unknown",
+      "lat": 50.0557,
+      "lng": 19.9453,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-297",
+      "city": "krakow",
+      "name": "Mojitos Casa Latina",
+      "address": "Address unknown",
+      "lat": 50.0614,
+      "lng": 19.9425,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-298",
+      "city": "krakow",
+      "name": "Villa Incognito",
+      "address": "Address unknown",
+      "lat": 50.0659,
+      "lng": 19.9033,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    },
+    {
+      "id": "kra-299",
+      "city": "krakow",
+      "name": "Kamienna 12",
+      "address": "Kamienna 12",
+      "lat": 50.078,
+      "lng": 19.9434,
+      "drink": "Beer 0.5l",
+      "par": 3,
+      "type": "szene",
+      "tags": [
+        "szene"
+      ]
+    }
+  ],
+  "note": "Cleaned 2026-10-11: removed non-drinking venues, >8km outliers, junk names. IDs kept stable (gaps intentional)."
+}
