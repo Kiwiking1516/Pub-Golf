@@ -32,8 +32,8 @@ Plan a walking route between pubs and score it like a round of golf, on one phon
 ## Install from source
 
 ```sh
-git clone https://github.com/Kiwiking1516/pubgolf.git
-cd pubgolf
+git clone https://github.com/Kiwiking1516/Pub-Golf.git
+cd Pub-Golf
 bun install
 bun run dev
 ```
