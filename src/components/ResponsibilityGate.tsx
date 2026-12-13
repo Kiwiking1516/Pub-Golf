@@ -3,6 +3,7 @@ import { useLanguage } from '@/context/LanguageContext';
 import { CITIES } from '@/data/cities';
 import LanguageToggle from './LanguageToggle';
 import PinIcon from '@/components/PinIcon';
+import Glyph from '@/components/Glyph';
 
 // Storage keys kept stable from the previous build so returning users
 // who already dismissed the gate continue to see the app directly.
@@ -29,6 +30,9 @@ export default function ResponsibilityGate({ children }: ResponsibilityGateProps
     }
   });
   const [doNotShow, setDoNotShow] = useState(false);
+  // Shown in place: the router is not mounted behind the gate, and changing the
+  // URL would drop a shared course link.
+  const [legal, setLegal] = useState<'privacy' | 'imprint' | null>(null);
 
   useEffect(() => {
     try {
@@ -57,7 +61,7 @@ export default function ResponsibilityGate({ children }: ResponsibilityGateProps
 
   return (
     <div
-      className="fixed inset-0 z-[9999] bg-deep-green flex flex-col items-center justify-center p-6 overflow-y-auto"
+      className="fixed inset-0 z-[9999] bg-deep-green flex flex-col items-center p-6 overflow-y-auto"
       style={{ minHeight: 'var(--app-height, 100vh)' }}
       role="dialog"
       aria-modal="true"
@@ -71,22 +75,37 @@ export default function ResponsibilityGate({ children }: ResponsibilityGateProps
           {t('welcome.title')}
         </h1>
 
-        <ul className="space-y-3 mb-6">
-          {pills.map(pill => (
-            <li
-              key={pill.titleKey}
-              className="flex items-center gap-3 p-3 rounded-xl bg-background/40 border border-border/60"
+        {legal ? (
+          <div className="mb-6">
+            <button
+              onClick={() => setLegal(null)}
+              className="flex items-center gap-1 text-sand text-sm mb-3 tap-target"
+              aria-label="Back"
             >
-              <span className="flex-shrink-0 w-10 h-10 rounded-full bg-gold/15 text-gold flex items-center justify-center">
-                {pill.icon}
-              </span>
-              <span className="flex flex-col">
-                <span className="font-semibold text-foreground leading-tight">{t(pill.titleKey).replace('{n}', String(CITIES.length))}</span>
-                <span className="text-sm text-foreground/70 leading-snug">{t(pill.descKey)}</span>
-              </span>
-            </li>
-          ))}
-        </ul>
+              <Glyph name="chevron-left" className="w-5 h-5" />
+            </button>
+            <p data-testid="legal-text" className="max-h-[36vh] overflow-y-auto whitespace-pre-line break-words text-sm leading-relaxed text-foreground/90">
+              {t(`${legal}.body`)}
+            </p>
+          </div>
+        ) : (
+          <ul className="space-y-3 mb-6">
+            {pills.map(pill => (
+              <li
+                key={pill.titleKey}
+                className="flex items-center gap-3 p-3 rounded-xl bg-background/40 border border-border/60"
+              >
+                <span className="flex-shrink-0 w-10 h-10 rounded-full bg-gold/15 text-gold flex items-center justify-center">
+                  {pill.icon}
+                </span>
+                <span className="flex flex-col">
+                  <span className="font-semibold text-foreground leading-tight">{t(pill.titleKey).replace('{n}', String(CITIES.length))}</span>
+                  <span className="text-sm text-foreground/70 leading-snug">{t(pill.descKey)}</span>
+                </span>
+              </li>
+            ))}
+          </ul>
+        )}
 
         <button
           onClick={handleAccept}
@@ -114,8 +133,11 @@ export default function ResponsibilityGate({ children }: ResponsibilityGateProps
         </div>
 
         <div className="mt-3 flex justify-center gap-4">
-          <a href="/#/privacy" className="text-xs text-foreground/40 hover:text-foreground/60 transition-colors">{t('footer.privacy')}</a>
-          <a href="/#/imprint" className="text-xs text-foreground/40 hover:text-foreground/60 transition-colors">{t('footer.imprint')}</a>
+          {(['privacy', 'imprint'] as const).map(page => (
+            <button key={page} onClick={() => setLegal(page)} className="text-xs text-foreground/40 hover:text-foreground/60 transition-colors">
+              {t(`footer.${page}`)}
+            </button>
+          ))}
         </div>
       </div>
     </div>

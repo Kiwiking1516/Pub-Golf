@@ -149,7 +149,7 @@ export default function ScorecardTab() {
   const totalPar = holes.reduce((s, h) => s + h.par, 0);
 
   return (
-    <div className="flex flex-col h-full overflow-y-auto">
+    <div className="h-full overflow-y-auto">
       <h2 className={`font-display font-bold text-lg ${accentClass} px-4 pt-4 pb-2 inline-flex items-center gap-1`}>{courseName} – {t('score.scorecard')}</h2>
 
       <div className="flex gap-3 overflow-x-auto px-4 pb-3 scrollbar-hide">
@@ -183,7 +183,7 @@ export default function ScorecardTab() {
 
       <KolschRanking />
 
-      <div className="flex-1 overflow-x-auto px-4 mt-2">
+      <div className="overflow-x-auto px-4 mt-2">
         <table className="w-full text-xs border-collapse min-w-[320px]">
           <thead>
             <tr className="border-b border-border">

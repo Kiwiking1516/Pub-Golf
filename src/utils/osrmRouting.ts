@@ -54,13 +54,16 @@ export async function fetchWalkingRoute(
   const cached = readCache(key);
   if (cached) return cached;
 
+  // Not AbortSignal.timeout: iOS 15, the deployment target, does not have it.
+  const abort = new AbortController();
+  const timer = setTimeout(() => abort.abort(), 8000);
   try {
     const url =
       `${OSRM_BASE}/${from.lng.toFixed(6)},${from.lat.toFixed(6)};` +
       `${to.lng.toFixed(6)},${to.lat.toFixed(6)}` +
       `?overview=full&geometries=geojson`;
 
-    const res = await fetch(url, { signal: AbortSignal.timeout(8000) });
+    const res = await fetch(url, { signal: abort.signal });
     if (!res.ok) return null;
 
     const data = await res.json();
@@ -74,5 +77,7 @@ export async function fetchWalkingRoute(
     return result;
   } catch {
     return null;
+  } finally {
+    clearTimeout(timer);
   }
 }

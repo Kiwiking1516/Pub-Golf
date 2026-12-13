@@ -129,7 +129,6 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
   const [state, setState] = useState<GameState>(loadState);
   const { t } = useLanguage();
   const [pendingImport, setPendingImport] = useState<PendingImport | null>(null);
-  const importChecked = useRef(false);
   const initialAssertChecked = useRef(false);
 
   // Dev-mode assertion: the first GameContext value must default to
@@ -146,35 +145,38 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
     }
   }, [state.alcoholFreeMode]);
 
+  // Reads on mount and again when a link is pasted into the running app.
   useEffect(() => {
-    if (importChecked.current) return;
-    importChecked.current = true;
-    // Read ?course= from either the standard query string or from the
-    // hash portion (HashRouter format: #/?course=...)
-    let courseParam: string | null = null;
-    const search = window.location.search;
-    if (search) {
-      courseParam = new URLSearchParams(search).get('course');
-    }
-    if (!courseParam) {
-      const hash = window.location.hash || '';
-      const qIdx = hash.indexOf('?');
-      if (qIdx !== -1) {
-        courseParam = new URLSearchParams(hash.substring(qIdx + 1)).get('course');
+    const readCourseParam = () => {
+      // Read ?course= from either the standard query string or from the
+      // hash portion (HashRouter format: #/?course=...)
+      let courseParam: string | null = null;
+      const search = window.location.search;
+      if (search) {
+        courseParam = new URLSearchParams(search).get('course');
       }
-    }
-    if (courseParam) {
-      const decoded = decodeCourse(courseParam);
-      if (decoded) {
-        setPendingImport(decoded);
+      if (!courseParam) {
+        const hash = window.location.hash || '';
+        const qIdx = hash.indexOf('?');
+        if (qIdx !== -1) {
+          courseParam = new URLSearchParams(hash.substring(qIdx + 1)).get('course');
+        }
       }
-      // Strip the course param from the URL while preserving hash route
-      const hash = window.location.hash || '';
-      const qIdx = hash.indexOf('?');
-      const cleanHash = qIdx !== -1 ? hash.substring(0, qIdx) : hash;
-      window.history.replaceState({}, '', window.location.pathname + cleanHash);
-    }
-  }, []);
+      if (courseParam) {
+        const decoded = decodeCourse(courseParam);
+        if (decoded) setPendingImport(decoded);
+        else toast.error(t('course.invalidLink'), { id: 'invalid-link' });
+        // Strip the course param from the URL while preserving hash route
+        const hash = window.location.hash || '';
+        const qIdx = hash.indexOf('?');
+        const cleanHash = qIdx !== -1 ? hash.substring(0, qIdx) : hash;
+        window.history.replaceState({}, '', window.location.pathname + cleanHash);
+      }
+    };
+    readCourseParam();
+    window.addEventListener('hashchange', readCourseParam);
+    return () => window.removeEventListener('hashchange', readCourseParam);
+  }, [t]);
 
   const clearPendingImport = useCallback(() => setPendingImport(null), []);
 
@@ -380,24 +382,26 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
     setState(prev => ({ ...prev, holes: prev.holes.map(h => ({ ...h, activeRules: [] })) }));
   }, []);
 
+  // Picked before setState: React does not run the updater right away when other
+  // updates are pending, so a value assigned inside it cannot be returned.
   const rollRuleForHole = useCallback((holeIndex: number): string | null => {
     // ~30% chance no rule applies
     if (Math.random() < 0.3) return null;
-    let pickedId: string | null = null;
+    const hole = state.holes[holeIndex];
+    if (!hole) return null;
+    const usedRules = new Set(hole.activeRules);
+    const available = getRulesForCity(state.city).filter(r => r.id !== 'doppeltes-loch' && !usedRules.has(r.id));
+    if (available.length === 0) return null;
+    const picked = available[Math.floor(Math.random() * available.length)].id;
     setState(prev => {
-      const hole = prev.holes[holeIndex];
-      if (!hole) return prev;
-      const usedRules = new Set(hole.activeRules);
-      const available = getRulesForCity(prev.city).filter(r => r.id !== 'doppeltes-loch' && !usedRules.has(r.id));
-      if (available.length === 0) return prev;
-      const picked = available[Math.floor(Math.random() * available.length)];
-      pickedId = picked.id;
+      const current = prev.holes[holeIndex];
+      if (!current) return prev;
       const newHoles = [...prev.holes];
-      newHoles[holeIndex] = { ...hole, activeRules: [...hole.activeRules, picked.id] };
+      newHoles[holeIndex] = { ...current, activeRules: [...current.activeRules, picked] };
       return { ...prev, holes: newHoles };
     });
-    return pickedId;
-  }, []);
+    return picked;
+  }, [state.holes, state.city]);
 
   const removeRuleFromHole = useCallback((holeIndex: number, ruleId: string) => {
     setState(prev => {

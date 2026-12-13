@@ -11,6 +11,7 @@ import { buildHolesFromPubs } from '@/utils/buildHoles';
 import { CityId } from '@/types/game';
 import Glyph from '@/components/Glyph';
 import { useConfirmDiscard } from '@/hooks/use-confirm-discard';
+import { useCancellable } from '@/hooks/use-cancellable';
 
 const CITY_COLORS: Record<string, string> = {
   münchen: '#d4af37',
@@ -35,6 +36,7 @@ export default function MapAreaSelect({ map, city, active, onToggle }: Props) {
   const [radius, setRadius] = useState(1500);
   const [showInstruction, setShowInstruction] = useState(false);
 
+  const { begin, cancel } = useCancellable(active);
   const circleRef = useRef<L.Circle | null>(null);
   const barMarkersRef = useRef<L.Marker[]>([]);
   const instructionTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -65,20 +67,16 @@ export default function MapAreaSelect({ map, city, active, onToggle }: Props) {
   useEffect(() => {
     if (!map || !center || !active) return;
 
-    // Update or create circle
-    if (circleRef.current) {
-      circleRef.current.setLatLng([center.lat, center.lng]);
-      circleRef.current.setRadius(radius);
-    } else {
-      circleRef.current = L.circle([center.lat, center.lng], {
-        radius,
-        color: cityColor,
-        fillColor: cityColor,
-        fillOpacity: 0.1,
-        weight: 2,
-        dashArray: '8, 4',
-      }).addTo(map);
-    }
+    // Always redraw: a kept circle may belong to a map that no longer exists.
+    circleRef.current?.remove();
+    circleRef.current = L.circle([center.lat, center.lng], {
+      radius,
+      color: cityColor,
+      fillColor: cityColor,
+      fillOpacity: 0.1,
+      weight: 2,
+      dashArray: '8, 4',
+    }).addTo(map);
 
     // Update bar dots
     barMarkersRef.current.forEach(m => m.remove());
@@ -108,12 +106,13 @@ export default function MapAreaSelect({ map, city, active, onToggle }: Props) {
     if (!map || !active) return;
 
     const onClick = (e: L.LeafletMouseEvent) => {
+      cancel();
       setCenter({ lat: e.latlng.lat, lng: e.latlng.lng });
     };
 
     map.on('click', onClick);
     return () => { map.off('click', onClick); };
-  }, [map, active]);
+  }, [map, active, cancel]);
 
   // Cleanup on deactivate
   useEffect(() => {
@@ -137,10 +136,13 @@ export default function MapAreaSelect({ map, city, active, onToggle }: Props) {
   };
 
   const useMyLocation = async () => {
+    const isCurrent = begin();
     try {
       const pos = await Geolocation.getCurrentPosition({ enableHighAccuracy: true });
+      if (!isCurrent()) return;
       setCenter({ lat: pos.coords.latitude, lng: pos.coords.longitude });
     } catch {
+      if (!isCurrent()) return;
       // Was a bare silent catch, which is what hid `Geolocation` being
       // unimported: every call threw TypeError and looked like a no-op button.
       toast(t('map.locationDenied'));

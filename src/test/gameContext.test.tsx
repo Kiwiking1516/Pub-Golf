@@ -1,4 +1,4 @@
-import { describe, it, expect, beforeEach } from 'vitest';
+import { describe, it, expect, beforeEach, vi } from 'vitest';
 import { act, renderHook } from '@testing-library/react';
 import { GameProvider, useGame } from '@/context/GameContext';
 import type { Hole } from '@/types/game';
@@ -213,5 +213,23 @@ describe('AD2 — a broken save opens a usable screen', () => {
 
   it('a game without holes goes back to mode select', () => {
     expect(load({ screen: 'game', region: 'de', city: 'münchen', mode: 'biergolf', holes: [] }).screen).toBe('mode');
+  });
+});
+
+describe('BC7 — rolling a rule reports the rule it added', () => {
+  it('even while another update is pending', () => {
+    vi.spyOn(Math, 'random').mockReturnValue(0.5);
+    const { result } = renderHook(() => useGame(), { wrapper });
+    act(() => result.current.setRegion('de'));
+    act(() => result.current.setCity('münchen'));
+    act(() => result.current.setCustomHoles(makeHoles(2), 'builder'));
+    let rolled: string | null = null;
+    act(() => {
+      result.current.setCurrentHole(1);
+      rolled = result.current.rollRuleForHole(0);
+    });
+    expect(rolled).not.toBeNull();
+    expect(result.current.holes[0].activeRules).toEqual([rolled]);
+    vi.restoreAllMocks();
   });
 });

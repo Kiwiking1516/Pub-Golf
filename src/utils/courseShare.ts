@@ -32,7 +32,8 @@ export function encodeCourse(holes: Hole[], city: CityId, mode: GameMode): strin
 
 export function decodeCourse(encoded: string): { city: CityId; mode: GameMode; holes: Hole[] } | null {
   try {
-    const json = decodeURIComponent(escape(atob(encoded)));
+    // URLSearchParams reads the "+" in base64 as a space.
+    const json = decodeURIComponent(escape(atob(encoded.replace(/ /g, '+'))));
     const p = JSON.parse(json);
     if (p.v !== 1 || !getCityById(p.c) || !['biergolf', 'biergarten'].includes(p.m) || !p.h?.length) return null;
     const holes: Hole[] = p.h.map((h: Record<string, unknown>, i: number) => ({

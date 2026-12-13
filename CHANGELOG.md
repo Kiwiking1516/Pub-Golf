@@ -10,6 +10,17 @@
 - After removing the last player, a new player gets the Start button again.
 - Help and settings sheets no longer open behind the map.
 - The course builder's "List" button is no longer hidden under the iPhone status bar.
+- Different pubs no longer share one id, so picking one no longer marks another (mostly London).
+- A location answer that arrives late no longer overwrites what you picked since.
+- The "Route" button in a map popup works every time, not once.
+- Privacy and imprint can be read on the welcome screen, and their Back button works when opened directly.
+- A broken shared link says so, a link pasted into the open app is read, and links containing "+" work.
+- Double-tapping or tapping the start badge in PubSprint no longer puts the finish on the start.
+- The area circle no longer disappears after switching language.
+- Walking routes work on iOS 15.
+- The Cologne scorecard table and Sorten vote can be scrolled to.
+- Rolling a rule no longer claims "no rule" after adding one, or carries over to the next hole.
+- Copying the share link says so when it fails.
 
 ### Changed
 - Every emoji and stock line icon is replaced by the app's own: enamel pins for pictures (with a small bounce on tap) and flat control shapes for arrows, plus, close and the like.

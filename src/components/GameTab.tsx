@@ -129,14 +129,13 @@ function RulesPanel({ isFirstVisit }: { isFirstVisit: boolean }) {
 
   const count = hole.activeRules.length;
 
-  // Reset roll state when hole changes
+  // The result line disappears by itself. (The panel is keyed by hole, so the
+  // rest of the roll state starts fresh on every hole.)
   useEffect(() => {
-    setHasRolled(false);
-    setLastRolledRuleId(null);
-    setRollResult(null);
-    setRollingType(null);
-    setFlashRuleId(null);
-  }, [currentHole]);
+    if (!rollResult) return;
+    const timer = setTimeout(() => setRollResult(null), 2000);
+    return () => clearTimeout(timer);
+  }, [rollResult]);
 
   // Pulse dice button on first visit to a hole with no rules
   useEffect(() => {
@@ -170,8 +169,6 @@ function RulesPanel({ isFirstVisit }: { isFirstVisit: boolean }) {
         setFlashRuleId(result);
         setTimeout(() => setFlashRuleId(null), 1000);
       }
-
-      setTimeout(() => setRollResult(null), 2000);
     }, 600);
   };
 
@@ -417,7 +414,7 @@ export default function GameTab() {
     <div className="flex flex-col h-full overflow-y-auto pb-4">
       <ProgressBar />
       <HoleInfoCard />
-      <RulesPanel isFirstVisit={isFirstVisit} />
+      <RulesPanel key={currentHole} isFirstVisit={isFirstVisit} />
 
       <div className="px-4 mt-4 space-y-2">
         {players.map(p => <PlayerScoreInput key={p} player={p} />)}

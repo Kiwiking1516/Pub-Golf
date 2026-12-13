@@ -19,6 +19,7 @@ import {
 import { CityId, PubLocation } from '@/types/game';
 import Glyph from '@/components/Glyph';
 import { useConfirmDiscard } from '@/hooks/use-confirm-discard';
+import { useCancellable } from '@/hooks/use-cancellable';
 
 const CITY_COLORS: Record<string, string> = {
   münchen: '#d4af37',
@@ -72,6 +73,8 @@ export default function MapSprintSelect({ map, city, active, onToggle }: Props) 
   });
   const { start, finish } = ends;
   const [corridor, setCorridor] = useState(400);
+  const { begin, cancel } = useCancellable(active);
+  const lastTapRef = useRef<{ time: number; point: L.Point } | null>(null);
 
   const setAnchor = useCallback((anchor: SprintAnchor) => {
     setEnds(prev => (prev.start ? { ...prev, finish: anchor } : { ...prev, start: anchor }));
@@ -81,10 +84,11 @@ export default function MapSprintSelect({ map, city, active, onToggle }: Props) 
   const [picking, setPicking] = useState<'start' | 'finish' | null>(null);
 
   const pickFromList = useCallback((pub: PubLocation) => {
+    cancel();
     const anchor: SprintAnchor = { lat: pub.lat, lng: pub.lng, pinnedPubId: pub.id };
     setEnds(prev => (picking === 'finish' ? { ...prev, finish: anchor } : { ...prev, start: anchor }));
     setPicking(null);
-  }, [picking]);
+  }, [picking, cancel]);
   const [showInstruction, setShowInstruction] = useState(false);
 
   const contextDotsRef = useRef<L.Marker[]>([]);
@@ -207,14 +211,15 @@ export default function MapSprintSelect({ map, city, active, onToggle }: Props) 
       anchorMarkersRef.current.push(
         L.marker([start.lat, start.lng], {
           icon: makeAnchorIcon(cityColor, 'S', Boolean(start.pinnedPubId)),
-        }).addTo(map),
+        // Leaflet passes a marker tap on to the map unless the marker listens.
+        }).on('click', () => {}).addTo(map),
       );
     }
     if (finish) {
       anchorMarkersRef.current.push(
         L.marker([finish.lat, finish.lng], {
           icon: makeAnchorIcon(cityColor, 'F', Boolean(finish.pinnedPubId)),
-        }).addTo(map),
+        }).on('click', () => {}).addTo(map),
       );
     }
   }, [map, active, start, finish, cityColor]);
@@ -224,6 +229,12 @@ export default function MapSprintSelect({ map, city, active, onToggle }: Props) 
     if (!map || !active) return;
 
     const onClick = (e: L.LeafletMouseEvent) => {
+      // A double-tap arrives as two clicks and would put the finish on the start.
+      const last = lastTapRef.current;
+      lastTapRef.current = { time: Date.now(), point: e.containerPoint };
+      if (last && Date.now() - last.time < 400 && e.containerPoint.distanceTo(last.point) <= SNAP_PX) return;
+      cancel();
+
       // Convert the pixel tolerance to metres at the current zoom, so snapping stays
       // thumb-sized instead of becoming unhittable when zoomed out.
       const centre = map.getCenter();
@@ -243,7 +254,7 @@ export default function MapSprintSelect({ map, city, active, onToggle }: Props) 
     return () => {
       map.off('click', onClick);
     };
-  }, [map, active, allBars, setAnchor]);
+  }, [map, active, allBars, setAnchor, cancel]);
 
   // Cleanup on deactivate
   useEffect(() => {
@@ -268,10 +279,13 @@ export default function MapSprintSelect({ map, city, active, onToggle }: Props) 
   };
 
   const useMyLocation = async () => {
+    const isCurrent = begin();
     try {
       const pos = await Geolocation.getCurrentPosition({ enableHighAccuracy: true });
+      if (!isCurrent()) return;
       setAnchor({ lat: pos.coords.latitude, lng: pos.coords.longitude });
     } catch {
+      if (!isCurrent()) return;
       toast(t('map.locationDenied'));
     }
   };
@@ -363,14 +377,14 @@ export default function MapSprintSelect({ map, city, active, onToggle }: Props) 
 
           <div className="flex items-center gap-2 mb-3">
             <button
-              onClick={() => setEnds({ start: null, finish: null })}
+              onClick={() => { cancel(); setEnds({ start: null, finish: null }); }}
               className="text-xs px-2 py-1 rounded-md bg-muted text-muted-foreground"
             >
               {t('sprint.reset')}
             </button>
             {finish && (
               <button
-                onClick={() => setEnds(prev => ({ ...prev, finish: null }))}
+                onClick={() => { cancel(); setEnds(prev => ({ ...prev, finish: null })); }}
                 className="text-xs px-2 py-1 rounded-md bg-muted text-muted-foreground"
               >
                 {t('sprint.clearFinish')}

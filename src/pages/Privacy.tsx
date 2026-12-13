@@ -9,7 +9,7 @@ export default function Privacy() {
     <div className="bg-deep-green overflow-y-auto overscroll-contain pt-safe" style={{ height: 'var(--app-height)', WebkitOverflowScrolling: 'touch' }}>
       <div className="max-w-md mx-auto px-5 py-6">
         <button
-          onClick={() => navigate(-1)}
+          onClick={() => navigate('/')}
           className="flex items-center gap-1 text-sand text-sm mb-4 tap-target hover:text-foreground transition-colors"
           aria-label="Back"
         >

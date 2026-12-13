@@ -10,6 +10,7 @@ import { neutralizeDrinkLabel } from '@/utils/alcoholFree';
 import qrcode from 'qrcode-generator';
 import PinIcon from '@/components/PinIcon';
 import Glyph from '@/components/Glyph';
+import { toast } from 'sonner';
 
 
 function HoleFlagBadge({ flag }: { flag: string }) {
@@ -233,11 +234,14 @@ export default function CourseTab() {
   const shareUrl = city && mode ? buildShareUrl(encodeCourse(holes, city, mode)) : '';
 
 
-  const handleCopy = () => {
-    navigator.clipboard.writeText(shareUrl).then(() => {
+  const handleCopy = async () => {
+    try {
+      await navigator.clipboard.writeText(shareUrl);
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
-    });
+    } catch {
+      toast.error(t('course.copyFailed'));
+    }
   };
 
   return (

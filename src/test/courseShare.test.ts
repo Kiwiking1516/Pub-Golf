@@ -73,3 +73,13 @@ describe('AD2 — a broken shared link is rejected, not half-loaded', () => {
     expect(decodeCourse(link(patch))).toBeNull();
   });
 });
+
+describe('BC6/AD8 — a link whose base64 contains "+" still opens', () => {
+  it('survives URLSearchParams turning "+" into a space', () => {
+    const hole: Hole = { name: 'Bar ~~~>>>???', drink: 'Beer', par: 4, time: '20:00', flags: [], activeRules: [] };
+    const encoded = encodeCourse([hole], 'münchen', 'biergolf');
+    expect(encoded).toContain('+');
+    const read = new URLSearchParams('course=' + encoded).get('course')!;
+    expect(decodeCourse(read)?.holes[0].name).toBe('Bar ~~~>>>???');
+  });
+});

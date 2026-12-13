@@ -65,3 +65,10 @@ describe('krakow', () => {
     }
   });
 });
+
+describe('AD4 — pub ids are unique inside a city', () => {
+  it.each(CITIES.map(c => c.id))('%s', city => {
+    const ids = getBarsForCity(city).map(b => b.id);
+    expect(ids.length - new Set(ids).size).toBe(0);
+  });
+});

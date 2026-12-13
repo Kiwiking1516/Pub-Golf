@@ -30,11 +30,6 @@ function convertBar(raw: Record<string, unknown>): PubLocation {
  * "Two Chairmen, 39 Dartmouth Street"). PubSprint surfaced it as two consecutive
  * holes at the same address; the blob builders hid it by scattering the copies.
  * Deduped here, at the one choke point every builder reads from.
- *
- * ponytail: ~1,569 ids are ALSO shared by genuinely different pubs (bri-001 is a
- * Brighton pub and a Bristol one), which makes `bars.find(b => b.id === barId)`
- * unreliable. Not fixed here: share links and the preset courses in courses.ts
- * encode these ids, so re-keying would break every link already in the wild.
  */
 function dedupeByLocation(bars: PubLocation[]): PubLocation[] {
   const seen = new Set<string>();
@@ -46,10 +41,26 @@ function dedupeByLocation(bars: PubLocation[]): PubLocation[] {
   });
 }
 
+/**
+ * Different pubs also share ids (1,215 in London), so picking one marked its
+ * twin. Suffix the later ones. The first keeps the raw id, which is what preset
+ * courses and links already in the wild resolve to. Per city, not global:
+ * bri-001 is both a Brighton pub and a Bristol one.
+ */
+function uniqueIds(bars: PubLocation[]): PubLocation[] {
+  const seen = new Map<string, number>();
+  return bars.map(bar => {
+    const key = `${bar.city}|${bar.id}`;
+    const n = (seen.get(key) ?? 0) + 1;
+    seen.set(key, n);
+    return n === 1 ? bar : { ...bar, id: `${bar.id}_${n}` };
+  });
+}
+
 /** Full pub database, one row per physical pub */
-export const PUB_DATABASE: PubLocation[] = dedupeByLocation(
+export const PUB_DATABASE: PubLocation[] = uniqueIds(dedupeByLocation(
   (RAW_BARS as Record<string, unknown>[]).map(convertBar),
-);
+));
 
 /** Haversine distance in km */
 export function distanceKm(lat1: number, lng1: number, lat2: number, lng2: number): number {

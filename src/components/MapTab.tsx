@@ -69,9 +69,12 @@ export default function MapTab() {
   const holeCoords = useMemo(() => holes.map(hole => {
     if (hole.lat != null && hole.lng != null) {
       const bars = city ? getBarsForCity(city) : [];
-      const bar = hole.barId
-        ? bars.find(b => b.id === hole.barId)
-        : bars.find(b => b.name.toLowerCase() === hole.name.toLowerCase());
+      // Name and place first: saves from before ids were unique hold a twin's id.
+      const same = bars.filter(b => b.name.toLowerCase() === hole.name.toLowerCase());
+      const bar = same.find(b => b.lat === hole.lat && b.lng === hole.lng)
+        ?? bars.find(b => b.id === hole.barId && b.lat === hole.lat && b.lng === hole.lng)
+        ?? same[0]
+        ?? bars.find(b => b.id === hole.barId);
       return { lat: hole.lat, lng: hole.lng, bar: bar || null };
     }
 
@@ -169,15 +172,16 @@ export default function MapTab() {
 
       const marker = L.marker([coord.lat, coord.lng], { icon }).addTo(map);
       marker.bindPopup(popup, { maxWidth: 280 });
-      // Wire the button via a listener rather than an inline onclick — the name
-      // must never be interpolated into an HTML attribute.
+      // Delegate on the popup element, which outlives the button: adding the walk
+      // time replaces the content. Set from code, not as an HTML attribute — the
+      // name must never be interpolated into one.
       marker.on('popupopen', (e: L.PopupEvent) => {
-        const btn = e.popup.getElement()?.querySelector('[data-pg-nav]');
-        btn?.addEventListener(
-          'click',
-          () => setNavTarget({ lat: coord.lat, lng: coord.lng, label: hole.name }),
-          { once: true },
-        );
+        const el = e.popup.getElement();
+        if (el) el.onclick = ev => {
+          if ((ev.target as HTMLElement).closest('[data-pg-nav]')) {
+            setNavTarget({ lat: coord.lat, lng: coord.lng, label: hole.name });
+          }
+        };
       });
       markerRefs.push(marker);
       markersRef.current[i] = marker;

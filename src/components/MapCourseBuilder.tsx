@@ -10,6 +10,7 @@ import { CityId, PubLocation } from '@/types/game';
 import { toast } from 'sonner';
 import Glyph from '@/components/Glyph';
 import { useConfirmDiscard } from '@/hooks/use-confirm-discard';
+import { useCancellable } from '@/hooks/use-cancellable';
 
 const CITY_COLORS: Record<string, string> = {
   münchen: '#d4af37',
@@ -62,6 +63,10 @@ export default function MapCourseBuilder({ map, city, active, onToggle }: Props)
   const cityColor = city ? CITY_COLORS[city] || '#d4af37' : '#d4af37';
   const allBars = useMemo(() => (city ? getBarsForCity(city) : []), [city]);
 
+  const { begin, cancel } = useCancellable(active);
+  /** A manual edit or closing the tool beats a location answer still on its way. */
+  const cancelLocating = useCallback(() => { cancel(); setLocating(false); }, [cancel]);
+
   const getGpsPosition = useCallback((): Promise<GeolocationPosition> => {
     return new Promise((resolve, reject) => {
       navigator.geolocation.getCurrentPosition(resolve, reject, { enableHighAccuracy: true, timeout: 10000 });
@@ -81,30 +86,40 @@ export default function MapCourseBuilder({ map, city, active, onToggle }: Props)
   const handleStartFromLocation = useCallback(async () => {
     if (!('geolocation' in navigator)) { toast(t('map.locationDenied')); return; }
     setLocating(true);
+    const isCurrent = begin();
     try {
       const pos = await getGpsPosition();
+      if (!isCurrent()) return;
       const { bar, distKm: dist } = findNearestBar(pos.coords.latitude, pos.coords.longitude, allBars);
       if (!bar || dist > 5) { toast(t('map.noNearbyBars')); setLocating(false); return; }
       setSelectedBars([bar]);
       const meters = Math.round(dist * 1000);
       toast(`${t('map.nearestBarFound')}: ${bar.name} (${meters}m)`);
       if (map) map.panTo([bar.lat, bar.lng], { animate: true, duration: 0.3 });
-    } catch { toast(t('map.locationDenied')); }
+    } catch {
+      if (!isCurrent()) return;
+      toast(t('map.locationDenied'));
+    }
     setLocating(false);
-  }, [allBars, map, t, getGpsPosition, findNearestBar]);
+  }, [allBars, map, t, getGpsPosition, findNearestBar, begin]);
 
   const handleSortFromHere = useCallback(async () => {
     if (!('geolocation' in navigator) || selectedBars.length < 2) return;
     setLocating(true);
+    const isCurrent = begin();
     try {
       const pos = await getGpsPosition();
+      if (!isCurrent()) return;
       const { bar: closest } = findNearestBar(pos.coords.latitude, pos.coords.longitude, selectedBars);
       if (!closest) { setLocating(false); return; }
       const rest = selectedBars.filter(b => b.id !== closest.id);
       setSelectedBars([closest, ...optimizeRoute(rest)]);
-    } catch { toast(t('map.locationDenied')); }
+    } catch {
+      if (!isCurrent()) return;
+      toast(t('map.locationDenied'));
+    }
     setLocating(false);
-  }, [selectedBars, t, getGpsPosition, findNearestBar]);
+  }, [selectedBars, t, getGpsPosition, findNearestBar, begin]);
 
   const selectedIds = useMemo(() => new Set(selectedBars.map(b => b.id)), [selectedBars]);
 
@@ -180,10 +195,12 @@ export default function MapCourseBuilder({ map, city, active, onToggle }: Props)
       clearMapElements();
       setSelectedBars([]);
       setShowMap(false);
+      setLocating(false);
     }
   }, [active, clearMapElements]);
 
   const addBar = useCallback((bar: PubLocation) => {
+    cancelLocating();
     setSelectedBars(prev => {
       if (prev.length >= 18) {
         toast(t('map.maxReached'));
@@ -195,11 +212,12 @@ export default function MapCourseBuilder({ map, city, active, onToggle }: Props)
     if (map) {
       map.panTo([bar.lat, bar.lng], { animate: true, duration: 0.3 });
     }
-  }, [map, t]);
+  }, [map, t, cancelLocating]);
 
   const removeBar = useCallback((id: string) => {
+    cancelLocating();
     setSelectedBars(prev => prev.filter(b => b.id !== id));
-  }, []);
+  }, [cancelLocating]);
 
   const toggleBar = useCallback((bar: PubLocation) => {
     if (selectedIds.has(bar.id)) {
@@ -210,6 +228,7 @@ export default function MapCourseBuilder({ map, city, active, onToggle }: Props)
   }, [selectedIds, addBar, removeBar]);
 
   const handleOptimize = () => {
+    cancelLocating();
     const optimized = optimizeRoute(selectedBars);
     setSelectedBars(optimized);
   };
