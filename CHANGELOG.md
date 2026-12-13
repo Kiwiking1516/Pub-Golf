@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+- The code is now under the MIT licence.
+- Every feature is free, in the app and on the web: map course builders, live GPS position and course sharing.
+
+### Removed
+- The in-app purchase, its paywall and the Restore Purchases button.
+
 ## 1.1.2
 
 ### Added

@@ -7,6 +7,4 @@ const personal = import.meta.env.VITE_PERSONAL === '1';
 export const FEATURES = {
   /** Kraków + Poland region — personal use only, not in the store build. */
   poland: personal,
-  /** Skips the premium paywall — personal builds never ask you to buy your own app. */
-  premiumUnlocked: personal,
 } as const;

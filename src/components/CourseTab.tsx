@@ -6,10 +6,8 @@ import { ChevronDown, ChevronUp, RotateCcw, Shuffle, Dices, Trash2, Sparkles, Sh
 import { Switch } from '@/components/ui/switch';
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from '@/components/ui/dialog';
 import { Hole } from '@/types/game';
-import Paywall from './Paywall';
 import { encodeCourse, buildShareUrl } from '@/utils/courseShare';
 import { neutralizeDrinkLabel } from '@/utils/alcoholFree';
-import { useEntitlements } from '@/hooks/useEntitlements';
 import qrcode from 'qrcode-generator';
 
 
@@ -222,13 +220,11 @@ function QRCanvas({ url }: { url: string }) {
 
 export default function CourseTab() {
   const { holes, updateHole, resetCourse, shuffleCourse, randomizeRules, clearAllRules, isGreenMode, surpriseMode, setSurpriseMode, city, mode } = useGame();
-  const { isPremium } = useEntitlements();
   const { t } = useLanguage();
   const accentClass = isGreenMode ? 'text-green-accent' : 'text-gold';
   const totalPar = holes.reduce((s, h) => s + h.par, 0);
   const totalRules = holes.reduce((s, h) => s + h.activeRules.length, 0);
   const [showShare, setShowShare] = useState(false);
-  const [showPaywall, setShowPaywall] = useState(false);
   const [copied, setCopied] = useState(false);
 
   const shareUrl = city && mode ? buildShareUrl(encodeCourse(holes, city, mode)) : '';
@@ -246,9 +242,8 @@ export default function CourseTab() {
       <div className="flex items-center justify-between p-4 pb-2">
         <h2 className={`font-display font-bold text-lg ${accentClass}`}>{t('course.editor')}</h2>
         <div className="flex items-center gap-3">
-          {/* Share is premium: always visible, opens the paywall for free users */}
           <button
-            onClick={() => (isPremium ? setShowShare(true) : setShowPaywall(true))}
+            onClick={() => setShowShare(true)}
             className="text-sand text-xs flex items-center gap-1 tap-target hover:text-foreground transition-colors"
           >
             <Share2 className="w-3.5 h-3.5" /> {t('course.share')}
@@ -267,8 +262,6 @@ export default function CourseTab() {
           </button>
         </div>
       </div>
-
-      <Paywall open={showPaywall} onClose={() => setShowPaywall(false)} highlight="share" />
 
       {/* Share Dialog */}
       <Dialog open={showShare} onOpenChange={setShowShare}>

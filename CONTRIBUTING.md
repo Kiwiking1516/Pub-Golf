@@ -1,7 +1,6 @@
 # Contributing
 
-Bug reports and ideas are welcome: open an issue. Pull requests are not accepted, because the app is not
-open source.
+Bug reports and ideas are welcome: open an issue. Pull requests are not accepted.
 
 To reproduce a problem locally:
 

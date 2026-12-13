@@ -21,8 +21,7 @@ Plan a walking route between pubs and score it like a round of golf, on one phon
 - Alcohol-Free Mode, on by default.
 - German and English.
 - 13 cities in Germany, the UK and Ireland.
-- Premium (one-time in-app purchase, iOS only): map course builders and sharing your own courses.
-  Premium stays locked in the web build.
+- Map course builders, live GPS position and sharing your own courses. Everything is free, with no in-app purchase.
 
 ## Requirements
 
@@ -92,7 +91,7 @@ Bug reports and ideas are welcome as issues. Pull requests are not accepted, see
 
 Report security problems privately, see [SECURITY.md](SECURITY.md).
 
-Not open source: all rights reserved, see [LICENSE](LICENSE). Third-party code and data keep their own licences, see
+The code is under the [MIT licence](LICENSE). Third-party code and data keep their own licences, see
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 Venue data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL.

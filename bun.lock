@@ -9,7 +9,6 @@
         "@capacitor/core": "^8.7.1",
         "@capacitor/geolocation": "^8.2.6",
         "@capacitor/ios": "^8.7.1",
-        "@capgo/native-purchases": "^8.9.2",
         "@radix-ui/react-accordion": "^1.2.11",
         "@radix-ui/react-alert-dialog": "^1.1.14",
         "@radix-ui/react-aspect-ratio": "^1.1.7",
@@ -109,8 +108,6 @@
     "@capacitor/ios": ["@capacitor/ios@8.7.1", "", { "peerDependencies": { "@capacitor/core": "^8.7.0" } }, "sha512-FQD0pshjQnU9KsysiGEdn9hkllna41SPTMCiX3Dj/9fN7mqOzPz+eJiQuukej/7mfJQAGVgMa9QDTfWlnhZ85w=="],
 
     "@capacitor/synapse": ["@capacitor/synapse@1.0.4", "", {}, "sha512-/C1FUo8/OkKuAT4nCIu/34ny9siNHr9qtFezu4kxm6GY1wNFxrCFWjfYx5C1tUhVGz3fxBABegupkpjXvjCHrw=="],
-
-    "@capgo/native-purchases": ["@capgo/native-purchases@8.9.2", "", { "peerDependencies": { "@capacitor/core": ">=8.0.0" } }, "sha512-8sl3MsbD3Oq5kYplEDeHsgfeXbaw1vhEIZzSmU2WTBtkPFs98nHAZsIppkBMN4nJ2updoaik54TAkoAPGA5CAQ=="],
 
     "@esbuild/aix-ppc64": ["@esbuild/aix-ppc64@0.25.12", "", { "os": "aix", "cpu": "ppc64" }, "sha512-Hhmwd6CInZ3dwpuGTF8fJG6yoWmsToE+vYgD4nytZVxcu1ulHpUQRAB1UJ8+N1Am3Mz4+xOByoQoSZf4D+CpkA=="],
 

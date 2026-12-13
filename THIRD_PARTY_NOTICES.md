@@ -13,7 +13,6 @@ OpenStreetMap. © OpenStreetMap contributors, available under the
 |---|---|
 | React, Vite, Capacitor, Radix UI, shadcn/ui, Tailwind CSS and other npm packages | mostly MIT |
 | Leaflet | BSD-2-Clause |
-| @capgo/native-purchases | MPL-2.0 |
 | class-variance-authority | Apache-2.0 |
 | lucide-react | ISC |
 

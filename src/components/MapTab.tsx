@@ -5,13 +5,10 @@ import 'leaflet/dist/leaflet.css';
 import { useGame } from '@/context/GameContext';
 import { getBarsForCity } from '@/data/pubs';
 import { useLanguage } from '@/context/LanguageContext';
-import { useEntitlements } from '@/hooks/useEntitlements';
 import MapAreaSelect from './MapAreaSelect';
 import MapCourseBuilder from './MapCourseBuilder';
 import MapSprintSelect from './MapSprintSelect';
 import MapChoiceDialog from './MapChoiceDialog';
-import LockedMapTools from './LockedMapTools';
-import Paywall, { PremiumFeature } from './Paywall';
 import { neutralizeDrinkLabel } from '@/utils/alcoholFree';
 import { fetchWalkingRoute } from '@/utils/osrmRouting';
 import { escapeHtml } from '@/lib/utils';
@@ -74,8 +71,6 @@ export default function MapTab() {
   const [activeMode, setActiveMode] = useState<'none' | 'area' | 'builder' | 'sprint'>('none');
   const { holes, city, currentHole, alcoholFreeMode } = useGame();
   const { t, lang } = useLanguage();
-  const { isPremium } = useEntitlements();
-  const [paywallFeature, setPaywallFeature] = useState<PremiumFeature | null>(null);
 
   const cityColor = city ? CITY_COLORS[city] || '#d4af37' : '#d4af37';
 
@@ -278,8 +273,8 @@ export default function MapTab() {
     mapInstanceRef.current = map;
     setMapReady(map);
 
-    // GPS live location — premium
-    if (isPremium && 'geolocation' in navigator) {
+    // GPS live location
+    if ('geolocation' in navigator) {
       const gpsIcon = L.divIcon({
         className: '',
         html: `<div style="position:relative;width:20px;height:20px;">
@@ -325,7 +320,7 @@ export default function MapTab() {
     // `currentHole` deliberately excluded: it only affects marker icons, which
     // the effect below repaints in place. Including it rebuilt the whole map on
     // every hole, discarding the user's pan/zoom mid-game.
-  }, [holeCoords, city, cityColor, hasCoords, alcoholFreeMode, lang, isPremium]);
+  }, [holeCoords, city, cityColor, hasCoords, alcoholFreeMode, lang]);
 
   // Repaint current/past/upcoming markers without touching the map instance.
   useEffect(() => {
@@ -357,31 +352,24 @@ export default function MapTab() {
   return (
     <div className="relative h-full w-full">
       <div ref={mapRef} className="h-full w-full" style={{ minHeight: '300px' }} />
-      {/* Custom course builder controls — premium; free users see locked buttons */}
-      {!isPremium && <LockedMapTools onLocked={setPaywallFeature} />}
-      <Paywall open={paywallFeature !== null} onClose={() => setPaywallFeature(null)} highlight={paywallFeature ?? undefined} />
-      {isPremium && (
-        <>
-          <MapAreaSelect
-            map={mapReady}
-            city={city}
-            active={activeMode === 'area'}
-            onToggle={() => setActiveMode(prev => prev === 'area' ? 'none' : 'area')}
-          />
-          <MapCourseBuilder
-            map={mapReady}
-            city={city}
-            active={activeMode === 'builder'}
-            onToggle={() => setActiveMode(prev => prev === 'builder' ? 'none' : 'builder')}
-          />
-          <MapSprintSelect
-            map={mapReady}
-            city={city}
-            active={activeMode === 'sprint'}
-            onToggle={() => setActiveMode(prev => prev === 'sprint' ? 'none' : 'sprint')}
-          />
-        </>
-      )}
+      <MapAreaSelect
+        map={mapReady}
+        city={city}
+        active={activeMode === 'area'}
+        onToggle={() => setActiveMode(prev => prev === 'area' ? 'none' : 'area')}
+      />
+      <MapCourseBuilder
+        map={mapReady}
+        city={city}
+        active={activeMode === 'builder'}
+        onToggle={() => setActiveMode(prev => prev === 'builder' ? 'none' : 'builder')}
+      />
+      <MapSprintSelect
+        map={mapReady}
+        city={city}
+        active={activeMode === 'sprint'}
+        onToggle={() => setActiveMode(prev => prev === 'sprint' ? 'none' : 'sprint')}
+      />
       {navTarget && (
         <MapChoiceDialog
           lat={navTarget.lat}
