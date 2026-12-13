@@ -28,17 +28,29 @@ describe('AD8 — a shared link never fails silently', () => {
   });
 });
 
-describe('BC8 — copying the link never fails silently', () => {
-  it('says so when the clipboard is unavailable', async () => {
-    Object.defineProperty(navigator, 'clipboard', { configurable: true, value: undefined });
-    localStorage.setItem('pubgolf-state', JSON.stringify({
+function openShareDialog() {
+  localStorage.setItem('pubgolf-state', JSON.stringify({
       screen: 'game', region: 'de', city: 'münchen', mode: 'biergolf', players: [], holes: [hole],
       scores: {}, penalties: {}, currentHole: 0, activeTab: 'kurs', gameStarted: false,
       surpriseMode: false, alcoholFreeMode: true, isCustomCourse: false,
     }));
-    render(<GameProvider><CourseTab /></GameProvider>);
-    fireEvent.click(screen.getByRole('button', { name: /kurs teilen/i }));
+  render(<GameProvider><CourseTab /></GameProvider>);
+  fireEvent.click(screen.getByRole('button', { name: /kurs teilen/i }));
+}
+
+describe('BC8 — copying the link never fails silently', () => {
+  it('says so when the clipboard is unavailable', async () => {
+    Object.defineProperty(navigator, 'clipboard', { configurable: true, value: undefined });
+    openShareDialog();
     await act(async () => { fireEvent.click(screen.getByRole('button', { name: /kopieren/i })); });
     expect(toast.error).toHaveBeenCalledTimes(1);
+  });
+});
+
+describe('Share dialog on iOS', () => {
+  // A focused link is selected by iOS, and the selection swallows the tap on Copy.
+  it('does not open with the link focused', () => {
+    openShareDialog();
+    expect(screen.getByRole('textbox')).not.toBe(document.activeElement);
   });
 });

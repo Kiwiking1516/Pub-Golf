@@ -280,6 +280,9 @@ export default function CourseTab() {
             <div className="flex gap-2">
               <input
                 readOnly
+                // Out of the tab order so the dialog does not autofocus it:
+                // iOS selects a focused link, and that swallows the tap on Copy.
+                tabIndex={-1}
                 aria-label={t('course.share')}
                 value={shareUrl}
                 className="flex-1 bg-input border border-border rounded-md px-3 py-2 text-foreground text-xs focus:outline-none truncate"
